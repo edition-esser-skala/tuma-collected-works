@@ -1,0 +1,29 @@
+title: Litaniæ lauretanæ
+id: TumW G.20
+genre: litany
+scoring: S, A, T, B (solo), S, A, T, B (coro), 2 trb, 2 vl, b, org
+ark: 68748/e1fitg20
+license: cc-by-sa-4.0
+sources:
+  B1:
+    siglum: A-KR
+    shelfmark: E 48/130
+    rism: 600178675
+    license: public domain
+    principal: true
+toe: |
+  4       & vl 1     & 4th \eighthNote\ in \B1: g′8 \\
+  21      & vl 1     & 6th \eighthNote\ in \B1: d″8 \\
+  22      & org      & treble ottavo clef added by editor \\
+  23      & trb 2, T & last \eighthNote\ in \B1: a8 \\
+  28      & vl 2     & 4th \eighthNote\ in \B1: \sharp c′8 \\
+  56      & B        & 1st \eighthNote\ in \B1: A8 \\
+  66      & B        & 2nd \quarterNote\ in \B1: d4 \\
+  89      & vl 2     & 2nd/3rd \halfNote\ in \B1: e″2–e″2 \\
+  95      & S        & 2nd/3rd \halfNote\ in \B1: \sharp c″2–b′2 \\
+  136     & vl 1     & 2nd \halfNote\ in \B1: b′2 \\
+  175     & vl 2     & 6th to 8th \eighthNote\ in \B1:
+                       e′16–b′16–b′8.–\sharp f′16 \\
+  185–190 & trb 2    & in \B1 colla parte with T solo \\
+  222     & org      & treble ottavo clef added by editor \\
+  224     & vl 1     & last \eighthNote\ in \B1: d″8 \\
