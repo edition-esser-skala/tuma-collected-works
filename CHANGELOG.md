@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.11.0 – 2026-11-29
+
+### Added
+
+- works: TumW A.23, G.19 (unreleased), G.20, I.12, and J.12–14
+
+### Changed
+
+- updated files to EES Tools v2026.11.0
+
+
 ## 2026.10.0 – 2026-10-31
 
 ### Added
