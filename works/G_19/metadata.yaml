@@ -1,0 +1,21 @@
+title: Litaniæ lauretanæ
+id: TumW G.19
+genre: litany
+scoring: S, A, T, B (solo), S, A, T, B (coro), 2 vl, b, org
+ark: 68748/e1fitg19
+license: cc-by-sa-4.0
+sources:
+  B1:
+    siglum: CZ-Pnm
+    shelfmark: XLIX F 146
+    rism: 550270890
+    license: public domain
+    principal: true
+toe: |
+  10  & vl 1 & 6th \eighthNote\ in \B1: a′8 \\
+  25  & org  & treble ottavo clef added by editor \\
+  27  & S    & 2nd \quarterNote\ in \B1: f″8–e″8 \\
+  41  & vl 1 & last \eighthNote\ in \B1: b′8 \\
+  71  & vl   & grace note added by editor \\
+  78  & vl 1 & rhythm of 2nd \quarterNote\ in \B1: 16–16–8 \\*
+  174 & vl 1 & 1st \eighthNote\ in \B1: d″8 \\
