@@ -284,7 +284,7 @@
       <<
         \new StaffGroup <<
           \new GrandStaff \with { \smallGroupDistance } <<
-            \set GrandStaff.instrumentName = "trb"
+            \set GrandStaff.instrumentName = "vl"
             \new Staff {
               \set Staff.instrumentName = "1"
               \A-XXIIIQuoniamViolinoI
