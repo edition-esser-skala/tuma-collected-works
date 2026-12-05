@@ -1,0 +1,19 @@
+title: Missa
+id: TumW A.13
+genre: mass
+scoring: S, A, T, B (solo), S, A, T, B (coro), 2 vl, b, org
+ark: 68748/e1fita13
+license: cc-by-sa-4.0
+sources:
+  B1:
+    siglum: A-H
+    shelfmark: H70
+    date: 1763
+    license: public domain
+    principal: true
+tocstyle: default
+toe: |
+  1 & 12 & vl 1 & 3rd \eighthNote\ in \B1: d″8 \\
+  3 & 4  & vl   & 1st \quarterNote\ in \B1: c″8–b′16–c″16 \\
+    & 5  & T    & 5th \eighthNote\ in \B1: e′8 \\
+    & 23 & vl 1 & 4th \sixteenthNote\ in \B1: c″16 \\
