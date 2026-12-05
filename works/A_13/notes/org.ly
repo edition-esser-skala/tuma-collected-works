@@ -324,3 +324,212 @@ A-XIIICredoBassFigures = \figuremode {
   r1
   r %69 finis
 }
+
+A-XIIISanctusOrgano = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XIIISanctus
+    \once \tieDashed \mvTr c2~\fE-\tutti c
+    c r
+    g'1
+    g2 r
+    e1 %5
+    e2 c
+    a4 ais h2 \noBreak
+    e,1\fermata \bar "||"
+    \tempoA-XIIIPleni r8 c' e g c2 \noBreak
+    a, g %10
+    r8 g'-! g,-! g' fis f g, f'
+    e c r e16 f \once \tieDashed g4~ g16 f d e
+    f8 f, r fis' e4 fis
+    g \once \tieDashed g,~-\tasto g2
+    c4 g'8 g, c4. c8 %15
+    f4 e f2
+    c1\fermata \bar "|." %17 finis
+  }
+}
+
+A-XIIISanctusBassFigures = \figuremode {
+  <5 3>2 <6 4>
+  <5 3>1
+  <5 3>2 <6 4>
+  <5 3>1
+  <[7] _+>2 <6 4> %5
+  <5 _+> <6>
+  r4 <7! 5! [_+]> <5[+] 4> <\t _+>
+  <_+>1
+  r1
+  <7>4 <6\\>2. %10
+  r4. <3>16 <4> <6>8 <\t> <5> <4 2>
+  <6>4. q8 <3>8 <_->4 <6->8
+  <5 3>8 <6>4 q8 <6\\> <6!> <6 5!>4
+  r1
+  r4 <4>8 <3> r2 %15
+  r4 <[6]>2.
+  r1 %17 finis
+}
+
+A-XIIIBenedictusOrgano = {
+  \relative c {
+    \clef bass
+    \key a \minor \time 3/2 \tempoA-XIIIBenedictus
+    \mvTr a1.\pE-\solo
+    d1 e2
+    a,1 e'2
+    a,1 a'2
+    f g g, %5
+    c1 g'2
+    c, e c
+    d f d
+    gis,1.
+    a2 a' e %10
+    f1.
+    e1 gis2
+    a, c a
+    d f d
+    g,! g' g, %15
+    c1 c2
+    g' g, gis
+    a1 c2
+    d e e,
+    a1\fE cis2 %20
+    d1 d2
+    e gis1
+    a2 e e,
+    a-\tutti a' e
+    f1 g2 %25
+    c,1 g'2-\solo
+    c, e-\tutti c
+    g'1 d'2-\solo
+    g, e-\tutti e
+    f1 e2 %30
+    f g g,
+    c c g'
+    c,1 g'2
+    c,1.\fermata \bar "|." %34 finis
+  }
+}
+
+A-XIIIBenedictusBassFigures = \figuremode {
+  r1.
+  <6>2 <5> <_+>
+  r1 q2
+  r1.
+  <6>2 <6 4> <5 3> %5
+  r1.
+  r
+  <10 9>2 <[6]>1
+  <6 5>1.
+  r1 <_+>2 %10
+  <7>1 <6>2
+  <_+>1.
+  r
+  r
+  r %15
+  r
+  <4>2 <3>1
+  <9> <6>2
+  <6 5> <4> <_+>
+  r1 <[6 5!]>2 %20
+  <5> <6-> <5>
+  <_+>1.
+  r2 <4> <_+>
+  r1 <6 [_!]>2
+  <6 5>1. %25
+  r
+  r
+  r1 <_+>2
+  r \bo <[6 _]>1
+  r1 <6>2 %30
+  <6 5> <5 4> \bc <[\t 3]>
+  r1.
+  r
+  r %34 finis
+}
+
+A-XIIIAgnusOrgano = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XIIIAgnus
+    \mvTr c4\pE-\solo h a2
+    f' e4 e
+    d2 c4 c
+    a a h2~
+    h e8 r g, r %5
+    a4 ais h h
+    e e a, a
+    d d f, f
+    g g g g
+    g f8 g a2 %10
+    d8 r f,4\fE g gis
+    a a d d-\tutti
+    d h c2
+    c g
+    r4 g' f2 %15
+    e1
+    f2~ f4 e8 c
+    g1 \noBreak
+    c\fermata \bar "||"
+    \clef "treble_8" \tempoA-XIIIDona
+      c'4.-! c8-! g4-! g-! \noBreak %20
+    a2-! \clef bass g4.-! g8
+    c,4 c d2
+    c4. h8 a2
+    h4 c f2~
+    f4 e r8 f g a %25
+    f e16 f d8 g e \clef "treble_8" c'4 c8
+    g4 g a2
+    g8 \clef bass g,[ a h] c h16 c a8 d
+    h g d'4 g, r
+    r2 \clef "treble_8" c'4. c8 %30
+    g4 g a2
+    \clef bass g4. g8 c,4 c
+    d2 c8 c e f
+    g2 g,~-\tasto
+    g1~ %35
+    g~
+    g
+    c4 r r2\fermata \bar "|." %38 finis
+  }
+}
+
+A-XIIIAgnusBassFigures = \figuremode {
+  r4 <6\\>2.
+  <7>4 <6> <_+>2
+  <4\+ 2> <6>
+  r <7 _+>4 <6[!] 4>
+  <5[+] \t> <\t _+>2 <6>4 %5
+  <6!> <7 5 [_+]> <5[+] 4> <\t _+>
+  r2 <7 _+>
+  <[_!]> <6>
+  <6 _->1
+  <[6!] 4\+ 2>4 <6>8 <_-> <4>4 <_+> %10
+  r <6> <6-> <7 5 _!>
+  <5 4> <\t _+>2.
+  r4 <6 5!> <9> <8>
+  r2 <4>4 <3>
+  r2 <4 2> %15
+  <6 3> <6 5->
+  r <4! 2>4 <6>
+  <5 4> \bassFigureExtendersOn <5 3>8 <5 2> <5 3>2 \bassFigureExtendersOff
+  r1
+  r %20
+  r2.. <5 3>8
+  r2 <7>4 <6>
+  r4. q8 <7>4 <6>
+  <6 5> <9>8 <8> <5>4 <6>8 <5>
+  <4 2>4 <6>2. %25
+  <6 5>4 <6>2.
+  r2 <7>4 <6\\>
+  r2 <6 5>4 <6\\>8 <_+>
+  <6>4 <_+>2.
+  r2 <5 4>4 <\t 3> %30
+  <5 4> <\t 3> <7> <6>
+  <7 3>8 <6 4> <5 \t> <\t 3> r2
+  <5>4 <6>2.
+  <3>1
+  r %35
+  r
+  r2 <5 4>4 <\t 3>
+  r1 %38 finis
+}

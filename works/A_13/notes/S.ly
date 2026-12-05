@@ -255,25 +255,187 @@ A-XIIICredoSopranoLyrics = \lyricmode {
   men. %69 finis
 }
 
+A-XIIISanctusSoprano = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XIIISanctus
+    \mvTr g'2(\fE^\tutti a)
+    g r
+    h( c)
+    h r
+    h( a) %5
+    gis a4 a8 a
+    a4 g fis4. fis8 \noBreak
+    e1\fermata \bar "||"
+    \tempoA-XIIIPleni r8 c' c h c4 c8 c \noBreak
+    c,2 d %10
+    R1*2
+    r8 d'[ d, d'] cis[ c d, c']
+    h16 a g8 r h16[ c] \once \tieDashed d4~ d16[ c a h]
+    c8 c16 c c8([ h)] c g g g %15
+    a4 g a2\trill
+    g1\fermata \bar "|." %17 finis
+  }
+}
 
+A-XIIISanctusSopranoLyrics = \lyricmode {
+  San --
+  ctus,
+  san --
+  ctus,
+  san -- %5
+  ctus Do -- mi -- nus
+  De -- us Sa -- ba --
+  oth.
+  Ple -- ni sunt coe -- li et
+  ter -- ra %10
 
+  glo -- _ %13
+  _ ri -- a, glo -- _
+  _ ri -- a tu -- a, o -- san -- na %15
+  in ex -- cel --
+  sis. %17 finis
+}
 
-% San -- ctus Do -- mi -- nus De -- us Sa -- ba -- oth.
-% Ple -- ni sunt coe -- li et ter -- ra glo -- ri -- a tu -- a.
-% O -- san -- na in ex -- cel -- sis.
+A-XIIIBenedictusSoprano = {
+  \relative c' {
+    \clef treble
+    \key a \minor \time 3/2 \autoBeamOff \tempoA-XIIIBenedictus
+    r2 \mvTr e'\pE^\solo c
+    d c h
+    c4( h) c2 r
+    r e e
+    f e d %5
+    e4( d) e2 r
+    R1.
+    f
+    \once \tieDashed e~
+    e2 c gis %10
+    \appoggiatura h8 a1\trill a2
+    gis1.
+    R
+    r2 a d
+    h4( a) h2 r %15
+    r r e
+    d d d
+    c1 c2
+    h \appoggiatura c8 h2.\trill h4
+    a2 r r %20
+    R1.*3
+    \mvTr c2\fE^\tutti c c
+    c1 h2 %25
+    c c r
+    r c c
+    h h r
+    r c c
+    c c c %30
+    c c( h)
+    c c h
+    c1( h2)
+    c1.\fermata \bar "|." %34 finis
+  }
+}
 
+A-XIIIBenedictusSopranoLyrics = \lyricmode {
+  Be -- ne --
+  di -- ctus, qui
+  ve -- nit,
+  be -- ne --
+  di -- ctus, qui %5
+  ve -- nit
 
-% ## Benedictus
+  in
+  no --
+  mi -- ne %10
+  Do -- mi --
+  ni,
 
-% Be -- ne -- di -- ctus, qui ve -- nit in no -- mi -- ne Do -- mi -- ni.
-% O -- san -- na in ex -- cel -- sis.
+  be -- ne --
+  di -- ctus, %15
+  qui
+  ve -- nit in
+  no -- mi --
+  ne Do -- mi --
+  ni. %20
 
+  O -- san -- na %24
+  in ex -- %25
+  cel -- sis,
+  in ex --
+  cel -- sis,
+  in ex --
+  cel -- sis, in %30
+  ex -- cel --
+  sis, in ex --
+  cel --
+  sis. %34 finis
+}
 
-% ## Agnus Dei
+A-XIIIAgnusSoprano = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XIIIAgnus
+    \mvTr e'4\pE^\solo d c c8 e
+    a, a16 a gis8 a h4 h
+    r e8 gis, a4 a
+    r c8 a a4 g8.([ a16)]
+    \grace g8 fis2\trill e4 r %5
+    R1*6 %11
+    r2 r4 \mvTr a8\fE^\tutti a
+    a4 g8 g g4 g8 c
+    c4. c8 c4 h
+    R1 %15
+    r4 c8 c b4. b8
+    a4 a h c
+    c( h8_[ a] h2)
+    c1\fermata \bar "||"
+    \tempoA-XIIIDona R1*3 %22
+    r2 c4. c8
+    g4 g a2
+    g4 r r8 a[( h c] %25
+    a[ g16 a] f8[ g]) g c[ d e]
+    d[ c16 d] h8[ d] c[ h16 c] a8[ c]
+    h4 g g( fis)
+    g a h8[ g a h]
+    c[ h16 c] a8[ d] g,4 c~ %30
+    c8[ h16 a] h8[ d] c[ h16 c] a8[ c]
+    h c4 h8 c2
+    a4( h) c g~
+    g1~
+    g~ %35
+    g~
+    g
+    g4 r r2\fermata \bar "|." %38 finis
+  }
+}
 
-% A -- gnus De -- i, qui tol -- lis pec -- ca -- ta mun -- di:
-% Mi -- se -- re -- re no -- bis.
-% A -- gnus De -- i, qui tol -- lis pec -- ca -- ta mun -- di:
-% Mi -- se -- re -- re no -- bis.
-% A -- gnus De -- i, qui tol -- lis pec -- ca -- ta mun -- di:
-% Do -- na no -- bis pa -- cem.
+A-XIIIAgnusSopranoLyrics = \lyricmode {
+  A -- gnus De -- i, qui
+  tol -- lis pec -- ca -- ta mun -- di:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no -- bis. %5
+
+  A -- gnus %12
+  De -- i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  %15
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no --
+  bis.
+
+  Do -- na %23
+  no -- bis pa --
+  cem, pa -- %25
+  cem, pa --
+  _ _ _ _
+  _ cem, pa --
+  cem, pa -- _
+  _ _ cem, pa -- %30
+  _ _ _
+  _ _ _ cem,
+  pa -- cem, pa --
+
+  cem. %38 finis
+}

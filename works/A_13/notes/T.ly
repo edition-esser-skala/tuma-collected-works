@@ -301,3 +301,198 @@ A-XIIICredoTenoreLyrics = \lyricmode {
   a --
   men. %69 finis
 }
+
+A-XIIISanctusTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XIIISanctus
+    \mvTr c1\fE^\tutti
+    c2 r
+    d( e)
+    d r
+    d( c) %5
+    h c4 c8 c
+    c4 cis fis, h \noBreak
+    h1\fermata \bar "||"
+    \tempoA-XIIIPleni r8 e e d e4 e8 e \noBreak
+    e,4( c') h2 %10
+    r4 r8 h16[ c] \once \tieDashed d4~ d16[ c] a([ h)]
+    c8 c[ c, c'] h[ b c, b']
+    a16 g f8 r a( g4) a4
+    h h a8 a h4
+    g8 g g4 g8 c c c %15
+    c4 c c2
+    c1\fermata \bar "|." %17 finis
+  }
+}
+
+A-XIIISanctusTenoreLyrics = \lyricmode {
+  San --
+  ctus,
+  san --
+  ctus,
+  san -- %5
+  ctus Do -- mi -- nus
+  De -- us Sa -- ba --
+  oth.
+  Ple -- ni sunt coe -- li et
+  ter -- ra %10
+  glo -- _ ri --
+  a, glo -- _
+  _ ri -- a, glo -- ri --
+  a, glo -- ri -- a, glo --
+  ri -- a tu -- a, o -- san -- na %15
+  in ex -- cel --
+  sis. %17 finis
+}
+
+A-XIIIBenedictusTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key a \minor \time 3/2 \autoBeamOff \tempoA-XIIIBenedictus
+    r2 \mvTr c\pE^\solo a
+    h a gis
+    a4( gis) a2 r
+    r c c
+    d c h %5
+    c4( h) c2 r
+    r r e
+    e d4( cis) d2
+    d c h
+    c1 \once \tieDashed e2~ %10
+    e1 d2
+    e1 r2
+    r e e
+    f4( e) f2 r
+    r r d %15
+    e4( d) e2 c
+    c h h
+    h e, a~
+    a a gis
+    a r r %20
+    R1.*3
+    \mvTr e'2\fE^\tutti e e
+    d1 d2 %25
+    e e r
+    r e e
+    d d r
+    r c c
+    c c c %30
+    d d1
+    e2 e d
+    e1( d2)
+    e1.\fermata \bar "|." %34 finis
+  }
+}
+
+A-XIIIBenedictusTenoreLyrics = \lyricmode {
+  Be -- ne --
+  di -- ctus, qui
+  ve -- nit,
+  be -- ne --
+  di -- ctus, qui %5
+  ve -- nit
+  in
+  no -- mi -- ne,
+  no -- mi -- ne
+  Do -- _ %10
+  mi --
+  ni,
+  be -- ne --
+  di -- ctus,
+  qui %15
+  ve -- nit, qui
+  ve -- nit in
+  no -- mi -- ne __
+  Do -- mi --
+  ni. %20
+
+  O -- san -- na %24
+  in ex -- %25
+  cel -- sis,
+  in ex --
+  cel -- sis,
+  in ex --
+  cel -- sis, in %30
+  ex -- cel --
+  sis, in ex --
+  cel --
+  sis. %34 finis
+}
+
+A-XIIIAgnusTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XIIIAgnus
+    R1*5 %%
+    r2 r4 \mvTr h8\pE^\solo h
+    h4 e,8 e' cis cis16 cis cis8 cis
+    d4 d r a8 a
+    b4 b r es8 d
+    cis4 d d( cis) %10
+    d r r2
+    r r4 \mvTr d8\fE^\tutti d
+    d4 d8 d d4 c8 c
+    e4. e8 d4 d
+    r h8 h h4. h8 %15
+    c2 c
+    c( d4) e
+    d1 \noBreak
+    e\fermata \bar "||"
+    \tempoA-XIIIDona c4. c8 g4 g \noBreak %20
+    a2 g8 g([ a h]
+    c[ d]) e([ c)] c4( h)
+    c \once \tieDashed e~ e d8[ c]
+    d4. c8 c[( a d c]
+    h[ a16 g] c4) c2 %25
+    c4 h r8 c4 c8
+    g4 g a2
+    g8 h([ c d] e[ d16 e] c8) a
+    d2 d4 r
+    r2 c4. c8 %30
+    g4 g a2
+    g4 r r8 c([ d e]
+    d[ c16 d] h8) d g, c c4
+    h8 h[ c d] e2~
+    e8[ d16 e] a,8[ c] d2~ %35
+    d8[ c16 d] g,8[ h] c2
+    h8[ g] c2 h4
+    c r r2\fermata \bar "|." %38 finis
+  }
+}
+
+A-XIIIAgnusTenoreLyrics = \lyricmode {
+  A -- gnus %6
+  De -- i, qui tol -- lis pec -- ca -- ta
+  mun -- di: Mi -- se --
+  re -- re, mi -- se --
+  re -- re no -- %10
+  bis.
+  A -- gnus
+  De -- i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re, %15
+  mi -- se --
+  re -- re
+  no --
+  bis.
+  Do -- na no -- bis %20
+  pa -- cem, pa --
+  cem, pa --
+  cem, pa -- _
+  _ cem, pa --
+  cem, %25
+  pa -- cem, do -- na
+  no -- bis pa --
+  cem, pa -- cem,
+  pa -- cem,
+  do -- na %30
+  no -- bis pa --
+  cem, pa --
+  cem, pa -- cem, pa --
+  cem, pa -- _
+  _ _ %35
+  _ _
+  _ _ _
+  cem. %38 finis
+}

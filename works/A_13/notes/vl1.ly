@@ -57,7 +57,7 @@ A-XIIIGloriaViolinoI = {
     \tempoA-XIIIQuoniam e''8. e16 d8 e c d16 e f4 \noBreak
     e8 e4 e8 d4. e8
     c4. c8 h4 c \noBreak %25
-    c8 h16 a h4 c r\fermata \bar "||"
+    c8 h16 a h4 c r\fermata \bar "||" \pageBreakInPart
     \tempoA-XIIIAmen R1*2
     g4. g8 e c16 d e f e fis
     g8 a h16 c a h c2~ %30
@@ -144,5 +144,102 @@ A-XIIICredoViolinoI = {
     g1
     g4 r c2
     c1\fermata \bar "|." %69 finis
+  }
+}
+
+A-XIIISanctusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XIIISanctus
+    g'2\fE a
+    g g16(\p a) e( f) g( c) h( a)
+    h2\f c
+    h d16(\p e) h( c) d( e) h( c)
+    d4\f h a2 %5
+    gis a
+    a4 g fis2 \noBreak
+    e1\fermata \bar "||"
+    \tempoA-XIIIPleni r8 c' c h c4 c8 c \noBreak
+    c,2 d %10
+    R1*2
+    r8 d' d, d' cis c d, c'
+    h16 a g8 r h16 c \once \tieDashed d4~ d16 c a h
+    c8 c4 h8 c g g g %15
+    a4 g a2
+    g1\fermata \bar "|." %17 finis
+  }
+}
+
+A-XIIIBenedictusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key a \minor \time 3/2 \tempoA-XIIIBenedictus
+    R1.*2
+    r4 a''\pE c, a' h, gis'
+    a2 a, r
+    R1. %5
+    r4 c' e, c' d, h'
+    c2 c, r
+    R1.*4 %11
+    r4 h' gis h e, h'
+    c2 a, r
+    R1.*6 %19
+    r4 a'\fE e a a, g'! %20
+    f d b'( d b a)
+    gis e, d'( f e d)
+    c a \appoggiatura c8 h1\trill
+    a2 c1
+    c h2 %25
+    c4 c' e, c' d, h'
+    c2 c, r
+    r4 g' h, g' a, fis'
+    g2 g, r
+    R1.*2 %31
+    r4 c' e, c' d, h'
+    c c, e, c' d, h'
+    c2 c, r\fermata \bar "|." %34 finis
+  }
+}
+
+A-XIIIAgnusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XIIIAgnus
+    r8 g''\p r gis r a r a
+    r a r a r gis r gis
+    r gis r gis r a r a
+    r a r c r dis, r e
+    r e r dis r e r e %5
+    r f! r e r e r dis
+    r e r g r g r g
+    r f r f r f r f
+    r es r es r es r es
+    r e r f r e r e %10
+    r f\fE r f r es r d
+    r d r cis d4 a
+    a g g c
+    c2. h4
+    R1 %15
+    r4 c8 c b2
+    a h4 c
+    c h8 a h2 \noBreak
+    c1\fermata \bar "||"
+    \tempoA-XIIIDona R1*3 %22
+    r2 c4. c8
+    g4 g a2
+    g4 r r8 a h c %25
+    a g16 a f8 g g c d e
+    d c16 d h8 d c h16 c a8 c
+    h4 g2 fis4
+    g a h8 g a h
+    c h16 c a8 d g,4-\critnote \once \tieDashed c~ %30
+    c8 h16 a h8 d c h16 c a8 c
+    h c4 h8 c2
+    a4 h c g
+    g8 d e f g f16 g e8 g
+    \once \tieDashed f2~ f8 e16 f d8 f %35
+    \once \tieDashed e2~ e8 d16 e c8 e
+    d4 e d2
+    e4 r r2\fermata \bar "|." %38 finis
   }
 }

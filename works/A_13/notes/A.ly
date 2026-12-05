@@ -300,3 +300,141 @@ A-XIIICredoAltoLyrics = \lyricmode {
   a --
   men. %69 finis
 }
+
+A-XIIISanctusAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XIIISanctus
+    \mvTr e2(\fE^\tuttiE f)
+    e r
+    g1
+    g2 r
+    gis( e) %5
+    e e4 e8 e
+    e4 e e dis \noBreak
+    e1\fermata \bar "||"
+    \tempoA-XIIIPleni r8 g g g g4 g8 g \noBreak
+    g4( fis) g2 %10
+    R1*3
+    r8 g[ g, g'] fis[ f g, f']
+    e16 d c8 d4 c8 e e e %15
+    f4 c c( f)
+    e1\fermata \bar "|." %17 finis
+  }
+}
+
+A-XIIISanctusAltoLyrics = \lyricmode {
+  San --
+  ctus,
+  san --
+  ctus,
+  san -- %5
+  ctus Do -- mi -- nus
+  De -- us Sa -- ba --
+  oth.
+  Ple -- ni sunt coe -- li et
+  ter -- ra %10
+
+  glo -- _ %14
+  _ ri -- a tu -- a, o -- san -- na %15
+  in ex -- cel --
+  sis. %17 finis
+}
+
+A-XIIIBenedictusAlto = {
+  \relative c' {
+    \clef treble
+    \key a \minor \time 3/2 \autoBeamOff \tempoA-XIIIBenedictus
+    R1.*23 %23
+    \mvTr a'2\fE^\tutti a g
+    a1 g2 %25
+    g g r
+    r g g
+    g g r
+    r g g
+    a a g %30
+    a g1
+    g2 g g
+    g1.
+    g\fermata \bar "|." %34 finis
+  }
+}
+
+A-XIIIBenedictusAltoLyrics = \lyricmode {
+  O -- san -- na %24
+  in ex -- %25
+  cel -- sis,
+  in ex --
+  cel -- sis,
+  in ex --
+  cel -- sis, in %30
+  ex -- cel --
+  sis, in ex --
+  cel --
+  sis. %34 finis
+}
+
+A-XIIIAgnusAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XIIIAgnus
+    R1*11 %11
+    r2 r4 \mvTr f8\fE^\tutti f
+    f4 f8^\critnote f e4 e8 g
+    g4. g8 g4 g
+    r d8 d d4. d8 %15
+    g1
+    f2 g4 g
+    g1 \noBreak
+    g\fermata \bar "||"
+    \tempoA-XIIIDona R1 \noBreak %20
+    r2 r4 r8 d
+    e[ f] g[ f16 e] f8[ e16 f] d8[ f]
+    e4 g2 f4~
+    f e r2
+    r8 g4 g8 c,4 c %25
+    d2 c8 e([ f)] g
+    g2. fis4
+    g2 a
+    g4( fis) g8 h,[ c d]
+    e[ d16 e] f4. e16[ d] e4 %30
+    d g2 f4~
+    f8 e d4 e8 e[( f g]
+    f[ e16 f] d8) g \grace f e2
+    d8 d[ e f] g[ f16 g] e8[ g]
+    f2~ f8[ e16 f] d8[ f] %35
+    e2~ e8[ d16 e] c8[ e]
+    d4 e d2
+    e4 r r2\fermata \bar "|." %38 finis
+  }
+}
+
+A-XIIIAgnusAltoLyrics = \lyricmode {
+  A -- gnus %12
+  De -- i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re, %15
+  mi --
+  se -- re -- re
+  no --
+  bis.
+  %20
+  Pa --
+  _ _ _ _
+  cem, pa -- _
+  cem,
+  do -- na no -- bis %25
+  pa -- cem, pa -- cem,
+  do -- na
+  no -- bis
+  pa -- cem, pa --
+  _ _ _ _ %30
+  cem, pa -- _
+  cem, pa -- cem, pa --
+  cem, pa --
+  cem, pa -- _ _
+  _ _ %35
+  _ _
+  _ cem, pa --
+  cem. %38 finis
+}
