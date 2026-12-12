@@ -56,3 +56,102 @@ A-VIIIKyrieAltoLyrics = \lyricmode {
   son, e -- lei --
   son. %24 finis
 }
+
+A-VIIIGloriaAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 3/2 \autoBeamOff \tempoA-VIIIGloria
+    \mvTr e2\fE^\tuttiE f1
+    f e2
+    e4 e f( e) f( e)
+    d2 e4( d) e( d)
+    c2 e e %5
+    a fis fis
+    g4 g a( g) a( g)
+    fis2 g4( fis) g( fis)
+    e2 g g
+    fis1. %10
+    e
+    fis2 g1~
+    g fis2
+    e fis1
+    e2 r r %15
+    R1.
+    gis2 e e
+    e4( fis) gis2 r
+    gis4 gis e2. e4
+    e2 r r %20
+    e1 e2
+    f!( g!) a2~
+    a a( gis)
+    a r r \noBreak
+    R1.\fermata \bar "||" %25
+    \time 4/4 \tempoA-VIIIQuiTollis \newSpacingSection
+      g2 g4 g8 g \noBreak
+    g4 g g g
+    g g8 g f f f f
+    e e e4 d r
+    r a' a a8 a %30
+    g4 g8 g fis4 fis
+    r g8\p g fis4 fis
+    r fis8 fis e4 e
+    r e8\f e fis4 e \noBreak
+    e( dis) e r\fermata \bar "||" %35
+    \tempoA-VIIIQuoniam g8. g16 a8 a a g a([ f)] \noBreak
+    g r r4 r2
+    r8 g g g16 g g8 g16 g g8 g
+    a g g([ fis)] g g a fis!
+    g4 g8 g g2 %40
+    g8 r r4 r8 g4( a8
+    f!) g \once \tieDashed g4~ g8 g g4
+    g8 r r4 r2
+    g8 g g4 g8 r r4\fermata \bar "|." %44 finis
+  }
+}
+
+A-VIIIGloriaAltoLyrics = \lyricmode {
+  Pax ho --
+  mi -- ni --
+  bus bo -- nae vo --
+  lun -- ta -- _
+  tis, be -- ne -- %5
+  di -- ci -- mus
+  te, glo -- ri -- fi --
+  ca -- _ mus
+  te, pro -- pter
+  ma -- %10
+  gnam
+  glo -- _
+  ri --
+  am tu --
+  am, %15
+
+  Do -- mi -- ne
+  Fi -- li
+  u -- ni -- ge -- ni --
+  te, %20
+  Je -- su
+  Je -- su __
+  Chri --
+  ste.
+  %25
+  Qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Su -- sci -- pe de -- pre -- ca -- ti --
+  o -- nem no -- stram.
+  Qui se -- des ad %30
+  dex -- te -- ram Pa -- tris:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no -- bis. %35
+  Quo -- ni -- am tu so -- lus san --
+  ctus,
+  tu so -- lus al -- tis -- si -- mus, Je -- su,
+  Je -- su Chri -- ste, in glo -- ri --
+  a De -- i Pa -- %40
+  tris, a --
+  men, a -- men, a --
+  men,
+  a -- men, a -- men. %44 finis
+}

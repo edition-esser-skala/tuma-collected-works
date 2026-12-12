@@ -29,3 +29,24 @@ A-VIIIKyrieClarinoI = {
     e r r4 r2\fermata \bar "|." %24 finis
   }
 }
+
+A-VIIIGloriaClarinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 3/2 \tempoA-VIIIGloria
+    R1.*24 \noBreak %24
+    R1.\fermata \bar "||" %25
+    \time 4/4 \tempoA-VIIIQuiTollis \newSpacingSection
+      R1*9 \noBreak %34
+    R1\fermata \bar "||" %35
+    \tempoA-VIIIQuoniam e'8\fE e16 e e4 r8 g f4\trill \noBreak
+    e8 r r4 r2
+    r8 g g g16 g g4 r8 g
+    \pa a g4 fis8 \pd g4 r8 fis
+    g4 r8 g e e e4 %40
+    d8 r r4 r2
+    r4 g8 f16 e d8 e d4
+    c8 r r4 r2
+    \pa g'8 f16 e d4 \pd c8 r r4\fermata \bar "|." %44 finis
+  }
+}

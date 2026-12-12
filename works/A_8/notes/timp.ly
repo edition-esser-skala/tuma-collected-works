@@ -25,3 +25,24 @@ A-VIIIKyrieTimpani = {
     c r r4 r2\fermata \bar "|."
   }
 }
+
+A-VIIIGloriaTimpani = {
+  \relative c {
+    \clef bass
+    \key c \major \time 3/2 \tempoA-VIIIGloria
+    R1.*24 \noBreak %24
+    R1.\fermata \bar "||" %25
+    \time 4/4 \tempoA-VIIIQuiTollis \newSpacingSection
+      R1*9 \noBreak %34
+    R1\fermata \bar "||" %35
+    \tempoA-VIIIQuoniam c8\fE c16 c c8 r r2 \noBreak
+    c8 r r4 r2
+    r8 c c c g4 r
+    r2 g8 r r4
+    g8 r r g c4 r
+    g8 r r4 r2
+    r4 r8 c g c g g16 g
+    c8 r r4 r2
+    g8 c g g16 g c8 r r4\fermata \bar "|."
+  }
+}

@@ -1,6 +1,9 @@
 \version "2.26.0"
 
 tempoA-VIIIKyrie = \tempoMarkup "Vivace"
+tempoA-VIIIGloria = \tempoMarkup "Andante"
+  tempoA-VIIIQuiTollis = \tempoMarkup "Adagio"
+  tempoA-VIIIQuoniam = \tempoMarkup "Allegro"
 
 \include "notes/clno1.ly"
 \include "notes/clno2.ly"
