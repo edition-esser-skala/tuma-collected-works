@@ -46,3 +46,38 @@ A-VIIIGloriaTimpani = {
     g8 c g g16 g c8 r r4\fermata \bar "|."
   }
 }
+
+A-VIIICredoTimpani = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-VIIICredo
+    c4\fE r r r8 g
+    c4 r8 g c4 r8 c
+    g4 r r2
+    R1
+    g8 r r4 r2 %5
+    g8 r r4 g8 r r4
+    g8 r r4 r2
+    R1
+    r2 g4 c
+    g g8 g c4 r \noBreak %10
+    r r8 g c r r4\fermata \bar "||"
+    \time 3/2 \tempoA-VIIIEtIncarnatus \newSpacingSection
+      R1.*24 \noBreak %35
+    R1.\fermata \bar "||"
+    \time 4/4 \tempoA-VIIIEtResurrexit \newSpacingSection
+      c8\fE c16 c c4 r2 \noBreak
+    c4 r8 g c4 r8 g
+    c4 r g r
+    R1 %40
+    r2 g8 r r4
+    g8 r r4 g8 r r g
+    c4 r r2
+    r r4 c
+    g g8 g g4 r %45
+    r2 r4 r8 g
+    c4 r r2
+    g8 r r g c c g g16 g
+    c8 r r4 r2\fermata \bar "|." %49 finis
+  }
+}

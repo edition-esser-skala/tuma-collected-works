@@ -155,3 +155,111 @@ A-VIIIGloriaAltoLyrics = \lyricmode {
   men,
   a -- men, a -- men. %44 finis
 }
+
+A-VIIICredoAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIICredo
+    \mvDl g'4\fE^\tuttiE g8 e g a g g
+    e g g g16 g g8([ f] e8.) e16
+    d8 g g gis gis4 gis
+    e a~ a8 g fis8. fis16
+    g8 r r4 r2 %5
+    r8 g a fis g4 a8 fis
+    g g, r4 r8 h' c([ h)]
+    c r r4 r8 g a([ g)]
+    a a f([ a)] g4 g
+    g2 g8 r r4 \noBreak %10
+    R1\fermata \bar "||"
+    \time 3/2 \tempoA-VIIIEtIncarnatus \newSpacingSection
+      R1. \noBreak
+    as1 g2~
+    g4 c, f1
+    g1. %15
+    g2 r r
+    r r g
+    as1.
+    g
+    f1( g2) %20
+    fis1 \once \tieDashed g2~
+    g fis1
+    g2 r r
+    R1.
+    b2. a4 g2 %25
+    a g( a)
+    d, r r
+    as'1.
+    g
+    as %30
+    g1 r2
+    r es\pocoP d
+    c1 c2
+    d1.~
+    d2 r r \noBreak %35
+    R1.\fermata \bar "||"
+    \time 4/4 \tempoA-VIIIEtResurrexit \newSpacingSection
+      r8 g\fE g g a a a4
+    g8 g g8. g16 g4 r8 g
+    g g g fis g4 g
+    gis4. gis8 a4 a %40
+    a8( g4) fis8 g4 a8 fis
+    g4 a8 fis g4 g
+    g8 g g g g4 f
+    r a8 a g2~
+    g4 g r g %45
+    a e8 g a f g8. g16
+    g8 r r g a r r fis
+    g r r g4 g8 g4
+    g8 r r4 r2\fermata \bar "|." %49 finis
+  }
+}
+
+A-VIIICredoAltoLyrics = \lyricmode {
+  Cre -- do ex Pa -- tre na -- tum
+  an -- te o -- mni -- a sae -- cu --
+  la, De -- um de De -- o,
+  lu -- men __ de lu -- mi --
+  ne, %5
+  qui pro -- pter no -- stram sa --
+  lu -- tem de -- scen --
+  dit, de -- scen --
+  dit, de -- scen -- dit de
+  coe -- lis. %10
+
+  De Spi -- %13
+  ri -- tu
+  San -- %15
+  cto
+  et
+  ho --
+  mo,
+  ho -- %20
+  mo fa --
+  ctus
+  est.
+
+  e -- ti -- am %25
+  pro no --
+  bis,
+  pas --
+  _
+  _ %30
+  sus
+  et se --
+  pul -- tus
+  est. __
+
+  Cre -- do in u -- nam san --  %37
+  ctam ca -- tho -- li -- cam et
+  a -- po -- sto -- li -- cam Ec --
+  cle -- si -- am, Ec -- %40
+  cle -- si -- am, et ex --
+  pe -- cto, ex -- pe -- cto
+  re -- sur -- re -- cti -- o -- nem
+  mor -- tu -- o --
+  rum, et %45
+  vi -- tam ven -- tu -- ri sae -- cu --
+  li, a -- men, a --
+  men, a -- men, a --
+  men. %49 finis
+}

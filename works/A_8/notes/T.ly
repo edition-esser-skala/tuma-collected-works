@@ -155,3 +155,111 @@ A-VIIIGloriaTenoreLyrics = \lyricmode {
   men,
   a -- men, a -- men. %44 finis
 }
+
+A-VIIICredoTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIICredo
+    \mvDl e8\fE^\tuttiE e d c e4 d8 d
+    e e d h g8. g16 g8 g
+    g g d' d d d d d
+    c16([ h)] c8 c e d d16 d d8 d
+    h r r4 r2 %5
+    r8 d d d d4 d8 d
+    d h r4 r8 d e([ d)]
+    e r r4 r8 e f([ e)]
+    f4 d d( e
+    d2) c8 r r4 \noBreak %10
+    R1\fermata \bar "||"
+    \time 3/2 \tempoA-VIIIEtIncarnatus \newSpacingSection
+      R1. \noBreak
+    es2 es c
+    as1 c2
+    es1 es2 %15
+    d r r
+    r r d~
+    d1 d2
+    c1 c2
+    c2. c4 g2 %20
+    a! b4( c) d2
+    e!( d2.) d4
+    d2 r r
+    R1.
+    d2 d2. d4 %25
+    c c c1
+    b2 r r
+    c1 b4( as)
+    b1 as4( g)
+    f2 f'( es) %30
+    d es r
+    r c\pocoP d
+    es c1
+    h!1.~
+    h2 r r \noBreak %35
+    R1.\fermata \bar "||"
+    \time 4/4 \tempoA-VIIIEtResurrexit \newSpacingSection
+      r8 e\fE e e c f f e16([ d)] \noBreak
+    e8 e d c16 d e8 e r d
+    e d16 e c4 d8 r r d
+    d8. d16 d8 d c e e4 %40
+    d d8 d d4 d
+    d d d8 d d4
+    e c c c
+    r d d e
+    d8. d16 d4 r d8([ e)] %45
+    d4 c8 e d c d8. d16
+    e8 r r e f r r d
+    d r r d( e) e d4
+    e8 r r4 r2\fermata \bar "|." %49 finis
+  }
+}
+
+A-VIIICredoTenoreLyrics = \lyricmode {
+  Cre -- do De -- um ve -- rum
+  de De -- o ve -- ro, ge -- ni -- tum non
+  fa -- ctum, con -- sub -- stan -- ti -- a -- lem
+  Pa -- tri, per quem o -- mni -- a fa -- cta
+  sunt, %5
+  qui pro -- pter no -- stram sa --
+  lu -- tem de -- scen --
+  dit, de -- scen --
+  dit de coe --
+  lis. %10
+
+  Et in -- car -- %13
+  na -- _
+  _ tus %15
+  est
+  ex __
+  Ma --
+  ri -- a
+  Vir -- gi -- ne, %20
+  et ho -- mo
+  fa -- ctus
+  est.
+
+  sub Pon -- ti -- %25
+  o Pi -- la --
+  to
+  pas -- _
+  _ _
+  _ _ %30
+  _ sus
+  et se --
+  pul -- tus
+  est. __
+
+  Et re -- sur -- re -- xit, re -- sur -- %37
+  re -- xit ter -- ti -- a di -- e se --
+  cun -- dum Scri -- ptu -- ras, con --
+  fi -- te -- or u -- num ba -- ptis -- %40
+  ma in re -- mis -- si --
+  o -- nem pec -- ca -- to --
+  rum, et vi -- tam
+  ven -- tu -- ri
+  sae -- cu -- li, et %45
+  vi -- tam ven -- tu -- ri sae -- cu --
+  li, a -- men, a --
+  men, a -- men, a --
+  men. %49 finis
+}

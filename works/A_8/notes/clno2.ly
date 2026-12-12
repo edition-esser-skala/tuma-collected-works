@@ -50,3 +50,53 @@ A-VIIIGloriaClarinoII = {
     d'8 c g g16 g e8 r r4\fermata \bar "|." %44 finis
   }
 }
+
+A-VIIICredoClarinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIICredo
+    e'4\fE r e8 d16 c g4
+    g r r c
+    g r r2
+    e'8 e16 e e4 r d8 d
+    d4 r r e8 d %5
+    d4 r r r8 d
+    d4 r r2
+    R1
+    r2 g,4 g8 g
+    g4 g8 g g r r4 \noBreak %10
+    r r8 g g r r4\fermata \bar "||"
+    \time 3/2 \tempoA-VIIIEtIncarnatus \newSpacingSection
+      R1.*3
+    c1 c2 %15
+    g r r
+    g r r
+    R1.*4 %21
+    r2 d' d
+    g, r r
+    g r r
+    g r r %25
+    R1.
+    g2 r r
+    R1.*4 %31
+    c,2 r r
+    c\pocoP c c
+    g g g
+    g g g \noBreak %35
+    g1 r2\fermata \bar "||"
+    \time 4/4 \tempoA-VIIIEtResurrexit \newSpacingSection
+      e''8\fE e16 e e4 r2 \noBreak
+    e8 e16 e d4 e r8 d
+    e4 c d r
+    r8 e, e e16 e e4 r %40
+    r2 r8 d' d d16 d
+    d4 d8 d d4 g,8 g
+    c4 r r2
+    r r4 g
+    g8 g16 g g8 g g4 r %45
+    r2 r4 r8 g
+    g r r c c r r d
+    d r r g, g c g4
+    g8 r r4 r2\fermata \bar "|." %49 finis
+  }
+}

@@ -82,3 +82,61 @@ A-VIIIGloriaViolinoII = {
     f\f e d4 e8 r r4\fermata \bar "|." %44 finis
   }
 }
+
+A-VIIICredoViolinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIICredo
+    c'16\fE g' f e g f e d c g' f e d e f d
+    e c, e f g d' e f e g a h c g f e
+    d g, g' a h a gis a gis fis e d e d c h
+    c a h c d e fis g a c, h g' a, fis'!( e fis)
+    g, g' a h c a e fis g h, c d e c h a %5
+    g h' a g a d, a' c h h a g a d, a' c
+    h8 d, h([ d)] g,16 g' a h c g a h
+    c8 g e([ g)] c,16 c d e f c d e
+    f8 c a([ c)] h16 g' a h c g f e
+    d c'( h c) d, h'( a h) c c, d e f d a h \noBreak %10
+    c e, f g a f e d c8 r r4\fermata \bar "||"
+    \time 3/2 \tempoA-VIIIEtIncarnatus \newSpacingSection
+      es'2 g h,!\trill \noBreak
+    \tieDashed c1.~
+    c~ \tieSolid
+    c2 es1 %15
+    d2 r4 g,\p d( es)
+    \slurDashed h!( c) d( es) \slurSolid h! h'!
+    h1.\f
+    c2 c b
+    as4 b c1~ %20
+    c2 b4( a) b2
+    a a1\trill
+    g2 d'4(\p b) a( c)
+    b g, g'(\f b) b( d)
+    g2 g, r %25
+    R1.
+    r4 g b d g2~
+    g4 c,-\parenthesize-! f( e!) f2~
+    f4 b,-\parenthesize-! \once \slurDashed es( d) es2~
+    es des c %30
+    h! c4 c g es
+    c2 as'\pocoP g~
+    g f1\trill
+    g4 h,!-! h( c) g( a)
+    h!2 h4( c) g( a) %35
+    h!2 g r\fermata \bar "||"
+    \time 4/4 \tempoA-VIIIEtResurrexit \newSpacingSection
+      r16 g''\fE f e c' g f e a g f g a h c d \noBreak
+    g, g f e d e f g e c d e d g, g' f
+    e g a h c h c d h d, h' a g d h' a
+    gis fis gis a h c a h c e, fis? gis? a e fis! g? %40
+    a c h g^\critnote a, g' a, fis' g g, h c d c h a
+    h g h c d c h a h d e fis g g a h
+    c g a h c g a b a c, d e f a, b c
+    f, d' fis g a a h c h g a h c g f e
+    d d e fis g h, c d g, h, c d g, g'' c, g' %45
+    a f d g e c e g a c( h c) d, h'( a h)
+    c g a h c e, f g a a h c d fis, g a
+    h d, e f g h, c d e8 c'4 h8\trill
+    c r r4 r2\fermata \bar "|." %49 finis
+  }
+}

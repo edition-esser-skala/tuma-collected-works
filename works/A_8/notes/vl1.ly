@@ -82,3 +82,61 @@ A-VIIIGloriaViolinoI = {
     h\f c4 h8 c r r4\fermata \bar "|." %44 finis
   }
 }
+
+A-VIIICredoViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIICredo
+    c'16\fE g' f e g f e d c g' f e d e f d
+    e c, e f g d' e f e g a h c g f e
+    d g, g' a h a gis a gis fis e d e d c h
+    c a h c d e fis g a c, h g' a, fis'!( e fis)
+    g, g' a h c a e fis g h, c d e c h a %5
+    g h' a g a d, a' c h h a g a d, a' c
+    h d, e fis g d e fis g g a h c g a h
+    c g, a h c g' a h c c, d e f c d e
+    f g a g f g a d h g a h c g f e
+    d c'( h c) d, h'( a h) c c, d e f d a h \noBreak %10
+    c e, f g a f e d c8 r r4\fermata \bar "||"
+    \time 3/2 \tempoA-VIIIEtIncarnatus \newSpacingSection
+      es'2 g h,!\trill \noBreak
+    c r4 as'( g b)
+    as2 r4 c, c( f)
+    es2 r4 c \once \slurDashed c( c') %15
+    \appoggiatura c8 h!4 g d(\p es) h!( c)
+    d( es) h!( c) d g,
+    as'2\f r4 h,! h( as'!)
+    g2 r4 g g( c,)
+    as'2 r4 as g( c,) %20
+    fis2 r4 a g( b,)
+    a2 r4 fis' a,( fis')
+    g d'-!\pE b( g) fis( a)
+    g2 g,4(\fE b) b( d)
+    g2 r4 d' d,( d') %25
+    c2 r4 c d,( c')
+    b g, b d \once \tieDashed g2~
+    g4 c,-! f( c) b( as)
+    b2 r4 b as( g)
+    as2 r4 as f( as) %30
+    d,2 es4 c' g es
+    c2 r4 as'\pocoP d,( g)
+    c,2 r4 c f( c)
+    h! g'-! d( es) h!( c)
+    d g-! d( es) h!( c) \noBreak %35
+    d2 g, r\fermata \bar "||"
+    \time 4/4 \tempoA-VIIIEtResurrexit \newSpacingSection
+      r16 g''\fE f e c' g f e a g f g a h c d \noBreak
+    g, g f e d e f g e c d e d g, g' f
+    e g a h c h c d h d, h' a g d h' a
+    gis fis gis a h c a h c e, fis? gis? a e fis! g? %40
+    a c h g^\critnote a, g' a, fis' g g, h c d c h a
+    h g h c d c h a h d e fis g g a h
+    c g a h c g a b a c, d e f a, b c
+    f, d' fis g a a h c h g a h c g f e
+    d d e fis g h, c d g, h, c d g, g'' c, g' %45
+    a f d g e c e g a c( h c) d, h'( a h)
+    c g a h c e, f g a a h c d fis, g a
+    h d, e f g h, c d e8 c'4 h8\trill
+    c r r4 r2\fermata \bar "|." %49 finis
+  }
+}

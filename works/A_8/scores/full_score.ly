@@ -72,70 +72,136 @@
   %     \midi { \tempo 4 = 90 }
   %   }
   % }
+  % \bookpart {
+  %   \section "2" "Gloria"
+  %   \addTocEntry
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup <<
+  %         \new Staff <<
+  %           \set Staff.instrumentName = \markup \center-column { "clno" "1, 2" }
+  %           \partCombine #'(0 . 10) \A-VIIIGloriaClarinoI \A-VIIIGloriaClarinoII
+  %         >>
+  %       >>
+  %       \new Staff {
+  %         \set Staff.instrumentName = "timp"
+  %         \A-VIIIGloriaTimpani
+  %       }
+  %       \new StaffGroup <<
+  %         \new GrandStaff <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-VIIIGloriaViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-VIIIGloriaViolinoII
+  %           }
+  %         >>
+  %       >>
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "S"
+  %           \new Voice = "Soprano" { \dynamicUp \A-VIIIGloriaSoprano }
+  %         }
+  %         \new Lyrics \lyricsto Soprano \A-VIIIGloriaSopranoLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "A"
+  %           \new Voice = "Alto" { \dynamicUp \A-VIIIGloriaAlto }
+  %         }
+  %         \new Lyrics \lyricsto Alto \A-VIIIGloriaAltoLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "T"
+  %           \new Voice = "Tenore" { \dynamicUp \A-VIIIGloriaTenore }
+  %         }
+  %         \new Lyrics \lyricsto Tenore \A-VIIIGloriaTenoreLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "B"
+  %           \new Voice = "Basso" { \dynamicUp \A-VIIIGloriaBasso }
+  %         }
+  %         \new Lyrics \lyricsto Basso \A-VIIIGloriaBassoLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "org" "b" }
+  %           % \transpose c c,
+  %           \A-VIIIGloriaOrgano
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-VIIIGloriaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 200 } %60 – 90
+  %   }
+  % }
   \bookpart {
-    \section "2" "Gloria"
+    \section "3" "Credo"
     \addTocEntry
     \score { %\articulate
       <<
         \new StaffGroup <<
           \new Staff <<
             \set Staff.instrumentName = \markup \center-column { "clno" "1, 2" }
-            \partCombine #'(0 . 10) \A-VIIIGloriaClarinoI \A-VIIIGloriaClarinoII
+            \partCombine #'(0 . 10) \A-VIIICredoClarinoI \A-VIIICredoClarinoII
           >>
         >>
         \new Staff {
           \set Staff.instrumentName = "timp"
-          \A-VIIIGloriaTimpani
+          \A-VIIICredoTimpani
         }
         \new StaffGroup <<
           \new GrandStaff <<
             \set GrandStaff.instrumentName = "vl"
             \new Staff {
               \set Staff.instrumentName = "1"
-              \A-VIIIGloriaViolinoI
+              \A-VIIICredoViolinoI
             }
             \new Staff {
               \set Staff.instrumentName = "2"
-              \A-VIIIGloriaViolinoII
+              \A-VIIICredoViolinoII
             }
           >>
         >>
         \new ChoirStaff <<
           \new Staff {
             \set Staff.instrumentName = "S"
-            \new Voice = "Soprano" { \dynamicUp \A-VIIIGloriaSoprano }
+            \new Voice = "Soprano" { \dynamicUp \A-VIIICredoSoprano }
           }
-          \new Lyrics \lyricsto Soprano \A-VIIIGloriaSopranoLyrics
+          \new Lyrics \lyricsto Soprano \A-VIIICredoSopranoLyrics
 
           \new Staff {
             \set Staff.instrumentName = "A"
-            \new Voice = "Alto" { \dynamicUp \A-VIIIGloriaAlto }
+            \new Voice = "Alto" { \dynamicUp \A-VIIICredoAlto }
           }
-          \new Lyrics \lyricsto Alto \A-VIIIGloriaAltoLyrics
+          \new Lyrics \lyricsto Alto \A-VIIICredoAltoLyrics
 
           \new Staff {
             \set Staff.instrumentName = "T"
-            \new Voice = "Tenore" { \dynamicUp \A-VIIIGloriaTenore }
+            \new Voice = "Tenore" { \dynamicUp \A-VIIICredoTenore }
           }
-          \new Lyrics \lyricsto Tenore \A-VIIIGloriaTenoreLyrics
+          \new Lyrics \lyricsto Tenore \A-VIIICredoTenoreLyrics
 
           \new Staff {
             \set Staff.instrumentName = "B"
-            \new Voice = "Basso" { \dynamicUp \A-VIIIGloriaBasso }
+            \new Voice = "Basso" { \dynamicUp \A-VIIICredoBasso }
           }
-          \new Lyrics \lyricsto Basso \A-VIIIGloriaBassoLyrics
+          \new Lyrics \lyricsto Basso \A-VIIICredoBassoLyrics
         >>
         \new StaffGroup <<
           \new Staff {
             \set Staff.instrumentName = \markup \center-column { "org" "b" }
             % \transpose c c,
-            \A-VIIIGloriaOrgano
+            \A-VIIICredoOrgano
           }
         >>
-        \new FiguredBass { \A-VIIIGloriaBassFigures }
+        \new FiguredBass { \A-VIIICredoBassFigures }
       >>
       \layout { }
-      \midi { \tempo 4 = 200 } %60 – 90
+      \midi { \tempo 4 = 90 } %150 – 90
     }
   }
 }

@@ -50,3 +50,53 @@ A-VIIIGloriaClarinoI = {
     \pa g'8 f16 e d4 \pd c8 r r4\fermata \bar "|." %44 finis
   }
 }
+
+A-VIIICredoClarinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIICredo
+    g''4\fE r g8 f16 e d4
+    e r r e
+    d r r2
+    \pa e8 e16 e e4 \pd r \pa d8 d
+    d4 \pd r r \pa e8 fis \pd %5
+    g4 r r r8 fis
+    g4 r r2
+    R1
+    r2 d4 e8 e
+    d4 d8 d e r r4 \noBreak %10
+    r r8 d e r r4\fermata \bar "||"
+    \time 3/2 \tempoA-VIIIEtIncarnatus \newSpacingSection
+      R1.*3
+    g1 g2 %15
+    g r r
+    \pao g, r r
+    R1.*4 %21
+    r2 \pa d' d \pd
+    d r r
+    \pao g, r r
+    d' r r %25
+    R1.
+    d2 r r
+    R1.*4 %31
+    \pao c,2 r r
+    c\pocoP c c
+    g g g
+    g g g \noBreak %35
+    g1 r2\fermata \bar "||"
+    \time 4/4 \tempoA-VIIIEtResurrexit \newSpacingSection
+      g''8\fE g16 g g4 r2 \noBreak
+    g8 g16 g g4 g r8 g
+    g4 g8 fis g4 r
+    r8 \pa e, e e16 e e4 \pd r %40
+    r2 r8 \pa d' d d16 d
+    d4 d8 d d4 \pd d8 d
+    e4 r r2
+    r r4 e
+    \pa d8 g,16 g g8 g g4 \pd r %45
+    r2 r4 r8 d'
+    e r r \pa c c \pd r r \pa d
+    d \pd r r d e e d4
+    e8 r r4 r2\fermata \bar "|." %49 finis
+  }
+}
