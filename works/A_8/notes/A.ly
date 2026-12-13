@@ -263,3 +263,310 @@ A-VIIICredoAltoLyrics = \lyricmode {
   men, a -- men, a --
   men. %49 finis
 }
+
+A-VIIISanctusAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIISanctus
+    r2 \mvTr g'8[\fE^\tuttiE g16( f)] e([ g) a( f)]
+    g8[ g16( f)] e([ g) a( f)] g2
+    g4 r r2
+    h8[ h16( a)] g([ h) c( a)] h8[ h16( a)] gis([ a) h( a)]
+    gis2 a4 r %5
+    r2 a
+    a4 a a2~
+    a4 g g8([ fis)] fis([ e)]
+    dis e4 dis8 e4 r \noBreak
+    R1\fermata \bar "||" %10
+    \time 3/4 \tempoA-VIIIPleni
+      e4 g g \noBreak
+    g g r
+    r r g
+    g g r
+    r r g( %15
+    a2) a4
+    g2.
+    g2 g4
+    a g2
+    g g4 %20
+    a f g
+    a a2~
+    a4 g f
+    g2 r4\fermata \bar "|." %24 finis
+  }
+}
+
+A-VIIISanctusAltoLyrics = \lyricmode {
+  San -- _
+  _ _ _
+  ctus,
+  san -- _ _ _
+  _ ctus %5
+  Do --
+  mi -- nus De --
+  us Sa -- _
+  _ _ ba -- oth.
+  %10
+  Ple -- ni sunt
+  coe -- li
+  sunt
+  coe -- li
+  glo -- %15
+  ri --
+  a,
+  glo -- ri --
+  a tu --
+  a. O -- %20
+  san -- na in
+  ex -- cel --
+  _ _
+  sis. %24 finis
+}
+
+A-VIIIBenedictusAlto = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 4/4 \autoBeamOff \tempoA-VIIIBenedictus
+    R1*2
+    \mvTr g'4.\fE^\tuttiE g8 fis4 fis8 fis
+    e4 e8 a a([ g]) fis fis
+    e4. e8 fis r r4 %5
+    r2 fis4. g8
+    gis fis fis16([ gis)] gis([ a)] a4 fis8 fis
+    fis e e16([ fis)] fis([ g)] g4 g8 g
+    fis fis r g e([ fis)] d([ e)]~
+    e d16 e fis8. fis16 fis8 r r4 %10
+    d8 dis e([ fis)] g dis! e([ fis)]
+    g([ a)] h4 a2~
+    a1
+    g4 g g8[ a16( gis)] a4~
+    a8[ h] a8. a16 g4 r8 g %15
+    a4 fis8 fis fis([ g)] fis([ g)]
+    fis4 r g4. a8
+    fis g e8. fis16 fis8 g h4~
+    h8[ a16( gis)] a4~ a8 g16 g fis8. fis16
+    e8 r r4 r2 %20
+    R1 \noBreak
+    R\fermata \bar "||"
+    \key c \major \tempoA-VIIIOsanna
+      g2 f4 g \noBreak
+    g e f2
+    g f4 g %25
+    g1~
+    g2 g\fermata \bar "|." %27 finis
+  }
+}
+
+A-VIIIBenedictusAltoLyrics = \lyricmode {
+  Be -- ne -- di -- ctus, qui %3
+  ve -- nit in no -- mi -- ne
+  Do -- mi -- ni, %5
+  be -- ne --
+  di -- ctus, be -- ne -- di -- ctus, qui
+  ve -- nit, be -- ne -- di -- ctus, qui
+  ve -- nit in no -- _
+  mi -- ne Do -- mi -- ni, %10
+  be -- ne -- di -- ctus, qui ve --
+  nit in no --
+
+  mi -- ne Do -- _
+  _ mi -- ni, in %15
+  no -- mi -- ne Do -- mi --
+  ni, in no --
+  mi -- ne Do -- mi -- ni, in no --
+  _ mi -- ne Do -- mi --
+  ni. %20
+
+  O -- san -- na %23
+  in ex -- cel --
+  sis, in ex -- %25
+  cel --
+  sis. %27 finis
+}
+
+A-VIIIAgnusAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIIAgnus
+    \mvTr a'4\fE^\tuttiE a f2
+    e4 e e e8 e
+    e4( d8) dis e4 e
+    f4. f8 e4 f
+    e2 e4 r %5
+    r2 e4. e8
+    fis4 fis8 fis g!4 g8 g
+    g4 fis8([ e)] fis4 fis
+    fis4. fis8 g4 e
+    e( dis) e r %10
+    r2 g4. g8
+    g2. f!8 f
+    f2 e4 g
+    g fis8[( e)] fis2
+    g r \noBreak %15
+    R1\fermata \bar "||"
+    \time 2/2 \tempoA-VIIIDona \newSpacingSection
+      r4 e g f \noBreak
+    e f g a
+    g f e g
+    f2 g %20
+    g r
+    R1*2
+    r4 g h a
+    g c h a %25
+    g1~
+    g2 a
+    h r
+    R1
+    r2 g~ %30
+    g fis
+    g4 g a e
+    f! f g d
+    e2 a
+    f( e) %35
+    e1
+    fis2. fis4
+    e2 e
+    a( g)
+    fis4 fis g e %40
+    d fis g e
+    fis2 g~
+    g fis
+    g r
+    R1*2 %46
+    g1
+    g
+    h4( a) g2
+    c,1 %50
+    d2 r
+    R1*3
+    a'1 %55
+    a
+    a2 e
+    f!4( e fis gis)
+    a2 r
+    R1*3 %62
+    r4 e g! fis
+    e a g fis
+    \once \tieDashed e1~ %65
+    e2 fis
+    g g
+    fis1
+    e2 c'
+    h1 %70
+    a~
+    a2 g~
+    g fis4 e
+    dis h e2~
+    e dis %75
+    e r
+    R1*3
+    r4 e g f! %80
+    e f g a
+    g f e g
+    f2 g
+    g1
+    g2 r4 g %85
+    a e fis2
+    g1
+    fis
+    g
+    g~ %90
+    g
+    g2 r
+    R1
+    g~
+    g %95
+    g2 r\fermata \bar "|." %96 finis
+  }
+}
+
+A-VIIIAgnusAltoLyrics = \lyricmode {
+  A -- gnus De --
+  i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re
+  no -- bis. %5
+  A -- gnus
+  De -- i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re
+  no -- bis. %10
+  A -- gnus
+  De -- i, qui
+  tol -- lis pec --
+  ca -- ta mun --
+  di: %15
+
+  Pa -- _ _
+  _ _ _ _
+  _ _ _ _
+  _ _ %20
+  cem,
+
+  pa -- _ _ %24
+  _ _ _ _ %25
+  _
+  _
+  cem,
+
+  do -- %30
+  _
+  na pa -- _ _
+  _ _ _ _
+  _ cem,
+  pa -- %35
+  cem,
+  do -- na
+  no -- bis
+  pa --
+  cem, pa -- _ _ %40
+  _ _ _ _
+  _ _
+  _
+  cem,
+
+  do -- %47
+  na
+  no -- bis
+  pa -- %50
+  cem,
+
+  do -- %55
+  na
+  no -- bis
+  pa --
+  cem,
+
+  pa -- _ _ %63
+  _ _ _ _
+  _ %65
+  _
+  _ cem,
+  pa --
+  cem, pa --
+  _ %70
+  cem, __
+  pa --
+  _ _
+  _ _ _
+  _ %75
+  cem,
+
+  pa -- _ _ %80
+  _ _ _ _
+  _ _ _ _
+  _ cem,
+  pa --
+  cem, pa -- %85
+  _ _ _
+  _
+  _
+  cem,
+  pa -- %90
+
+  cem,
+
+  pa --
+  %95
+  cem. %96 finis
+}

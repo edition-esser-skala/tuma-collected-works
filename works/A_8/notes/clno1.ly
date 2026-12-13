@@ -100,3 +100,100 @@ A-VIIICredoClarinoI = {
     e8 r r4 r2\fermata \bar "|." %49 finis
   }
 }
+
+A-VIIISanctusClarinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIISanctus
+    r2 g''4\fE r
+    g r g r
+    g r d r
+    d r r2
+    \pao d4 r c r %5
+    r2 e4 r
+    e r r2
+    R1*2 \noBreak
+    \pa e,8 e e e e4 \pd r\fermata \bar "||" %10
+    \time 3/4 \tempoA-VIIIPleni e'2 r4 \noBreak
+    e2 r4
+    R2.
+    d2 r4
+    e2 r4 %15
+    R2.*2
+    r4 r g
+    f8 e d2
+    c4 r r %20
+    R2.
+    \pa c,4 c c
+    c2.
+    c2 \pd r4\fermata \bar "|." %24 finis
+  }
+}
+
+A-VIIIBenedictusClarinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIIBenedictus
+    R1*21 \noBreak %21
+    R1\fermata \bar "||"
+    \tempoA-VIIIOsanna R1*2
+    g''2\fE f %25
+    e d4 e
+    d2 e\fermata \bar "|." %27 finis
+  }
+}
+
+A-VIIIAgnusClarinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIIAgnus
+    R1*12 %12
+    d'4\fE d8 d e4 r
+    R1
+    g4 r g r \noBreak %15
+    g r r2\fermata \bar "||"
+    \time 2/2 \tempoA-VIIIDona \newSpacingSection
+      e2 r \noBreak
+    e r
+    e r
+    r d %20
+    e r
+    R1*2
+    \pao g,2 r
+    \pao g r %25
+    \pao g r
+    R1
+    \pao g2 r
+    R1*11 %39
+    \pao d'2 r %40
+    \pao d r
+    \pao d r
+    \pao d r
+    d r
+    R1*2 %46
+    \pao g,2 r
+    \pao g r
+    \pao g r
+    R1 %50
+    \pao g2 r
+    R1*11 %62
+    \pao e2 r
+    \pao e r
+    \pao e r %65
+    R1*14 %79
+    e'2 r %80
+    e r
+    e r
+    r d
+    e1
+    d2 r %85
+    R1*4
+    d2 r %90
+    d d4 d
+    c2 r
+    R1
+    g'2 g4 e
+    d2 d4 d %95
+    e2 r\fermata \bar "|." %96 finis
+  }
+}

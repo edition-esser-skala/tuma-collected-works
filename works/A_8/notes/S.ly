@@ -265,24 +265,307 @@ A-VIIICredoSopranoLyrics = \lyricmode {
   men. %49 finis
 }
 
+A-VIIISanctusSoprano = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIISanctus
+    \mvTr c'8([\fE^\tuttiE e)] e([ g)] c,[ e16( d)] c([ e) f( d)]
+    e8[ e16( d)] c([ e) f( d)] e2
+    d4 r g,8([ h)] h([ d)]
+    g[ d16( c)] h([ d) e( c)] d8[ d16( c)] h([ c) d( c)]
+    d2 c4 r %5
+    a8([ c)] c([ e)] a,2
+    a4 a a a
+    h2. a4~
+    a8[ g] fis8. fis16 e4 r \noBreak
+    R1\fermata \bar "||" %10
+    \time 3/4 \tempoA-VIIIPleni g4 c d \noBreak
+    e8([ d)] e4 r
+    r r d
+    d8([ c)] d4 r
+    r r c~ %15
+    c a2
+    d4 h2
+    g' e4
+    d d2
+    c c4 %20
+    c c c
+    c c2
+    \once \tieDashed c2.~
+    c2 r4\fermata \bar "|." %24 finis
+  }
+}
 
+A-VIIISanctusSopranoLyrics = \lyricmode {
+  San -- ctus, san -- _
+  _ _ _
+  ctus, san -- ctus,
+  san -- _ _ _
+  _ ctus, %5
+  san -- ctus Do --
+  mi -- nus De -- us
+  Sa -- _
+  _ ba -- oth.
+  %10
+  Ple -- ni sunt
+  coe -- li
+  sunt
+  coe -- li
+  glo -- %15
+  _
+  _ _
+  _ ri --
+  a tu --
+  a. O -- %20
+  san -- na in
+  ex -- cel --
+  sis. __ %23 finis
+}
 
-% San -- ctus Do -- mi -- nus De -- us Sa -- ba -- oth.
-% Ple -- ni sunt coe -- li et ter -- ra glo -- ri -- a tu -- a.
-% O -- san -- na in ex -- cel -- sis.
+A-VIIIBenedictusSoprano = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 4/4 \autoBeamOff \tempoA-VIIIBenedictus
+    R1*2
+    \mvTr h'4\fE^\tuttiE e e8([ d16 cis)] d4~
+    d8 c16([ h)] c4 h8 h c h16 h
+    h8([ a16 g] a8) ais h r r4 %5
+    r2 h4. h8
+    h ais a16([ h)] h([ c)] c8 c a4
+    a8 g g16([ a)] a([ h)] h4 h8 cis
+    cis h r e cis!([ d)] h cis
+    ais( h4) ais8 h4 r %10
+    h2. h4
+    h2 c!8 cis d([ e)]
+    fis cis d([ e] fis d4) c8
+    h4 r16 d[ c h] e([ d) e8] r16 e[ d( e])
+    fis8 g4 fis8 g16 d([ c h)] e4 %15
+    r16 e[ d cis] fis4~ fis8 e h4
+    h r h4. c8
+    a h g([ a)] fis e fis8. fis16
+    e4 r8 e' dis e16 e e8 dis
+    e r r4 r2 %20
+    R1 \noBreak
+    R\fermata \bar "||"
+    \key c \major \tempoA-VIIIOsanna
+      c2 d \noBreak
+    e4 c2 h4
+    c8[( d e c] a4 d) %25
+    g, c( h) e
+    d2 e\fermata \bar "|." %27 finis
+  }
+}
 
+A-VIIIBenedictusSopranoLyrics = \lyricmode {
+  Be -- ne -- di -- ctus, __ %3
+  qui ve -- nit in no -- mi -- ne
+  Do -- mi -- ni, %5
+  be -- ne --
+  di -- ctus, be -- ne -- di -- ctus, qui
+  ve -- nit, be -- ne -- di -- ctus, qui
+  ve -- nit in no -- mi -- ne
+  Do -- mi -- ni, %10
+  be -- ne --
+  di -- ctus, qui ve --
+  nit in no -- mi --
+  ne Do -- _ _
+  _ _ mi -- ni, qui ve -- %15
+  _ _ nit, ve --
+  nit, qui ve --
+  nit in no -- mi -- ne Do -- mi --
+  ni, in no -- mi -- ne Do -- mi --
+  ni. %20
 
-% ## Benedictus
+  O -- san -- %23
+  na in ex --
+  cel -- %25
+  sis, in __ ex --
+  cel -- sis. %27 finis
+}
 
-% Be -- ne -- di -- ctus, qui ve -- nit in no -- mi -- ne Do -- mi -- ni.
-% O -- san -- na in ex -- cel -- sis.
+A-VIIIAgnusSoprano = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIIAgnus
+    \mvTr c'4\fE^\tuttiE c h2
+    h4 h h a8 a
+    a4 a gis gis
+    gis4. gis8 a4 a
+    a( gis) a r %5
+    r2 c4. c8
+    h4 h8 h h4 h8 h
+    h4 a8([ ais)] h4 h
+    c4. c8 h4 a
+    g( fis) e r %10
+    r2 h'4. h8
+    a2 a4 a
+    g2 g4 c
+    c c c2
+    h r \noBreak %15
+    R1\fermata \bar "||"
+    \time 2/2 \tempoA-VIIIDona \newSpacingSection
+      c1 \noBreak
+    c
+    c2 e
+    f1 %20
+    e2 r
+    R1*2
+    r4 h d c
+    h e d c %25
+    h c d h
+    e d e fis
+    g2 r
+    R1
+    r4 d e h %30
+    c c d a
+    h2 e
+    d1
+    c
+    h %35
+    a2 e'~
+    e dis
+    e4 d c2~
+    c h
+    a4 a h g %40
+    fis d' h g
+    fis d h'2
+    a1\trill
+    g2 r
+    R1*2 %46
+    r4 g h a
+    g c h a
+    g a h d
+    g,2 a\trill %50
+    h r
+    R1*3
+    r4 c e d %55
+    c f e d
+    c d e c
+    a2 h\trill
+    c r
+    R1*3 %62
+    r4 g h a
+    g c h a
+    g a h g %65
+    c h cis dis
+    e2 e~
+    e dis
+    e4 e f! c!
+    d! d e h %70
+    c a c2
+    h1~
+    h4 e, a2~
+    a g
+    fis1 %75
+    e2 r
+    R1*3
+    c'1 %80
+    c
+    c2 e
+    f1
+    e
+    d4 d e h %85
+    c c d a
+    h h c g
+    a2. c4
+    h d e2
+    d1~ %90
+    d\trill
+    c2 r
+    R1
+    e
+    d %95
+    c2 r\fermata \bar "|." %96 finis
+  }
+}
 
+A-VIIIAgnusSopranoLyrics = \lyricmode {
+  A -- gnus De --
+  i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re
+  no -- bis. %5
+  A -- gnus
+  De -- i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re
+  no -- bis. %10
+  A -- gnus
+  De -- i, qui
+  tol -- lis pec --
+  ca -- ta mun --
+  di: %15
 
-% ## Agnus Dei
+  Do --
+  na
+  no -- bis
+  pa -- %20
+  cem,
 
-% A -- gnus De -- i, qui tol -- lis pec -- ca -- ta mun -- di:
-% Mi -- se -- re -- re no -- bis.
-% A -- gnus De -- i, qui tol -- lis pec -- ca -- ta mun -- di:
-% Mi -- se -- re -- re no -- bis.
-% A -- gnus De -- i, qui tol -- lis pec -- ca -- ta mun -- di:
-% Do -- na no -- bis pa -- cem.
+  pa -- _ _ %24
+  _ _ _ _ %25
+  _ _ _ _
+  _ _ _ _
+  cem,
+
+  pa -- _ _ %30
+  _ _ _ _
+  _ cem,
+  pa --
+  _
+  _ %35
+  cem, pa --
+  _
+  _ _ _
+  _
+  cem, pa -- _ _ %40
+  _ _ _ _
+  _ _ _
+  _
+  cem,
+
+  pa -- _ _ %47
+  _ _ _ _
+  _ _ _ _
+  _ _ %50
+  cem,
+
+  pa -- _ _ %55
+  _ _ _ _
+  _ _ _ _
+  _ _
+  cem,
+
+  pa -- _ _ %63
+  _ _ _ _
+  _ _ _ _ %65
+  _ _ _ _
+  cem, do --
+  _
+  na pa -- _ _
+  _ _ _ _ %70
+  _ _ _
+  _
+  _ _
+  _
+  _ %75
+  cem,
+
+  do -- %80
+  na
+  no -- bis
+  pa --
+  cem,
+  pa -- _ _ _ %85
+  _ _ _ _
+  _ _ _ _
+  _ _
+  _ _ _
+  _ %90
+
+  cem,
+
+  pa --
+  _ %95
+  cem. %96 finis
+}

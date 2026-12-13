@@ -263,3 +263,293 @@ A-VIIICredoBassoLyrics = \lyricmode {
   men, a -- men, a --
   men. %49 finis
 }
+
+A-VIIISanctusBasso = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIISanctus
+    r2 \mvTr c~\fE^\tuttiE
+    c1
+    g4 r r2
+    g'2 f!
+    e a,4 r %5
+    r2 a'8[ c16( h)] a([ c) d( h)]
+    c8[ c16( h)] a([ c) d( h)] c[ a c h] a[ g fis e]
+    dis4 e c2
+    h e,4 r \noBreak
+    R1\fermata \bar "||" %10
+    \time 3/4 \tempoA-VIIIPleni R2. \noBreak
+    r4 r c'
+    g' g, r
+    r r g'
+    c c, c'8([ b)] %15
+    a([ g)] f4 d'8([ c)]
+    h!([ a)] g4 g8([ f)]
+    e[ d c h] c4
+    f g( g,)
+    c e2 %20
+    f4 a e
+    f f2
+    c2.~
+    c2 r4\fermata \bar "|." %24 finis
+  }
+}
+
+A-VIIISanctusBassoLyrics = \lyricmode {
+  San --
+
+  ctus,
+  san -- _
+  _ ctus, %5
+  san -- _
+  _ _ _ _
+  _ _ _
+  _ ctus.
+
+  et %12
+  ter -- ra,
+  et
+  ter -- ra glo -- %15
+  _ _ _
+  _ _ _
+  _ ri --
+  a tu --
+  a. O -- %20
+  san -- na in
+  ex -- cel --
+  sis. __ %23 finis
+}
+
+A-VIIIBenedictusBasso = {
+  \relative c {
+    \clef bass
+    \key e \minor \time 4/4 \autoBeamOff \tempoA-VIIIBenedictus
+    R1*2
+    \mvTr e4.\fE^\tuttiE c'8 ais h r h
+    gis a r a dis, e16 e a,8([ h]
+    c4.) c8 h r r4 %5
+    r2 h4. g'8
+    eis fis r4 a,4. fis'8
+    dis e r4 e4. cis'8
+    ais h r e, a([ d,)] g cis,
+    fis h,16 h fis8. fis16 h8 r r4 %10
+    R1
+    e4. gis8 a a, r4
+    r2 d4. fis8
+    g g, r g' c c, r a'
+    d g,16 g d8. d16 g,4 r8 e' %15
+    a a, r fis' h g16 g dis8 e
+    h4 r e4. c'8
+    d,[ h' c, a'] h, e16 e h8. h16
+    c4 r8 a h e16 e h'8 h,
+    e r r4 r2 %20
+    R1 \noBreak
+    R\fermata \bar "||"
+    \key c \major \tempoA-VIIIOsanna R1 \noBreak
+    c2 d
+    e4 c2 h4 %25
+    c8[ d e f] g4 c,
+    g2 c\fermata \bar "|." %27 finis
+  }
+}
+
+A-VIIIBenedictusBassoLyrics = \lyricmode {
+  Be -- ne -- di -- ctus, qui %3
+  ve -- nit in no -- mi -- ne Do --
+  mi -- ni, %5
+  be -- ne --
+  di -- ctus, be -- ne --
+  di -- ctus, be -- ne --
+  di -- ctus, qui ve -- nit in
+  no -- mi -- ne Do -- mi -- ni, %10
+
+  be -- ne -- di -- ctus,
+  be -- ne --
+  di -- ctus, qui ve -- nit in
+  no -- mi -- ne Do -- mi -- ni, qui %15
+  ve -- nit in no -- mi -- ne Do -- mi --
+  ni, in no --
+  _ _ mi -- ne Do -- mi --
+  ni, in no -- mi -- ne Do -- mi --
+  ni. %20
+
+  O -- san -- %24
+  na in ex -- %25
+  cel -- _ _
+  _ sis. %27 finis
+}
+
+A-VIIIAgnusBasso = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \autoBeamOff \tempoA-VIIIAgnus
+    \mvTr a4\fE^\tuttiE a a2
+    gis4 gis a a8 a
+    f'4 f e e
+    d4. d8 c4 d
+    e2 a,4 r %5
+    r2 a'4. a8
+    a4 a8 a g!4 g8 g
+    c,4 c h h
+    a4. a8 g4 c
+    h2 e,4 r %10
+    r2 e'4. e8
+    cis2 d4 d
+    h2 c4 c
+    a a a2
+    g r \noBreak %15
+    R1\fermata \bar "||"
+    \time 2/2 \tempoA-VIIIDona \newSpacingSection
+      r4 c e d \noBreak
+    c a' g f
+    e d c2~
+    c h %20
+    c r
+    R1*2
+    g'1
+    g %25
+    g2 h
+    c1
+    h2 r
+    R1*5 %33
+    r2 a~
+    a gis %35
+    a4 a c g
+    a a h fis
+    gis e a g
+    fis2 g
+    d1 %40
+    d~
+    d~
+    d
+    g,2 r
+    R1*2 %46
+    g1
+    g
+    g2 h
+    c1 %50
+    h2 r
+    R1*3
+    a1 %55
+    a
+    a2 c
+    d1
+    c2 r
+    R1*3 %62
+    e1
+    e
+    e2 g %65
+    a1
+    g4 h c g
+    a a h fis
+    gis e a2~
+    a gis %70
+    a4 g fis e
+    dis2 e
+    c1
+    h~
+    h %75
+    e,2 r
+    R1*3
+    r4 c' e d %80
+    c a' g f
+    e d c2~
+    c h
+    c4( d) e( f)
+    g1~ %85
+    g
+    g,~
+    g~
+    g~
+    g~ %90
+    g
+    c2 r
+    R1
+    e4 c e f
+    g2 g, %95
+    c r\fermata \bar "|." %96 finis
+  }
+}
+
+A-VIIIAgnusBassoLyrics = \lyricmode {
+  A -- gnus De --
+  i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re
+  no -- bis. %5
+  A -- gnus
+  De -- i, qui tol -- lis pec --
+  ca -- ta mun -- di:
+  Mi -- se -- re -- re
+  no -- bis. %10
+  A -- gnus
+  De -- i, qui
+  tol -- lis pec --
+  ca -- ta mun --
+  di: %15
+
+  Do -- _ _
+  _ _ _ _
+  _ _ _
+  _ %20
+  na,
+
+  do -- %24
+  na %25
+  no -- bis
+  pa --
+  cem,
+
+  pa -- %34
+  _ %35
+  cem, pa -- _ _
+  _ _ _ _
+  _ _ _ _
+  _ _
+  cem, %40
+  pa --
+
+  cem, %44
+
+  do -- %47
+  na
+  no -- bis
+  pa -- %50
+  cem,
+
+  do -- %55
+  na
+  no -- bis
+  pa --
+  cem,
+
+  do -- %63
+  na
+  no -- bis %65
+  pa --
+  cem, pa -- _ _
+  _ _ _ _
+  _ _ _
+  _ %70
+  _ _ _ _
+  _ _
+  _
+  _
+  %75
+  cem,
+
+  do -- _ _ %80
+  _ _ _ _
+  _ _ _
+  na
+  no -- bis
+  pa -- %85
+
+  _
+
+  cem, %92
+
+  pa -- _ _ _
+  _ _ %95
+  cem. %96 finis
+}

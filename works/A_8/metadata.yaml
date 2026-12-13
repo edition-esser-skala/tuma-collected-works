@@ -10,11 +10,15 @@ sources:
     shelfmark: 475
     license: public domain
     principal: true
+tocstyle: default
 toe: |
-  – & –   & org  & All bass figures and all sections in treble ottavo clef
+  – & –   & org  & All bass figures and all sections in treble (ottavo ) clef
                    have been added by the editor. \\
   1 & 15  & vl 2 & 1st \eighthNote\ in \B1: a′8 \\
     & 13f & timp & bars missing in \B1 \\
   3 & 41  & vl   & 4th \sixteenthNote\ in \B1: a″16 \\
+  4 & 11f & T    & 3rd \quarterNote\ of bar 11 and 1st \quarterNote\
+                   of bar 12 in \B1: e′4–e′4 \\
+    & 14  & timp & bar is duplicated in \B1 \\
 parts:
   ottoni: Clarino I, II in C\\Timpani in C–G

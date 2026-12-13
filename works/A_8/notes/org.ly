@@ -266,3 +266,317 @@ A-VIIICredoBassFigures = \figuremode {
   r2. <4>8 <3>
   r1 %49 finis
 }
+
+A-VIIISanctusOrgano = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-VIIISanctus
+    \mvTr c4\fE-\solo r c-\tutti r
+    c r c r
+    g r g-\soloE r
+    g'-\tuttiE r f! r
+    e r a, r %5
+    a-\solo r a-\tutti r
+    a r a8 c'16 h a g fis e
+    dis4 e c2
+    h e,4 r \noBreak
+    \sbOn e'16 e' e16.\trillE dis64( e) h16.\trillE a64( h) g16.\trillE fis64( g) \sbOff e2\fermata \bar "||" %10
+    \clef "treble_8" \time 3/4 \tempoA-VIIIPleni \newSpacingSection
+      c'4 e h \noBreak
+    c e \clef bass c,-\tutti
+    g' g, \clef "treble_8" d''
+    d d \clef bass g,
+    c c, c'8( b) %15
+    a g f4 d'8 c
+    h! a g4 g8 f
+    e d c h c4
+    f g g,
+    c e2 %20
+    f4 a e
+    f f,8 g a h
+    c2.
+    c2 r4\fermata \bar "|." %24 finis
+  }
+}
+
+A-VIIISanctusBassFigures = \figuremode {
+  r1
+  r
+  r
+  r2 <2>
+  <7 _+>1 %5
+  r
+  r
+  <6 5 _+>4 <_!> <7 5> <6 4\+>8 <\t 3>
+  <7 5\+ _+> <6 4> <5\+ \t> <\t _+> r2
+  r1 %10
+  r2.
+  r
+  r
+  r
+  r %15
+  <6>2 <_+>4
+  <6>2.
+  q
+  <6 5>4 <4> <3>
+  r2. %20
+  r2 <6>4
+  r2.
+  <6 4>4 <5 3> <4 2>
+  <5 3>2. %24 finis
+}
+
+A-VIIIBenedictusOrgano = {
+  \relative c {
+    \clef bass
+    \key e \minor \time 4/4 \tempoA-VIIIBenedictus
+    \mvTr e8\fE-\solo e' r16 e c16. h32 ais8 h h,16 d' h16. a32
+    gis8 a a,16 c' a16. fis!32 dis8 e a, h
+    e-\tutti e' r16 e c16. h32 ais8 h h,16 d' h16. a32
+    gis8 a a,16 c' a16. fis!32 dis8 e a, h
+    c c c c h r r4 %5
+    r2 h8 h' r16 h g16. fis32
+    eis8 fis r4 a,8 a' r16 a fis16. e32
+    dis8 e r4 e8 e' r16 e cis16. h32
+    ais8 h r16 h g16. e32 a16 a fis16. d32 g16 g e16. cis32
+    fis8 h, fis' fis, h r r4 %10
+    \clef "treble_8" h'4 cis8 dis e h cis dis
+    \clef bass e,8 e' r16 e, fis16. gis32 a8 a, \clef "treble_8" h'[ cis]
+    d a h cis \clef bass d, d' r16 d, e16. fis32
+    g8 g, r16 h' a16. g32 c8 c, r16 c' h16. a32
+    d8 g, d' d, g,4 r16 g' fis16. e32 %15
+    a8 a, r16 ais' gis fis h8 g dis e
+    h4 r e8 e' r16 e c16. a32
+    d16 d h16. g32 c16 c a16. fis32 h8 e, h' h,
+    c4 r8 a h e h' h,
+    e e' r16 \mvTr e\p-\solo c16. h32 ais8 h h,16 d' h16. a32 %20
+    gis8 a a,16\f c' a16. fis!32 dis8 e a, h \noBreak
+    e, r r4 r2\fermata \bar "||"
+    \clef "treble_8" \key c \major \tempoA-VIIIOsanna
+      c''2.-\tutti h4 \noBreak
+    \clef bass c,2 d
+    e4 c2 h4 %25
+    c8 d e f g4 c,
+    g2 c\fermata \bar "|." %27 finis
+  }
+}
+
+A-VIIIBenedictusBassFigures = \figuremode {
+  r2 <6 5 _+>8 <_!>4.
+  <6 5>8 <_!>4. <6 5>4 q8 <_+>
+  r2 <6 5 _+>8 <_!>4.
+  <6 5>8 <_!>4. <6 5>8 <_!> <6 5> <_+>
+  <7>4 <6>8 <6\\> <_+>2 %5
+  r <_+>4 <_!>
+  <6\\ 5 _+>8 <5\+ _+> <_!>4 <5 _!> <6>
+  <6 5>1
+  <6 5 _+>8 <_!>4 <6>8 <_+> <6>4 <6\\>8
+  <5\+ _+>4 <5\+ 4>8 <\t _+> r2 %10
+  <_!>8 <_+>2 q4.
+  r4 r16 <_+>8. <_!>8 <_+>4.
+  r8 <_+>2..
+  r2 <5>8 <6>4.
+  r4 <4>8 <3> <5>4 r16 <6>8. %15
+  <5 _!>8 <\t _+> r16 <6 \t>8. <_+>8 <6>8 q4
+  <_+>2.. <6>8
+  r q4 q8 <_+>4 <4>8 <_+>
+  <7> <6>4. <7 _+>8 <_!> <4> <_+>
+  r2 <6 5 _+>8 <_!>4. %20
+  <6 5>8 <_!>4. <6 5>4 q8 <_+>
+  r1
+  <5 3>2 <4 2>4 <6>
+  r2 <7>4 <6>
+  q <5> <4 2> <6 5> %25
+  r1
+  <4>4 <3>2. %27 finis
+}
+
+A-VIIIAgnusOrgano = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-VIIIAgnus
+    \mvTr a8\fE-\tutti a a a a a a a
+    gis gis gis gis a a a a
+    f' f f f e e e e
+    d d d d c c d d
+    e e e e a,4 r %5
+    a r a'8 a a a
+    a a a a g! g g g
+    c, c c c h h h h
+    a a a a g g c c
+    h h h h e,4 r %10
+    e' r e8 e e e
+    cis cis cis cis d d d d
+    h h h h c c c c
+    a a a a a a a a
+    g1~ \noBreak %15
+    g4 r r2\fermata \bar "||"
+    \time 2/2 \tempoA-VIIIDona \newSpacingSection
+      r4 c e( d) \noBreak
+    c a' g f
+    e d c2~
+    c h %20
+    c r
+    R1*2
+    g'1
+    g %25
+    g2 h
+    c1
+    h2 r
+    R1
+    \clef treble << {
+      r4 d' e h %30
+      c c d a
+      h2
+    } \\ {
+      r2 g~ %30
+      g fis
+      g4 g
+    } >> \clef "treble_8" c,2~
+    c h
+    c4 e \clef bass a,2~
+    a gis %35
+    a4 a c( g)
+    a a h( fis)
+    gis e a g
+    fis2 g
+    d1~-\tastoE %40
+    d~
+    d~
+    d
+    g,2 r
+    R1*2 %46
+    g1
+    g
+    g2 h
+    c1 %50
+    h2 r
+    R1*3
+    a1 %55
+    a
+    a2 c
+    d1
+    c2 r
+    R1*3 %62
+    e1
+    e
+    e2 g %65
+    a1
+    g4 h c g
+    a a h fis
+    gis e a2~
+    a gis %70
+    a4 g fis e
+    dis2 e
+    c1
+    h
+    h %75
+    e,2 r
+    R1*3
+    r4 c' e d %80
+    c a' g f
+    e d c2~
+    c h
+    c4 d e f
+    g1 %85
+    g,~-\tastoE
+    g~
+    g~
+    g~
+    g~ %90
+    g
+    c2 r
+    R1
+    e4 c e f
+    g2 g, %95
+    c r\fermata \bar "|." %95 finis
+  }
+}
+
+A-VIIIAgnusBassFigures = \figuremode {
+  r2 <4 2>
+  <6 5> <9>4 <8>
+  <7 5> <6 4>8 <6\\ 3> <_+>2
+  <4\+ _!> <6>4 <6 5>
+  <4> <_+>2. %5
+  r1
+  <6\\ 4\+ 2>2 <6>
+  <7 5>4 <6 4\+>8 <6\\ 3> <5\+ _+>2
+  <6\\ 4\+ _!> <6>4 q
+  <6 4> <5\+ _+>2. %10
+  r1
+  <6 5>2 <9 4>4 <8 _!>
+  <6 5>1
+  <7>4 <6\\>8 <5> <6\\>2
+  r1 %15
+  r
+  r
+  r4 <6> <6 4>2
+  <6>1
+  <4 2>2 <6> %20
+  r1*3
+  r1
+  <5 3>4 <6 4> <5 3> <4 2> %25
+  <5 3>1
+  <5>2 <6 3>4 <\t 4\+>
+  <6>1
+  r
+  r %30
+  r
+  r2 <6>4 <5>
+  <4 2>2 <6>
+  r q4 <5>
+  <4 2>2 <6> %35
+  r2. q4
+  <6\\ 5>2 <5\+ _+>
+  <6>4 <7! _+>2 <\t>4
+  <6 5>1
+  <_+> %40
+  r
+  r
+  <4>2 <_+>
+  r1*3 %46
+  r1
+  <5 3>4 <6 4> <5 3> <4 2>
+  <5 3>1
+  q2 <6 3>4 <\t 4\+> %50
+  <6>1
+  r1*3
+  r1 %55
+  <5 3>4 <6 4> <5 3> <4 2>
+  <5 3>1
+  <5 _!>2 <6 _+>4 <\t 4\+>
+  <6>1
+  r1*3 %62
+  <_!>1
+  <5 3>4 <6 4> <5 3> <4 2\+>
+  <5 3>1 %65
+  <5 _!>2 <6\\ _+>4 <\t 4\+>
+  <6>2. q4
+  <6\\ 5>2 <5\+ _+>
+  <6> <6!>4 <5>
+  <4 2>2 <6> %70
+  r1
+  <6 5 _+>2 <_!>
+  <7 5> <6 4\+>4 <\t 3>
+  <7 _+>2 <6 4>
+  <5\+ \t> <\t _+> %75
+  r1*4
+  r1 %80
+  r4 <6> <6 4>2
+  <6>1
+  <4 2>2 <6 5>
+  r1
+  r %85
+  r
+  r
+  r
+  r
+  <5 4>2 \bassFigureExtendersOn <5 3>4 <5 2> %90
+  <5 3>1 \bassFigureExtendersOff
+  r
+  r
+  <6>
+  <4>2 <3> %95
+  r1 %96 finis
+}

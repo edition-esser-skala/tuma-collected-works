@@ -59,7 +59,7 @@ A-VIIIGloriaViolinoI = {
     r a-! d,( cis) d( a')
     r a-! h,( a') h,( gis')
     a a,-! c,( a') h,( gis')
-    a,2 r r\fermata \bar "||" %25
+    a,2 r r\fermata \bar "||" \pageBreakInPart %25
     \time 4/4 \tempoA-VIIIQuiTollis \newSpacingSection
       h''16-! g( fis e) h'-! g( fis e) g-! e( d c) g'-! e( d c) \noBreak
     g'-! e( d c) g'-! e( d c) g'-! e( d cis) g'-! e( d cis)
@@ -138,5 +138,174 @@ A-VIIICredoViolinoI = {
     c g a h c e, f g a a h c d fis, g a
     h d, e f g h, c d e8 c'4 h8\trill
     c r r4 r2\fermata \bar "|." %49 finis
+  }
+}
+
+A-VIIISanctusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIISanctus
+    c'8(\f e) e([ g)] c g16( f) e( g) a( f)
+    g8 g16( f) e( g) a( f) g8 g16( e) e( c) c( c')
+    \sbOn \appoggiatura c h g g16.\trill fis64( g) d16.\trill c64( d) h16.\trill a64( h) \sbOff g8([ h)] h([ d)]
+    g h16( a) g( h) c( a) h8 h16( a) gis( a) h( a)
+    gis( h) h( gis) gis( e) e( h') \sbOn c a a16.\trill gis64( a) e16.\trill d64( e) c16.\trill h64( c) \sbOff %5
+    a8([ c)] c([ e)] a4 r8 a,,
+    a'4 r8 a, a'4 a'~
+    a8 h, g'!4~ g8 e-! c'4
+    dis,8 e4 dis8 \sbOn e,16 e' e16.\trill dis64( e) h16.\trill a64( h) g16.\trill fis64( g) \sbOff \noBreak
+    e8 e e e e4 r\fermata \bar "||" %10
+    \time 3/4 \tempoA-VIIIPleni \newSpacingSection
+      r4 r g'8( f!) \noBreak
+    e( f) g4 c,,
+    g' g, h''8( a)
+    g( a) h4 g,
+    c c, e' %15
+    f( a) fis
+    g( h) h
+    c( e) c
+    a( d,) h'
+    c2 c,4 %20
+    c'8( c,) c2
+    c'8( c,) c2
+    c,2.~
+    c2 r4\fermata \bar "|." %24 finis
+  }
+}
+
+A-VIIIBenedictusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 4/4 \tempoA-VIIIBenedictus
+    R1*2
+    r8 e\fE g'4 fis4. \tuplet 3/2 8 { gis16 a h }
+    e,4~ e8 \tuplet 3/2 8 { a16 h c } fis,8 e fis, dis'\trill
+    e e, r \tuplet 3/2 8 { g'16 fis e } \appoggiatura e dis8 h'16( g) h( fis) h( e,) %5
+    h'( dis,) h( g) h( fis) h( e,) \once \slurDashed h'( dis,) h8 d'4
+    cis4 fis16( gis) gis( a) a8 a, a'4~
+    a8 g16( fis) g( a) a( h) h8 e,, g'4
+    fis r8 g e16.\trill d64( e) fis8 d16.\trill cis64( d) e8
+    cis16.\trill h64( cis) d8 cis4\trill h8 h16(\p g) h( fis) h( e,) %10
+    h'( d,) h''(\f dis,) h'( e,) h'( fis) h( g) h( dis,!) h'( e,) h'( fis)
+    h( g) e,8 h''8.\trill c32( d) c16( a,) a'( cis,) a'( d,) a'( e)
+    a( fis) a( cis,) a'( d,) a'( e) a( fis) d,8 a''8.\trill h32 c
+    h16( g) g,8 g, g''~ g16 e a( gis) a8.\trill h32 c
+    \once \slurDashed fis,16( d) g( h,) a( g') a,( fis') g,4 \sbOn r16 h' h16.\trill a64( h) %15
+    c16( a) a,8 r16 cis' cis16.\trill h64( cis) \sbOff dis16( h) h( g) fis( a) g( e)
+    \appoggiatura e dis8 h'16(\p dis,) h'( e,) h'( fis) h( g) e,8\f h''16.\trill a64( h) c8
+    a16.\trill g64( a) h8 g16.\trill fis64( g) a8 fis e4 dis8\trill
+    e e, r c'' dis, e~ e16 fis, dis'8\trill
+    e e,-! g'4-!\p fis~ fis8 \tuplet 3/2 8 { gis16 a h } %20
+    e,4~ e8 \tuplet 3/2 8 { a16\f h c } h,8. \tuplet 3/2 16 { c32( h a) } \appoggiatura g8 fis4\trill \noBreak
+    e8 r r4 r2\fermata \bar "||"
+    \key c \major \tempoA-VIIIOsanna c'2 d \noBreak
+    e4 c2 h4
+    c8 d e c a4 d %25
+    g, c h e
+    d2\trill c\fermata \bar "|." %27 finis
+  }
+}
+
+A-VIIIAgnusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-VIIIAgnus
+    r8 e'\fE c'( e,) r d h'( d,)
+    r d h'( d,) r c a'( c,)
+    r a a'( dis,) r e gis( e)
+    r h' d( gis,) r a f( d)
+    \appoggiatura c16 h8 a' h,( gis') a c a( e) %5
+    c c' a( e) c e c'( e,)
+    r dis h'( dis,) r e h'( e,)
+    r e a( e) r dis h'( dis,)
+    r dis c'( dis,) r e a( c)
+    r e, fis,( dis') e, h'' g( e) %10
+    h h' e,( h) e, h' g'( h,)
+    r a g'( a,) r a f'!( d)
+    r g, f'( g,) r g e'( c)
+    r c c'( c,) r c' fis,( a)
+    h h g( d) h h' d,( h) \noBreak %15
+    g4 r r2\fermata \bar "||"
+    \time 2/2 \tempoA-VIIIDona \newSpacingSection
+      c1 \noBreak
+    c
+    c2 e
+    f1\trill %20
+    e4 g\p a( e)
+    f f g( d)
+    e( d) e( fis)
+    g h,\f d( c)
+    h e d( c) %25
+    h( c) d h
+    e d e fis
+    g2 r4 g\p
+    a( e) fis2\trill
+    g4 d\f e( h) %30
+    c c d( a)
+    h2 e
+    d1
+    c2 c
+    h1\trill %35
+    a2 \once \tieDashed e'~
+    e dis
+    e4 d c2~
+    c h
+    a4 a h( g) %40
+    fis d' h( g)
+    fis d h'2
+    a1\trill
+    g2 r4 g'\p
+    a( e) fis2\trill %45
+    g4( fis) g( a)
+    h g,\f h( a)
+    g c h( a)
+    \slurDashed g( a) h( d) \slurSolid
+    g,2 a %50
+    h4 d\p e( h)
+    c c d( a)
+    h( a) h( c)
+    d( c) h( e)
+    a, c\f e( d) %55
+    c f e( d)
+    c( d) e c
+    a2 h\trill
+    c4 e\p f( c)
+    d d e( h) %60
+    c( h) a( h)
+    c( h) cis( dis)
+    e g,\f h( a)
+    g c! h( a)
+    \slurDashed g( a) h( e,) \slurSolid %65
+    c'( h) cis( dis)
+    e2 e~
+    e dis\trill
+    r4 e f!( c!)
+    d! d e( h) %70
+    c a c2
+    h1~
+    h4 e, a2~
+    a g
+    fis1\trill %75
+    e4 h''\p c( g)
+    a a h( fis)
+    g g\f a( e)
+    f! f g( d)
+    e2 c %80
+    c1
+    c2 e
+    f1\trill
+    e
+    d4 d e( h) %85
+    c c d( a)
+    h h c( g)
+    a2. c4
+    h d e2
+    \once \tieDashed d1~ %90
+    d\trill
+    c2 r4 c'\p
+    d( a) h h-!
+    c(\f g) c2~
+    c h\trill %95
+    c r\fermata \bar "|." %96 finis
   }
 }
