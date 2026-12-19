@@ -1,0 +1,22 @@
+title: Sinfonia
+id: TumW J.20
+genre: sinfonia
+scoring: 2 vl, bc
+ark: 68748/e1fitj20
+license: cc-by-sa-4.0
+sources:
+  B1:
+    siglum: D-B
+    shelfmark: Mus.ms. 22105
+    rism: 452514577
+    url: https://resolver.staatsbibliothek-berlin.de/SBB0003681900000000
+    license: public domain
+    principal: true
+tocstyle: default
+toe: |
+  – & –  & bc   & All bass figures have been added by the editor. \\
+  2 & 23 & vl 1 & 3rd \eighthNote\ in \B1: e′8 \\
+    & 49 & vl 2 & bar in \B1: \flat b4. \\
+    & 72 & vl 2 & 1st \eighthNote\ in \B1: \flat b′8 \\
+  3 & 34 & vl 2 & 1st \quarterNote\ in \B1: g4 \\
+  4 & 75ff & –  & In \B1, bars 75–78 and 79–82 are denoted as alternative endings (i.e., “Rep.~1ma” and “Rep. 2da”, respectively). However, the version shown here is more sensible. \\
