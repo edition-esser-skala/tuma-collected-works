@@ -1,0 +1,579 @@
+\version "2.26.0"
+
+A-XXXIXKyrieAlto = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XXXIXKyrie
+    \mvTr fis4.\fE^\tutti fis8 e4 r
+    r8 fis fis fis g4 g
+    g fis8 fis fis4( e)
+    fis r r8 cis cis fis
+    gis4 gis e2 %5
+    e4 r r8 e e e
+    fis4 r8 fis e2 \noBreak
+    fis1\fermata \bar "||"
+    \tempoA-XXXIXKyrieB R1*4 %12
+    \mvTr a8\pE^\solo fis16([ g)] a8 h a([ fis16 g)] a8 h
+    a([ g16 fis] g8[ fis16 e] fis8) d r4
+    r8 fis h a gis16([ a h a] gis[ a fis gis] %15
+    a8) e a g fis16([ gis a h]) \once \stemUp h4
+    a r r2
+    R1
+    r4 r8 a a16([ g!) a( g)] fis8 a
+    h g r g g16([ fis) g( fis)] e([ d) cis( h)] %20
+    ais4 r8 fis' fis16([ e) fis( e)] d8 h'16([ a])
+    gis8([ ais16 h)] cis8 h ais( h4 ais8)
+    h4 r r2
+    R1*8 %31
+    r2 r8 fis g a
+    h4 h8[ a16 g] a4~ a8[ g16 fis]
+    g2 fis8 fis g4
+    a8 g16([ fis)] e4 fis r %35
+    R1*3
+    R1\fermata \bar "||" %39 finis
+  }
+}
+
+A-XXXIXKyrieAltoLyrics = \lyricmode {
+  Ky -- ri -- e
+  e -- le -- i -- son, e --
+  lei -- son, e -- lei --
+  son, e -- le -- i --
+  son, e -- lei -- %5
+  son, e -- le -- i --
+  son, e -- lei --
+  son.
+
+  Ky -- ri -- e e -- lei -- son, e -- %13
+  lei -- son,
+  e -- le -- i -- son, __ %15
+  e -- lei -- son, e -- lei --
+  son,
+
+  e -- lei -- son, e --
+  lei -- son, e -- lei -- _ %20
+  son, e -- lei -- son, e --
+  lei -- son, e -- lei --
+  son,
+
+  e -- le -- i -- %32
+  son, e -- _
+  lei -- son, e -- lei --
+  son, e -- lei -- son. %35 finis
+}
+
+A-XXXIXChristeAlto = {
+  \relative c' {
+    \clef treble
+    \key h \minor \time 3/4 \autoBeamOff \tempoA-XXXIXChriste
+      \set Score.currentBarNumber = #40
+    R2.*8 %47
+    r8 \mvTr fis\pE^\solo h([ ais)] h([ cis)]
+    ais4.( gis8) fis4
+    R2.*6 %55
+    r8 fis h([ ais)] h([ cis)]
+    ais4 fis h8 a
+    g4.( a16[ h)] a8 g
+    fis([ e)] d4 a'
+    \once \stemUp h2~\trillE h8.[ a32 g] %60
+    a2~\trill a8.[ g32 fis]
+    g2~\trill g8.[ fis32 e]
+    fis4 fis gis8([ ais)]
+    h4 h8([ a)] gis([ fis)]
+    eis([ dis)] cis4 a'8([ gis)] %65
+    fis4 h( d)
+    gis,8 gis a4( cis)
+    fis, gis( h)
+    eis, dis8([ cis)] a'4
+    g!8([ fis)] g([ h)] g fis %70
+    eis4( dis8[ cis)] fis4
+    fis8([ gis)] gis2\trill
+    fis8 cis fis([ eis)] fis([ gis)]
+    a2 gis4
+    R2.*2 %76
+    h4 h8([ a)] g([ fis)]
+    g4 e r
+    a a8([ g)] fis([ e)]
+    fis4 d r %80
+    fis h a
+    gis cis h
+    ais fis r
+    r8 g! fis([ g)] fis4~
+    fis8 g fis([ g)] fis4~ %85
+    fis gis8([ ais)] h4
+    cis8([ gis)] ais2
+    h4 r r
+    R2.*7 %95
+    R2.\fermata \bar "||" %96 finis
+  }
+}
+
+A-XXXIXChristeAltoLyrics = \lyricmode {
+  Chri -- ste e -- %48
+  lei -- son,
+
+  Chri -- ste e -- %56
+  lei -- son, Chri -- ste,
+  Chri -- ste e --
+  lei -- son, e --
+  lei -- %60
+  _
+  _
+  son, Chri -- ste,
+  Chri -- ste e --
+  lei -- son, Chri -- %65
+  ste, Chri --
+  ste e -- lei --
+  son, e --
+  lei -- son, Chri --
+  ste, Chri -- ste %70
+  e -- lei -- son,
+  e -- lei --
+  son, Chri -- ste e --
+  lei -- son,
+
+  Chri -- ste e -- %77
+  lei -- son,
+  Chri -- ste e --
+  lei -- son, %80
+  Chri -- ste e --
+  lei -- son, e --
+  lei -- son,
+  e -- lei -- son, __
+  e -- lei -- son, __ %85
+  Chri -- ste
+  e -- lei --
+  son. %88 finis
+}
+
+A-XXXIXKyrieFugaAlto = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/2 \autoBeamOff \tempoA-XXXIXKyrieFuga
+      \set Score.currentBarNumber = #97
+      \set Staff.timeSignature = 2/2
+    R\breve*5 %101
+    \mvTr d1\fE^\tuttiE g
+    fis r4 g a( h)
+    e, fis g( a) d, fis gis2
+    a a4( g) fis2 cis4 cis %105
+    d2( h) cis a'
+    a1 a2 g4( fis)
+    g2( a4 g) fis1
+    r r2 d
+    g1 fis2 fis %110
+    fis( e4 d) e2 a
+    fis2. g4 e2 fis
+    g e fis d
+    e( cis) d g
+    \tieDashed fis1~ fis~ %115
+    fis~ fis~ \tieSolid
+    fis fis
+    R\breve*6 %123
+    d2 g fis1
+    r2 a g2. fis8[ e] %125
+    fis2. e8[ d] e1
+    fis2 a1( g4 fis)
+    \once \tieDashed g1~ g2 fis4 e
+    fis\breve\fermata \bar "|." %129 finis
+  }
+}
+
+A-XXXIXKyrieFugaAltoLyrics = \lyricmode {
+  Ky -- ri -- %102
+  e e -- lei --
+  son, e -- lei -- son, e -- lei --
+  son, e -- lei -- son, e -- %105
+  lei -- son, e --
+  lei -- son, e --
+  lei -- son,
+  Ky --
+  ri -- e e -- %110
+  lei -- son, e --
+  lei -- _ _ _
+  _ _ son, e --
+  lei -- son, e --
+  lei -- %115
+
+  son,
+
+  Ky -- ri -- e %124
+  e -- lei -- _ %125
+  _ _ _
+  son, e --
+  lei -- _ _
+  son. %129 finis
+}
+
+A-XXXIXGloriaAlto = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 3/4 \autoBeamOff \tempoA-XXXIXGloria
+    R2.*2
+    \mvTr fis4.\fE^\tutti fis8 fis4
+    R2.
+    e4. e8 e4 %5
+    fis4. fis8 fis4
+    fis4. fis8 fis4
+    e2 e4
+    fis2^\critnote fis4
+    e2 e4 %10
+    fis2 fis4
+    e2.
+    fis4 e2
+    e4 r r
+    R2. %15
+    e4. e8 e4
+    e2 e4
+    fis r r
+    g4. g8 g4
+    R2. %20
+    e4. e8 e4
+    e2 fis4
+    d4. e8 fis4
+    e e4. e8
+    fis4 r r %25
+    R2.*2 \noBreak
+    R2.\fermata \bar "||"
+    \time 4/4 \tempoA-XXXIXEtInTerra
+      r2 \mvTr h8\fE^\tutti fis d h \noBreak
+    h4 r8 fis' fis4 r8 fis %30
+    gis4 r8 e fis8. fis16 fis4
+    r2 fis4 r8 fis
+    fis4 r8 fis fis4 r8 fis
+    e8. e16 e4 r2
+    fis8 fis fis fis fis4 fis %35
+    g8 g fis4 fis fis8 r
+    e r fis r fis r r4\fermata \bar "||" %37 finis
+  }
+}
+
+A-XXXIXGloriaAltoLyrics = \lyricmode {
+  Glo -- ri -- a, %3
+
+  glo -- ri -- a, %5
+  glo -- ri -- a,
+  glo -- ri -- a
+  in ex --
+  cel -- sis
+  De -- o, %10
+  in ex --
+  cel --
+  sis De --
+  o.
+  %15
+  Glo -- ri -- a,
+  glo -- ri --
+  a,
+  glo -- ri -- a,
+  %20
+  glo -- ri -- a
+  in ex --
+  cel -- sis De --
+  o, glo -- ri --
+  a. %25
+
+  Et in ter -- ra %29
+  pax, pax, pax, pax, %30
+  pax ho -- mi -- ni -- bus,
+  pax, pax,
+  pax, pax, pax ho --
+  mi -- ni -- bus
+  bo -- nae vo -- lun -- ta -- tis, %35
+  vo -- lun -- ta -- tis, pax,
+  pax, pax, pax. %37 finis
+}
+
+A-XXXIXLaudamusAlto = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 4/4 \autoBeamOff \tempoA-XXXIXLaudamus
+      \set Score.currentBarNumber = #38
+    \partial 8 r8 R1*5 %42
+    r2 r4 r8 \mvTr h'\pE^\solo
+    h16([ c h a] g[ a g fis] e8) e r g
+    a g16 g g8 fis g4 g8 a %45
+    h4. a16 gis a4 fis8 g
+    a4. g16 fis g4 r8 g
+    g[ fis16 e] \tieDashed fis4~ fis8[ e16 dis] e8 e
+    dis fis ais h ais4 fis8 h,
+    g'8. fis16 e4 g8.[ fis16] e4~ %50
+    e8 d cis cis16 cis h4 r
+    R1*3
+    r2 r4 r8 fis' %55
+    dis([ e)] fis([ g)] fis4 r8 fis16 e \noBreak
+    dis8([ e)] fis g fis4 r\fermata
+    \tempoA-XXXIXAdoramus
+      \mvTr fis4\fE^\tuttiE fis fis( e8[ dis)] \noBreak
+    cis2 r4 gis'~
+    gis gis gis( fis8[ eis)] %60
+    dis2 dis4 cis
+    cis( h) gis'2
+    gis e^\critnote \noBreak
+    fis4 fis eis2\fermata
+    \tempoA-XXXIXGlorificamus
+      r8 eis fis gis fis fis r4 \noBreak %65
+    r8 fis fis16([ e)] d([ cis)] d8 h r4
+    r8 fis' fis fis e4 e
+    e2 dis4 e
+    e dis e r
+    R1*2 \noBreak %71
+    R1\fermata \bar "||" %72 finis
+  }
+}
+
+A-XXXIXLaudamusAltoLyrics = \lyricmode {
+  Lau -- %43
+  da -- mus, lau --
+  da -- mus, lau -- da -- mus te, be -- ne -- %45
+  di -- ci -- mus te, be -- ne --
+  di -- ci -- mus te, lau --
+  da -- _ _ mus
+  te, lau -- da -- mus te, be -- ne --
+  di -- ci -- mus, be -- _ %50
+  ne -- di -- ci -- mus te,
+
+  lau -- %55
+  da -- mus te, be -- ne --
+  di -- ci -- mus te,
+  ad -- o -- ra --
+  mus, ad --
+  o -- ra -- %60
+  mus, ad -- o --
+  ra -- mus,
+  ad -- o --
+  ra -- mus te,
+  glo -- ri -- fi -- ca -- mus, %65
+  glo -- ri -- fi -- ca -- mus,
+  glo -- ri -- fi -- ca -- mus,
+  glo -- ri -- fi --
+  ca -- mus te. %69 finis
+}
+
+A-XXXIXQuiTollisAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XXXIXQuiTollis
+      \set Score.currentBarNumber = #178
+    r4 \mvTr g'\fE^\tutti as as
+    r8 as as as g4 g
+    r8 f f f f4 f %180
+    r f f f
+    e!2 f
+    r4 fis8 fis fis4 fis
+    g g fis g
+    fis2 e4 r %185
+    r2 r4 g
+    gis gis r8 gis gis gis
+    a4 a8 a fis4 eis \noBreak
+    fis2 eis\fermata \bar "||"
+    \key fis \phrygian \time 3/4 \tempoA-XXXIXSuscipe
+      R2.*8 %197
+    \mvTr fis4.\pE^\solo cis8 cis4
+    r a' a
+    a( gis) fis %200
+    e( fis gis)
+    a \appoggiatura e8 dis2
+    cis4 r r
+    ais'4. h8 cis4
+    cis( fis,) h %205
+    gis4. gis8 a4
+    h8([ fis)] gis2\trillE
+    a4 r r
+    R2.*3 %211
+    r4 r a~
+    a gis8 fis gis e
+    fis2 h4
+    h( a8[ gis)] a4 %215
+    a8([ gis)] gis4 r
+    R2.
+    r4 gis gis
+    a4. gis8 fis4
+    gis eis2 %220
+    fis r4
+    R2.*3 \noBreak
+    R2.\fermata \bar "||" %225
+    \time 4/4 \tempoA-XXXIXQuiSedes
+      r4 r8 \mvTr fis\fE^\tutti g([ fis] g[ fis16 e] \noBreak
+    fis4) fis8 fis g([ fis)] g fis16([ e)]
+    fis4 fis8 fis fis8. gis16 a4
+    a( gis) a e
+    a8([ h] a4) gis r8 h %230
+    a([ h)] a a gis gis a4 \noBreak
+    a8. a16 a4 a( gis)
+    \tempoA-XXXIXMiserere a a8 a ais2 \noBreak
+    fis4 fis8 fis e2
+    e4 e8 e fis2 %235
+    e e
+    e4 r r2
+    R1
+    R\fermata \bar "||" %239 finis
+  }
+}
+
+A-XXXIXQuiTollisAltoLyrics = \lyricmode {
+  Qui tol -- lis %178
+  pec -- ca -- ta mun -- di,
+  pec -- ca -- ta mun -- di, %180
+  pec -- ca -- ta
+  mun -- di:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no -- bis. %185
+  Qui
+  tol -- lis pec -- ca -- ta
+  mun -- di, pec -- ca -- ta
+  mun -- di:
+
+  Su -- sci -- pe %198
+  de -- pre --
+  ca -- ti -- %200
+  o --
+  nem no --
+  stram,
+  su -- sci -- pe
+  de -- pre -- %205
+  ca -- ti -- o --
+  nem no --
+  stram,
+
+  su -- %212
+  sci -- pe de -- pre --
+  ca -- ti --
+  o -- nem %215
+  no -- stram,
+
+  de -- pre --
+  ca -- ti -- o --
+  nem no -- %220
+  stram.
+
+  Qui se -- %226
+  des ad dex -- te -- ram
+  Pa -- tris, ad dex -- te -- ram
+  Pa -- tris, qui
+  se -- des ad %230
+  dex -- te -- ram Pa -- tris, ad
+  dex -- te -- ram Pa --
+  tris: Mi -- se -- re --
+  re, mi -- se -- re --
+  re, mi -- se -- re -- %235
+  re no --
+  bis. %237 finis
+}
+
+A-XXXIXCumSanctoAlto = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XXXIXCumSancto
+      \set Score.currentBarNumber = #339
+    R1*2 %340
+    r2 \mvTr d\fE^\tutti
+    g fis
+    r8 fis d h cis8. d16 e8 fis
+    g4 e fis fis8 e
+    e4( fis8[ e16 d] e2) \noBreak %345
+    fis r\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXCumSanctoB
+      d2. \noBreak
+    e2 fis4
+    g e2
+    fis gis4 %350
+    a( g) fis
+    e2( a4)
+    fis h( a)
+    a h2
+    e, fis4~ %355
+    fis e8[ dis] e4
+    r r d~
+    d cis8[ h] a4
+    h g e'~
+    e d8[ cis] h4 %360
+    cis a d
+    d d( cis)
+    d2 e4
+    a, fis'2
+    e fis4 %365
+    h, \once \tieDashed e2~
+    e2.
+    e4 r r
+    r r h'~
+    h g8[ fis] e4 %370
+    r r ais~
+    ais fis8[ gis] ais4
+    fis2.
+    g!
+    fis %375
+    \tieDashed fis~
+    fis~ \tieSolid
+    fis
+    fis
+    R2.*7 %386
+    d2.
+    e2 fis4
+    g e2
+    fis( gis4) %390
+    a r a~
+    a g!8[ fis] g4
+    fis2.
+    e
+    d2 a'4~ %395
+    a g8[ fis] \once \tieDashed g4~
+    g2.
+    fis\fermata \bar "|." %398 finis
+  }
+}
+
+A-XXXIXCumSanctoAltoLyrics = \lyricmode {
+  Cum %341
+  San -- cto,
+  cum San -- cto Spi -- ri -- tu in
+  glo -- ri -- a De -- i
+  Pa -- %345
+  tris,
+  a --
+  _ men,
+  a -- men,
+  a -- men, %350
+  a -- men,
+  a --
+  men, a --
+  men, a --
+  men, a -- %355
+  _ men,
+  a --
+  _ men,
+  a -- men, a --
+  _ men, %360
+  a -- men, a --
+  men, a --
+  men, a --
+  men, a --
+  men, a -- %365
+  men, a --
+
+  men,
+  a --
+  _ men, %370
+  a --
+  _ men,
+  a --
+  _
+  men, %375
+  a --
+
+  men, %379
+
+  a -- %387
+  _ men,
+  a -- men,
+  a -- %390
+  men, a --
+  _ _
+  _
+  _
+  men, a -- %395
+  _ _
+
+  men. %398 finis
+}

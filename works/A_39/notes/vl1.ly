@@ -1,0 +1,462 @@
+\version "2.26.0"
+
+A-XXXIXKyrieViolinoI = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \tempoA-XXXIXKyrie
+    a'4.\fE a8 a cis16( d) d( e) e( a)
+    a,8 a a d d \once \slurDashed h16( d) e( g) g( h,)
+    a4 a8 a h2
+    r8 \once \slurDashed ais16( h) h( cis) cis( d) e8 e e d
+    d4 d4. cis8 h4 %5
+    r8 cis16( d) d( e) e( gis) a8 cis, cis cis
+    d fis,16( a) d4~ d8 cis16 h cis4 \noBreak
+    d1\fermata \bar "||"
+    \tempoA-XXXIXKyrieB d16\fE d, fis a d( cis d) d-! d d, fis a d( cis d) d-! \noBreak
+    e a, cis e a8 g fis d r16 a' a a %10
+    a h, h8~ h16 g' g g g a, a8~ a16 fis' fis fis
+    fis g, g8~ g16 e' e e cis a d d, e4\trill
+    d r r2
+    r d'16 d, fis a d( cis d) d-!
+    d,4 r e'16\p e, gis h e( dis e) e-! %15
+    e,4 r r2
+    r a'16 a, cis e a( gis?) a a-!
+    a,4 r a16\f a, cis e a( gis a) a-!
+    a,4 r d'16\pE d, fis a d( cis d) d-!
+    d,4 r cis'16 cis, e g cis( h cis) cis-! %20
+    ais4 r r2
+    R1
+    h'16\f h, d fis h( ais h) h-! h h, d fis h( ais h) h-!
+    g fis e d cis g' fis e d8 h r16 fis' fis fis
+    fis g, g8~ g16 e' e e e fis, \once \tieDashed fis8~ fis16 d' d d %25
+    d e, e8~ e16 cis' cis cis ais fis h cis cis4\trill
+    h r e16\pE e, g h e( dis e) e-!
+    cis4 r d16 d, fis a d( c? d) d-!
+    h4 r r2
+    R1 %30
+    a'16\fE a, cis e a( gis a) a-! a a, cis e a( gis a) a-!
+    a,4 r r2
+    R1*2
+    r2 d16 d, fis a d( cis d) d-! %35
+    d d, fis a d( cis d) d-! e a, cis e a8 g
+    fis d r16 a' a a a h, h8~ h16 g' g g
+    g a, a8~ a16 fis' fis fis fis g, g8~ g16 e' e e
+    cis a d d, e4 d r\fermata \bar "||" %39 finis
+  }
+}
+
+A-XXXIXChristeViolinoIeII = {
+  \relative c' {
+    \clef treble
+    \key h \minor \time 3/4 \tempoA-XXXIXChriste
+      \set Score.currentBarNumber = #40
+    r8 \mvTr fis\fE-\unisono h( ais) h( cis)
+    d4 cis fis,
+    r8 d' d16( cis h) cis-! h( a! g) fis-!
+    g e cis'8 cis16( h a) h-! \once \slurDashed a( g fis) e-\parenthesize-!
+    fis d h'8 h16( a g) fis-! \once \slurDashed e( d cis) h-\parenthesize-!
+    ais8 g' fis( g) fis4~ %45
+    fis8 g fis( g) \once \tieDashed fis4~
+    fis8 gis16 ais h8 d, cis ais'
+    h,4 r r
+    R2.
+    r8 d' d16( cis h) cis-! h( a! g!) fis-! %50
+    g e cis'8 cis16( h a) h-!-\critnote a( g fis) e-!
+    fis d h'8 h16( a g) fis-! \once \slurDashed e( d cis) h-\parenthesize-!
+    ais8 g' fis( g) fis4~
+    fis8 g fis( g) \once \tieDashed fis4~
+    fis8 gis16 ais h8 d, cis ais' %55
+    h,4 r r
+    R2.*3
+    r8 h'\p h16( a g) a-! g( fis e) d-! %60
+    cis8 a' a16( g fis) g-! fis( e d) cis-!
+    h8 g' g16( fis e) fis-! e( d cis) h-!
+    a4 r r
+    R2.*11 %74
+    r8 fis'\f h( ais) h( cis) %75
+    d2 cis4
+    R2.
+    r8 h\f h16( a g) a-! g( fis e) fis-!
+    e4 r r
+    r8 a a16( g fis) g-! fis( e d) e-! %80
+    d4 r r
+    R2.
+    r8 cis' cis16( h ais) h-! ais( gis fis) gis-!
+    fis4 r r
+    R2.*3 %87
+    r8 fis\fE h( ais) h( cis)
+    d4 cis fis,
+    r8 d' d16( cis h) cis-! h( a! g!) fis-! %90
+    g e cis'8 cis16( h a) h-! a( g fis) e-!
+    fis d h'8 \slurDashed h16( a g) fis-\parenthesize-! e( d cis) h-\parenthesize-! \slurSolid
+    ais8 g' fis( g) fis4~
+    fis8 g fis( g) fis4~
+    fis8 gis16 ais h8 d, cis ais'! %95
+    h,4 r r\fermata \bar "||" %96 finis
+  }
+}
+
+A-XXXIXKyrieFugaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/2 \tempoA-XXXIXKyrieFuga
+      \set Score.currentBarNumber = #97
+      \set Staff.timeSignature = 2/2
+    R\breve*7 %103
+    a'1\fE d
+    cis r4 d e fis %105
+    h, cis d e a,2 d~
+    d cis d fis
+    e4 d cis h a2 a~
+    a gis a1
+    r a %110
+    d cis4 d e fis
+    h, cis d e a,2 d~
+    d cis1 h2~
+    h ais h4 d cis h
+    ais d e fis e cis d e %115
+    d h cis d cis2 cis
+    cis1\trill h
+    d g
+    fis r4 g a h
+    e, fis g a d, fis8 g a2~ %120
+    a gis a2. a4
+    h2. cis4 d2 r
+    R\breve
+    r1 a,2 d
+    cis fis fis4 e8 d e2~ %125
+    e4 a, d1 cis2
+    d d h1~
+    h2 cis4 d a1
+    a\breve\fermata \bar "|." %129 finis
+  }
+}
+
+A-XXXIXGloriaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 3/4 \tempoA-XXXIXGloria
+    R2.*2
+    d'4\fE fis a
+    d d, r
+    e e, r8 e' %5
+    d4 fis a
+    d d, r8 r16 a'
+    a4 a, r8 r16 e'
+    d4 d, r8 r16 d'
+    cis4 a, r8 r16 e'' %10
+    fis4 d, r8 r16 fis'
+    gis4 e, r8 r16 a'
+    a4 h, r8 r16 gis'
+    a4 r r
+    R2. %15
+    a,4 cis e
+    a a, r
+    R2.
+    g'4 g, r
+    R2. %20
+    a'4 a, r
+    e' a, r8 r16 a'
+    h4 g, r8 r16 d'
+    e4 e, r8 r16 cis'
+    d4 d, r %25
+    R2.*2 \noBreak
+    R2.\fermata \bar "||"
+    \time 4/4 \tempoA-XXXIXEtInTerra
+      r2 d'8\fE h fis d \noBreak
+    d16 h' d fis d h d fis r ais, cis fis cis a cis fis %30
+    r gis, h e h g h e r fis, ais cis fis4
+    fis8 cis ais? fis r16 fis ais! cis ais fis ais cis
+    r fis, h d h fis h d r fis, a c a fis a c
+    r e, g h g e g h e,4\p e8 d
+    cis16\f fis ais cis ais fis ais cis r h d fis d h d fis %35
+    r h, e g ais, fis ais cis r fis, h d r fis, h d
+    r h e g r fis, ais cis r h, d fis h,4\fermata \bar "||" %37 finis
+  }
+}
+
+A-XXXIXLaudamusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 4/4 \tempoA-XXXIXLaudamus
+      \set Score.currentBarNumber = #38
+    \partial 8 e'8\fE e16( dis) e8 h' e, \grace g f e r e
+    e16( dis) fis^\critnote h,~ h a fis' a, g8 e \once \tieDashed h''4~
+    h16 c a gis a a, a'8~ a16 h g fis g g, g'8~ %40
+    g16 a fis e a h c e,
+    \appoggiatura e8 dis4 r16 ais' gis ais r h h h r ais gis ais r h h h \once \tieDashed a4~ %42
+    \sbOn \tuplet 3/2 8 { a16 h c } h e, \sbOff fis4\trill e r
+    R1
+    r2 r16 g\p fis( g) r g, fis( g) %45
+    r2 r16 a' gis( a) r a, gis( a)
+    r2 r16 g' fis( g) r g, fis( g)
+    R1
+    r2 r16 fis' e( fis) r fis, e( fis)
+    R1 %50
+    r2 r8 fis'16(\f e) d h h' a
+    \sbOn g4~ \tuplet 3/2 8 { g16 fis e } a g fis4~ \tuplet 3/2 8 { fis16 e d } g fis
+    e4~ \tuplet 3/2 8 { e16 d cis } fis e \sbOff d8 e16 fis g fis e d
+    cis4 r16 eis dis eis r fis fis fis r eis! dis! eis
+    r fis fis fis e4~ \sbOn \tuplet 3/2 8 { e16 fis g } fis h, \sbOff cis4\trill %55
+    h r r16 h\pE h16. h,32 h8 r
+    r2 r16 h' h16. h,32 h8 r\fermata
+    \tempoA-XXXIXAdoramus dis'4\fE dis dis2 \noBreak
+    e r4 eis~
+    eis eis eis2 %60
+    fis e
+    dis4 d d2~
+    d cis~ \noBreak
+    cis4 his cis2\fermata
+    \tempoA-XXXIXGlorificamus
+      r8 cis cis16 h a gis a cis fis a gis cis, cis' h \noBreak %65
+    a8 fis r4 r16 fis, h d cis fis, fis' e
+    d8 h h16 a! g fis g8 e h'4
+    a ais h8 a g fis16 e
+    fis2 r16 h e g fis h, h' fis
+    g8 r r4 r16 e, a c h e, e' h %70
+    c8 a r4 r16 a c e a4~
+    \sbOn \tuplet 3/2 8 { a16 g! fis } g e \sbOff fis4\trill e r\fermata \bar "||" %72 finis
+  }
+}
+
+A-XXXIXDomineViolinoIeII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XXXIXDomine
+      \set Score.currentBarNumber = #126
+    \sbOn r16 c'-!\fE \tuplet 3/2 { e d c } g'-! g-! \tuplet 3/2 { h a g } c a, \tuplet 3/2 { c h a } e' e \tuplet 3/2 { g f e }
+    a f, \tuplet 3/2 { a g f } c' c \tuplet 3/2 { e d c } \sbOff f16. e32 f16. g32 e16. d32 e16. f32
+    d8 g, r4 r2
+    R1
+    r4 r8 \once \tieDashed f'~ \sbOn \tuplet 3/2 8 { f16 e d e d c } d4\trill %130
+    c r r16 c \tuplet 3/2 { e d c } g' g \tuplet 3/2 { h a g }
+    c a, \tuplet 3/2 { c h a } e' e \tuplet 3/2 { g f e } a f, \tuplet 3/2 { a g f } c' c \tuplet 3/2 { e d c } \sbOff
+    f16. e32 f16. g32 e16. d32 e16. f32 d8 g, r4
+    R1
+    r2 r4 r8 f'~ %135
+    \tuplet 3/2 8 { \sbOn f16 e d e d c \sbOff } d4\trill c r
+    r2 r8 c4\p h8
+    c16 e32 f g16 e e,4 r2
+    R1*4 %142
+    \sbOn r16 g\f \tuplet 3/2 { h a g } d' d \tuplet 3/2 { fis e d } g e, \tuplet 3/2 { g fis e } h' h \tuplet 3/2 { d c h }
+    e c, \tuplet 3/2 { e d c } g' g \tuplet 3/2 { h a g } \sbOff c16. h32 c16. d32 h16. a32 h16. c32
+    a4 r r2 %145
+    r r4 r8 g'
+    e16 fis g a a4\trill g r
+    R1*8 %155
+    \sbOn r16 a, \tuplet 3/2 { c h a } e' e \tuplet 3/2 { g f e } \sbOff a( gis a) a-! a( gis a) h-!
+    gis fis e8 r4 r r8 d~
+    d16. h32 c16. a32 h4\trill a r
+    r2 e16 e'32 dis e16 e e, e'32 dis e16 e
+    e,4 r d16\p fis'32 e fis16 fis d, fis'32 e fis16 fis %160
+    h,4 r c,16 e'32 d e16 e c, e'32 d e16 e
+    dis4 r h,16 dis'!32 cis dis16 dis h, dis'32 cis dis16 dis
+    e4 r r2
+    R1
+    r2 e,16\f e'32 dis e16 e e, e'32 dis e16 e %165
+    e,4 r r2
+    g16\p g'32 f g16 g g, g'32 f g16 g g,4 r
+    e16 e'32 d e16 e e, e'32 d e16 e c4 r
+    d,16 f'32 e f16 f d, f'32 e f16 f h,4 r
+    R1*2 %171
+    \sbOn r2 r16 c\f \tuplet 3/2 { e d c } g' g \tuplet 3/2 { h a g }
+    c a, \tuplet 3/2 { c h a } e' e \tuplet 3/2 { g f e } a f, \tuplet 3/2 { a g f } c' c \tuplet 3/2 { e d c } \sbOff
+    f16. e32 f16. g32 e16. d32 e16. f32 d8 g, r4
+    R1 %175
+    r2 r4 f'~
+    \tuplet 3/2 8 { \sbOn f16 e d e d c \sbOff } d4\trill c r\fermata \bar "||" %177 finis
+  }
+}
+
+A-XXXIXQuiTollisViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XXXIXQuiTollis
+      \set Score.currentBarNumber = #178
+    r4 es'\fE f f
+    r8 f f f e c' g e
+    c es es es des b' f des %180
+    b4 des d d
+    d( cis) d8 d' a f
+    d4 dis8 dis dis h'! fis dis
+    e e g e dis h e4~
+    e dis e8 h h h %185
+    g g g g e4 h'
+    h8 h' gis f! d eis^\critnote eis eis
+    fis cis' a fis d4 cis~ \noBreak
+    cis h cis2\fermata \bar "||"
+    \key fis \phrygian \time 3/4 \tempoA-XXXIXSuscipe
+      R2.*35 \noBreak %224
+    R2.\fermata \bar "||" %225
+    \time 4/4 \tempoA-XXXIXQuiSedes
+      R1 \noBreak
+    r16 d\fE fis a d8 d, d4 r
+    r16 d fis a d8 d, r2
+    r16 d' a fis gis4 r16 a, cis e a8 h,
+    cis4 r r16 e, gis h e8 e, %230
+    e4 r r16 e gis h cis8 e \noBreak
+    fis4 r r16 d' h fis gis4\trill
+    \tempoA-XXXIXMiserere a8 e e e r e e e
+    r d d d r d d d
+    r cis c c r c c c %235
+    r h cis cis r h h h
+    a4 r r2
+    R1
+    R\fermata \bar "||" %239 finis
+  }
+}
+
+A-XXXIXQuoniamViolinoI = {
+  \relative c' {
+    \clef treble
+    \key a \major \time 3/4 \tempoA-XXXIXQuoniam
+      \set Score.currentBarNumber = #240
+    a'4\fE a,8. a16 a4
+    a' a,8. a16 a4
+    fis'' e8. h'16 d,4
+    cis a r
+    fis'2.~\trillE
+    fis8 gis(-. a-. h-. cis-. d-.) %245
+    e,2.~\trill
+    e8 fis(-. gis-. a-. h-. cis-.)
+    \once \tieDashed d,2.~\trill
+    d8 e(-. fis-. gis-. a-. h-.)
+    cis,8. fis16 h,4 a %250
+    gis r8 e'[ e8. e16]
+    fis,8.[ e16 fis8 e' e8. e16]
+    gis,8.[ fis16 gis8 e' e8. e16]
+    a,8.[ gis16 a8 e' e8. e16]
+    fis4.\trill e16 d gis8.\trill fis32 e %255
+    a8 a, h2\trill
+    a8 e a,4 r
+    R2.
+    a'4\p a,8. a16 a4
+    R2. %260
+    e''4 e,8. e16 e4
+    R2.
+    e'4 e,8. e16 e4
+    R2.
+    h''4 h,8. h16 h4 %265
+    R2.*6 %271
+    e4\f e,8. e16 e4
+    e' e,8. e16 e4
+    cis' h8. fis'16 a,4
+    gis e r %275
+    cis'2.~\trill
+    cis8(-. dis-. e-. fis-. gis-. a-.)
+    h,2.~\trill
+    h8 cis(-. dis-. e-. fis-. gis-.)
+    a,2.~\trill %280
+    a8 h(-. cis-. dis-. e-. fis-.)
+    gis,8. cis'16 fis,4 e
+    dis4 r8 h'[ h8. h16]
+    cis,8.[ h16 cis8 h' h8. h16]
+    dis,8.[ cis16 dis8 h' h8. h16] %285
+    e,8.[ dis16 e8 h' h8. h16]
+    cis8. a16 fis2\trill
+    e8 h e,4 r
+    R2.*4 %292
+    e'2.~\p\trillE
+    e8 fis(-. gis-. ais-. h-. cis-.)
+    d,2.~\trillE %295
+    d8 e(-. fis-. gis-. a!-. h-.)
+    cis,2.~\trillE
+    cis8 d(-. e-. fis-. gis-. a-.)
+    h,2.~\trillE
+    h8 cis(-. dis-. eis-. fis-. gis-.) %300
+    a,4 r r
+    R2.*3
+    r4 r8 cis'[\f cis8. cis16] %305
+    fis,8.[ e16 fis8 h h8. h16]
+    cis,8.[ h16 cis8 a' a8. a16]
+    h,8.[ a16 h8 gis' gis8. gis16]
+    eis8. fis16 \appoggiatura a,8 gis2\trill
+    fis4 r r %310
+    R2.*5 %315
+    r4 r8 e'\p e e
+    fis,8.[ e16 fis8 e' e8. e16]
+    gis,8.[ fis16 gis8 e' e8. e16]
+    a,8. gis16 a4 r
+    R2.*4 %323
+    a'4\f a,8. a16 a4
+    fis'2.~\trillE %325
+    fis8 gis(-. a-. h-. cis-. d-.)
+    e,2.~\trillE
+    e8 fis(-. gis-. a-. h-. cis-.)
+    d,2.~\trillE
+    d8 e(-. fis-. gis-. a-. h-.) %330
+    cis,8. fis16 h,4 a
+    gis r8 e'[ e8. e16]
+    fis,8.[ e16 fis8 e' e8. e16]
+    gis,8.[ fis16 gis8 e' e8. e16]
+    a,8.[ gis16 a8 e' e8. e16] %335
+    fis4.\trill e16 d gis8.\trill fis32 e
+    a8 a, h2\trill
+    a8 e a,4 r\fermata \bar "||" %338 finis
+  }
+}
+
+A-XXXIXCumSanctoViolinoI = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \tempoA-XXXIXCumSancto
+      \set Score.currentBarNumber = #339
+    R1*4 %342
+    r2 a''\fE
+    h a
+    r8 a fis e16 d e2 \noBreak %345
+    d r\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXCumSanctoB
+      r4 r d~
+    d cis8 h a4
+    h g e'~
+    e d8 cis h4 %350
+    cis a d~
+    d2 cis4
+    d r e~
+    e d8 cis d4
+    R2.*2 %356
+    d,2.
+    e2 fis4
+    g! e2
+    fis gis4 %360
+    a2 fis4
+    e2.
+    d4 r g
+    fis h r
+    r r a %365
+    gis cis r
+    r r e~
+    e cis8 h a4
+    fis' d d~
+    d h8 a g4 %370
+    e' cis cis~
+    cis ais8 h cis4
+    d h d
+    c e h
+    ais fis fis'~ %375
+    fis e8 d e4
+    d2.
+    cis4 cis2\trill
+    h2.
+    r4 r d~ %380
+    d cis8 h a4
+    h g e'~
+    e d8 cis h4
+    cis a d
+    d2 cis4 %385
+    d r r
+    r r d~
+    d c8 h a4
+    h g e'~
+    e d8 cis! h4 %390
+    cis a r
+    r r e'~
+    e d8 cis d4~
+    d cis8 h cis4
+    d2 r4 %395
+    \once \tieDashed h2.~
+    h4 a g
+    a2.\fermata \bar "|." %398 finis
+  }
+}
