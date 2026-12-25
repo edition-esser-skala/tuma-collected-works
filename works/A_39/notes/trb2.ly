@@ -238,3 +238,91 @@ A-XXXIXCumSanctoTromboneII = {
     d\fermata \bar "|." %398 finis
   }
 }
+
+A-XXXIXCredoTromboneII = {
+  \relative c' {
+    \clef tenor
+    \key d \major \time 4/4 \tempoA-XXXIXCredo
+    \mvTr a4\fE-\tutti fis r8 h g e
+    r e' d cis16 h a8 fis h4
+    h8 h a cis h4 a
+    r2 d8 d d d16 d
+    cis8 h16 a cis8 cis d d16 d d8 e %5
+    cis d cis8. cis16 d4 r
+    r2 r4 a~
+    a8 a16 a fis8 a h a gis4
+    a4. gis8 a4 fis8 gis!
+    a d d cis d d h h16 a %10
+    h8. g16 a8 h h d e4
+    dis8 dis h h e8. e16 dis!4
+    h4. h8 h4 h8 h
+    ais h h ais h2
+    r4 d8. d16 c8 a h c %15
+    d h c c d a h g
+    fis4 r r h8 h
+    g a16 a c8 h a h16 c d8 c
+    h4 e8 e d4. d8
+    d4 e e8.^\critnote e16 dis4 %20
+    e4. e8 dis d d d
+    c4 d8 d e4 c
+    d r r e
+    e e8 c a a r fis'
+    fis4 fis8 d h h r h %25
+    h4. e8 c4 c \noBreak
+    h2 h\fermata \bar "||"
+    \key a \minor \time 3/4 \tempoA-XXXIXEtIncarnatus
+      R2.*55 \noBreak %82
+    R2.\fermata \bar "||"
+    \key d \major \time 4/4 \tempoA-XXXIXCrucifixus
+      \mvTr g4.\fE-\tutti a8 h4 d! \noBreak
+    e8. e16 e8 e dis4 dis %85
+    r e cis!8. cis16 d8 d
+    d4 h cis r
+    R1
+    r2 r4 fis~
+    fis8 eis e4 e8 dis d cis %90
+    cis4. h8 h8 h-\soloE h h
+    r h h h r ais ais ais \noBreak
+    h2 r\fermata \bar "||"
+    \tempoA-XXXIXEtResurrexit \newSpacingSection
+      R1 \noBreak
+    r8 \mvTr a\fE-\tutti a a a a r4 %95
+    r2 r8 a a a
+    a a a a16 h a4 a8 e'
+    d d16 cis h4 cis r
+    a8 a gis a16 h a8 a a a16 a
+    h8 cis16 d e4 a, h %100
+    ais8. ais16 ais8 h ais8. ais16 ais8 h \noBreak
+    ais8. ais16 ais4 r2\fermata
+    \tempoA-XXXIXJudicare h8 h16 h h h h h h4 r \noBreak
+    h8 h16 h h h h h r2
+    a8 a16 a a a a a r2
+    cis8 cis16 cis cis cis cis cis cis4 \tempoA-XXXIXCuius d8 d \noBreak
+    d4 h8 h a a a4
+    \time 3/4 a r r \noBreak
+    R2.*27 %135
+    \tempoA-XXXIXMortuorum R2.*2 \noBreak
+    R2.\fermata \bar "||"
+    \time 4/4 \tempoA-XXXIXEtVitam
+      R1*3 %141
+    \mvTr a4\fE-\tutti a fis8 g16 a g8 e
+    fis g16 a g8 fis16 e fis8 d fis gis
+    a e fis16 e fis gis a8 e fis16 e fis gis
+    a8 a a gis a gis a16 gis a h %145
+    e,8 gis a16 gis a h e,4 a
+    gis8 a a gis a4 r
+    r2 a4 a
+    fis8 g!16 a g8 e fis g16 a g8 e
+    fis fis g16 fis g a h4 a %150
+    g8 g a16 g a h cis4 h
+    a8 a h16 a h cis d4 cis
+    h e cis r
+    r8 cis d16 cis d e cis8 d cis4
+    h r r2 %155
+    r a4 a
+    fis8 a fis e16 d a'8. a16 a4
+    a8 a h4 cis8 cis d16 cis d e
+    fis4 e d8 h a4
+    a r r2\fermata \bar "|." %160 finis
+  }
+}

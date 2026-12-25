@@ -18,8 +18,16 @@ tempoA-XXXIXQuiTollis = \tempoMarkup "Adagio"
   tempoA-XXXIXMiserere = \tempoMarkup "Adagio"
 tempoA-XXXIXQuoniam = \tempoMarkup "Allegro"
 tempoA-XXXIXCumSancto = \tempoMarkup "Presto"
-  tempoA-XXXIXCumSanctoB = \tempo4=180
-  % tempoA-XXXIXCumSanctoB = \tempoMarkup "Allegro"
+  tempoA-XXXIXCumSanctoB = \tempoMarkup "Allegro"
+
+tempoA-XXXIXCredo = \tempoMarkup "[Allegro]"
+  tempoA-XXXIXEtIncarnatus = \tempoMarkup "Andante" %90
+  tempoA-XXXIXCrucifixus = \tempoMarkup "Largo" %50
+  tempoA-XXXIXEtResurrexit = \tempoMarkup "Allegro" %100
+  tempoA-XXXIXJudicare = \tempoMarkup "Adagio" %80
+  tempoA-XXXIXCuius = \tempoMarkup "Allegro" %100 – 120
+  tempoA-XXXIXMortuorum = \tempoMarkup "Adagio" %80
+  tempoA-XXXIXEtVitam = \tempoMarkup "Allegro" %105
 
 \include "notes/trb1.ly"
 \include "notes/trb2.ly"

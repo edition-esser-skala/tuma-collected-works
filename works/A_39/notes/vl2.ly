@@ -361,3 +361,103 @@ A-XXXIXCumSanctoViolinoII = {
     fis\fermata \bar "|." %398 finis
   }
 }
+
+A-XXXIXCredoViolinoII = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \tempoA-XXXIXCredo
+    R1
+    a'4\fE fis r8 a d, e16 fis
+    g4 fis8 r r e e e
+    cis a h cis d16 e fis8 a g16 fis
+    e4 e8 e fis fis16 fis h8 h %5
+    a g16 fis e8. e16 fis4 d8 d
+    h d e e16 d cis8 d4 cis8
+    d4 fis8 fis16 fis fis8 fis \once \tieDashed e4~
+    e8 d16 cis h8. h16 cis4 r
+    a'8 g!16 fis g8 fis16 e fis8 e16 d g8 g16 a %10
+    g8. g16 fis8 fis g fis g e
+    fis fis g-\critnote fis g8. e16 fis4
+    fis fis g g8 g
+    fis fis fis4 fis2
+    r r4 g8. g16 %15
+    fis8 d e e r2
+    a4 a fis8 g16 a h8 a
+    g fis e f16 g a8 g f g16 a
+    h8 a g g16 g g4.-\critnote fis8
+    g4 g a8.-\critnote a16 fis4 %20
+    e4. e8 fis g g g
+    g4 g8 g g4 fis
+    g r8 h h g e e
+    c c c'4 c8 a fis fis
+    d d d'4 d8 h g g %25
+    e e e4 e e8 e \noBreak
+    e4 dis e2\fermata \bar "||"
+    \key a \minor \time 3/4 \tempoA-XXXIXEtIncarnatus
+      R2.*55 \noBreak %82
+    R2.\fermata \bar "||"
+    \key d \major \time 4/4 \tempoA-XXXIXCrucifixus
+      r8 g\fE g g r fis fis fis \noBreak
+    r a ais ais r h h h %85
+    r g g g r fis fis fis
+    r fis e e fis4 h
+    ais a gis g
+    fis fis fis a!
+    h h r fis8 g %90
+    fis4 fis fis8 d d d
+    r d d d r ais ais ais \noBreak
+    h2 r\fermata \bar "||"
+    \tempoA-XXXIXEtResurrexit \newSpacingSection
+        d16\fE e fis g a a h cis d e fis g a a h cis \noBreak
+    d8 d, r4 d,16 e fis g a a h cis %95
+    d e fis g a a h cis d8 d, r4
+    r2 a16 h cis d e e cis a
+    fis'4 r a,16 h cis d e e fis gis
+    a8 a, r4 cis16 d e cis fis g a fis
+    h cis d a g4 fis r %100
+    r r16 d e fis cis ais h cis fis, d' e fis \noBreak
+    cis ais h cis fis,4 r2\fermata
+    \tempoA-XXXIXJudicare r fis4 fis \noBreak
+    e e e e
+    d d d d8 e %105
+    fis8. fis16 fis4 r \tempoA-XXXIXCuius fis8 fis \noBreak
+    fis4 g8 g g fis e4
+    \time 3/4 fis4 r r \noBreak
+    R2.*14 %122
+    a4\pE h8 cis d e
+    fis4 r r
+    R2.*2 %126
+    a,4 h8 cis dis eis
+    fis4 r r
+    cis d!8 e! fis gis
+    a4 r r %130
+    R2.*4
+    cis,4 d8 e fis gis %135
+    \tempoA-XXXIXMortuorum a4 r r \noBreak
+    R2. \noBreak
+    R\fermata \bar "||"
+    \time 4/4 \tempoA-XXXIXEtVitam
+      a,4\fE a fis8 g16 a g8 e \noBreak
+    fis g16 a g8 fis16 e fis8 d fis gis %140
+    a e fis16 e fis gis a8 e fis16 e fis gis
+    a8 g16 fis e4 fis8 cis d e
+    a, h16 cis d8 e a,4 a'8 h
+    cis gis a16 gis a h e,8 gis a16 gis a h
+    e,8 cis h4 cis8 gis' a16 gis a h %145
+    e,8 gis a16 gis a h e,4 r
+    e e cis8 d16 e d8 h
+    cis d16 e d8 h cis d4 cis8
+    d r r4 r2
+    r r8 d e16 d e fis %150
+    g4 fis e8 e fis16 e fis g
+    a4 g fis8 fis g16 fis g a
+    h4 g \once \tieDashed fis2~
+    fis1
+    fis4 r a! a %155
+    fis8 a fis e16 d e8. e16 e4
+    a a8 h e,8. e16 e4
+    fis8 a g4 e8 e fis16 e fis g
+    a4 g fis8 g e4
+    d r r2\fermata \bar "|." %160 finis
+  }
+}

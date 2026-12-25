@@ -551,54 +551,210 @@ A-XXXIXCumSanctoSopranoLyrics = \lyricmode {
   men. %398 finis
 }
 
+A-XXXIXCredoSoprano = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XXXIXCredo
+    R1
+    r2 \mvTr d'4\fE^\tutti h
+    r8 e d cis d4 cis
+    r8 a a a fis([ d)] fis g
+    a a cis4 d8 d r4 %5
+    r a4. a8 fis a
+    h8. a16 g4 g8 fis e4
+    fis a8 h16 cis d4 h
+    r e~ e8 d16([ cis)] d8 cis16([ h)]
+    cis8 a a4. d8 d d16 d %10
+    d8. cis16 d8 d h h h([ a)]
+    h h h h h8. a16 h4
+    dis dis e e8 e
+    e d cis4 h2
+    R1 %15
+    d8. d16 c8 a h16([ c)] d8 d([ cis)]
+    d4 r r d8 d
+    h c16 d e8 d c d16 e f8 e
+    d4 c8 e a,4. g8
+    g4 h c8. c16 h4 %20
+    h4. a8 h h d! d
+    e4 d8 d c2
+    h4 r8 d d([ h)] h g
+    g e e'4 e8([ c)] c a
+    a fis fis'4 fis8([ d)] d h %25
+    h g r4 r fis \noBreak
+    fis2 e\fermata \bar "||"
+    \key a \minor \time 3/4 \tempoA-XXXIXEtIncarnatus
+      R2.*55 \noBreak %82
+    R2.\fermata \bar "||"
+    \key d \major \time 4/4 \tempoA-XXXIXCrucifixus
+      \mvTr h'4.\fE^\tutti h8 h4 h \noBreak
+    a8. a16 ais8 ais h4 h %85
+    r cis ais8. ais16 h8 h
+    h2 ais4 r
+    r \once \tieDashed fis'~ fis8([ eis)] e4
+    e8([ dis)] d4 cis2
+    h ais4 h8 h %90
+    h4 ais h r
+    R1 \noBreak
+    R\fermata \bar "||"
+    \tempoA-XXXIXEtResurrexit \newSpacingSection R1 \noBreak
+    r8 \mvTr d\fE^\tutti d cis d d r4 %95
+    r2 r8 d d cis
+    d d d d16 d cis4 cis8 a
+    a a16 a a8([ gis)] a4 r
+    cis8 cis h e16 d cis8 cis d d16 d
+    d8 d16 d d8([ cis)] d4 d %100
+    cis8. cis16 cis8 d cis8. cis16 cis8 d \noBreak
+    cis8. cis16 cis4 r2\fermata
+    \tempoA-XXXIXJudicare a!2. a4 \noBreak
+    g g a a
+    fis fis h h8 h %105
+    ais8. ais16 ais4 r \tempoA-XXXIXCuius a8 a \noBreak
+    h4 h8 e cis d d([ cis)]
+    \time 3/4 d4 r r \noBreak
+    R2.*2 %110
+    r4 \mvTr a\pE^\solo d
+    cis2.
+    h4 h2\trill
+    a4 r r
+    R2.*2 %116
+    r4 h h
+    cis4. h8 cis4
+    r d d
+    e2 e4 %120
+    d8([ cis)] cis2
+    h4 r r
+    R2.*9 %131
+    r4 e h
+    cis a r
+    d4. d8 d d
+    cis2 cis4 %135
+    \tempoA-XXXIXMortuorum r h h \noBreak
+    ais2. \noBreak
+    ais\fermata \bar "||"
+    \time 4/4 \tempoA-XXXIXEtVitam
+      R1 \noBreak
+    r2 \mvTr d4\fE^\tutti d %140
+    cis8 d16([ e)] d8 h cis d16 e d8 h
+    cis d d([ cis)] d a( h16[ a h cis]
+    d8) a h16([ a h cis] d8) a r4
+    R1
+    e'4 e cis8 d16([ e)] d8 h %145
+    cis d16 e d8 cis16([ h)] cis8 e d4~
+    d8 cis h4 a8 e( fis16[ e fis gis]
+    a8) e fis16([ e fis gis] a8) fis e4
+    fis8 cis'( d16[ cis d e)] a,8 cis( d16[ cis d e)]
+    a,4 r r8 h( cis16[ h cis d] %150
+    e4 d) cis8 cis( d16[ cis d e]
+    fis4 e) d8 d( e16[ d e fis]
+    g4. h,8) ais cis( d16[ cis d e])
+    cis8 cis4 h8 ais h h([ ais)]
+    h4 r r2 %155
+    d4 d cis8 e cis h16([ a)]
+    d8. d16 d4 r e~
+    e8 d d([ h)] a4 r
+    r8 a( h16[ a h cis] d8) d d([ cis)]
+    d4 r r2\fermata \bar "|." %160 finis
+  }
+}
+
+A-XXXIXCredoSopranoLyrics = \lyricmode {
+  Pa -- trem %2
+  o -- mni -- po -- ten -- tem,
+  fa -- cto -- rem coe -- li et
+  ter -- rae, et ter -- rae, %5
+  et in u -- num
+  Do -- mi -- num Je -- sum Chri --
+  stum, Fi -- li -- um De -- i,
+  et __ ex Pa -- tre
+  na -- tum an -- te o -- mni -- a %10
+  sae -- cu -- la, De -- um de De --
+  o, lu -- men de lu -- mi -- ne,
+  De -- um ve -- rum de
+  De -- o ve -- ro,
+  %15
+  con -- sub -- stan -- ti -- a -- lem Pa --
+  tri, per quem
+  o -- mni -- a fa -- cta, o -- mni -- a fa -- cta,
+  o -- mni -- a fa -- cta
+  sunt, qui pro -- pter nos %20
+  ho -- mi -- nes et pro -- pter
+  no -- stram sa -- lu --
+  tem de -- scen -- dit, de --
+  scen -- dit, de -- scen -- dit, de --
+  scen -- dit, de -- scen -- dit, de -- %25
+  scen -- dit de
+  coe -- lis.
+
+  Cru -- ci -- fi -- xus %84
+  e -- ti -- am pro no -- bis, %85
+  sub Pon -- ti -- o Pi --
+  la -- to
+  pas -- sus,
+  pas -- sus et
+  se -- pul -- tus, se -- %90
+  pul -- tus est.
+
+  Et re -- sur -- re -- xit, %95
+  et re -- sur --
+  re -- xit ter -- ti -- a di -- e se --
+  cun -- dum Scri -- ptu -- ras,
+  et a -- scen -- dit in coe -- lum, se -- det ad
+  dex -- te -- ram Pa -- tris. Et %100
+  i -- te -- rum ven -- tu -- rus est cum
+  glo -- ri -- a
+  iu -- di --
+  ca -- re, iu -- di --
+  ca -- re vi -- vos et %105
+  mor -- tu -- os, cu -- ius
+  re -- gni non e -- rit fi --
+  nis.
+
+  et vi -- %111
+  vi --
+  fi -- can --
+  tem,
+
+  qui lo -- %117
+  cu -- tus est
+  per Pro --
+  phe -- tas, %120
+  Pro -- phe --
+  tas.
+
+  Et ex -- %132
+  pe -- cto
+  re -- sur -- re -- cti --
+  o -- nem %135
+  mor -- tu --
+  o --
+  rum,
+
+  et vi -- %140
+  tam ven -- tu -- ri sae -- cu -- li, a -- men,
+  a -- men, a -- men, a --
+  men, a -- men,
+
+  et vi -- tam ven -- tu -- ri %145
+  sae -- cu -- li, a -- men, a -- men, a --
+  men, a -- men, a --
+  men, a -- men, a --
+  men, a -- men, a --
+  men, a -- %150
+  men, a --
+  men, a --
+  men, a --
+  men, a -- men, a -- men, a --
+  men, %155
+  et vi -- tam ven -- tu -- ri
+  sae -- cu -- li, a --
+  men, a -- men,
+  a -- men, a --
+  men. %160 finis
+}
 
 
-% Cre -- do in u -- num De -- um,
-% Pa -- trem o -- mni -- po -- ten -- tem,
-% fa -- cto -- rem coe -- li et ter -- rae,
-% vi -- si -- bi -- li -- um o -- mni -- um
-% et in -- vi -- si -- bi -- li -- um.
-% Et in u -- num Do -- mi -- num Je -- sum Chri -- stum,
-% Fi -- li -- um De -- i u -- ni -- ge -- ni -- tum,
-% et ex Pa -- tre na -- tum an -- te o -- mni -- a sae -- cu -- la.
-% De -- um de De -- o, lu -- men de lu -- mi -- ne,
-% De -- um ve -- rum de De -- o ve -- ro,
-% ge -- ni -- tum non fa -- ctum,
-% con -- sub -- stan -- ti -- a -- lem Pa -- tri,
-% per quem o -- mni -- a fa -- cta sunt.
-% Qui pro -- pter nos ho -- mi -- nes
-% et pro -- pter no -- stram sa -- lu -- tem
-% de -- scen -- dit de coe -- lis.
-
-% Et in -- car -- na -- tus est de Spi -- ri -- tu San -- cto
-% ex Ma -- ri -- a Vir -- gi -- ne, et ho -- mo fa -- ctus est.
-
-% Cru -- ci -- fi -- xus e -- ti -- am pro no -- bis
-% sub Pon -- ti -- o Pi -- la -- to, pas -- sus et se -- pul -- tus est.
-
-% Et re -- sur -- re -- xit ter -- ti -- a di -- e
-% se -- cun -- dum Scri -- ptu -- ras,
-% et a -- scen -- dit in coe -- lum,
-% se -- det ad dex -- te -- ram Pa -- tris.
-% Et i -- te -- rum ven -- tu -- rus est cum glo -- ri -- a
-% iu -- di -- ca -- re vi -- vos et mor -- tu -- os,
-% cu -- ius re -- gni non e -- rit fi -- nis.
-% Et in Spi -- ri -- tum San -- ctum,
-% Do -- mi -- num et vi -- vi -- fi -- can -- tem,
-% qui ex Pa -- tre Fi -- li -- o -- que pro -- ce -- dit.
-% Qui cum Pa -- tre et Fi -- li -- o
-% si -- mul ad -- o -- ra -- tur et con -- glo -- ri -- fi -- ca -- tur:
-% qui lo -- cu -- tus est per Pro -- phe -- tas.
-% Et u -- nam san -- ctam ca -- tho -- li -- cam
-% et a -- po -- sto -- li -- cam Ec -- cle -- si -- am.
-% Con -- fi -- te -- or u -- num ba -- ptis -- ma
-% in re -- mis -- si -- o -- nem pec -- ca -- to -- rum.
-% Et ex -- pe -- cto re -- sur -- re -- cti -- o -- nem mor -- tu -- o -- rum,
-% et vi -- tam ven -- tu -- ri sae -- cu -- li.
-% A -- men.
 
 
-% ## Sanctus
 
 % San -- ctus Do -- mi -- nus De -- us Sa -- ba -- oth.
 % Ple -- ni sunt coe -- li et ter -- ra glo -- ri -- a tu -- a.

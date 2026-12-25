@@ -1237,3 +1237,521 @@ A-XXXIXCumSanctoBassFigures = \figuremode {
   r2.
   r %398 finis
 }
+
+A-XXXIXCredoCello = {
+  \relative c {
+    \clef "treble_8"
+    \key d \major \time 4/4 \tempoA-XXXIXCredo
+    a'4\fE \clef bass d, h r8 e
+    cis h16 a d8 e fis4 g
+    e fis16 gis \once \tieDashed a8~ a8 gis a4
+    r2 \clef "treble_8" d8 d d d
+    \clef bass a a a a fis e16 d g8 e %5
+    a d, a4 d r
+    r2 r4 \clef "treble_8" a'
+    \clef bass d, d8 d h d e d
+    cis h16 a e'4 a, \clef "treble_8" fis'8 gis
+    a d4 cis8 \clef bass d, fis g g16 fis %10
+    e8. e16 d8 h e d c4
+    h8 h e d c4 h
+    a a g e8 e'
+    fis h, fis4 h2
+    g'8. g16 fis8 d e fis g a %15
+    h4 a g8 fis e4
+    d r \clef bass d8 d h c16 d
+    e8 d c d16 e f8 e d e16 f
+    g8 f e d16 c d4. d8
+    g,4 e' a,8. a16 h4 %20
+    c4. c8 h h h h
+    c4 h8 h a2
+    g4 r r8 g' g e
+    e c c a r a' a fis
+    fis d d h r h' h g %25
+    g e e c a2 \noBreak
+    h e\fermata \bar "||"
+    \clef "treble_8" \key a \minor \time 3/4 \tempoA-XXXIXEtIncarnatus
+      R2.*3 %30
+    \mvTr e'4\fE-\solo d8( c) h( a)
+    f'8.( e16) f4 r8 f~
+    f e e, d' c h
+    c( h) a4 r
+    d8 a d c h a %35
+    h4 h4.\trill a16 h
+    c8 g c( h) a( gis)
+    a4 c8( h) c( d)
+    h c-! h( c) h( c)
+    r c-! h( c) h( c) %40
+    r h h4.\trillE a8
+    a4 r r
+    R2.*2
+    r8 c h( c) h( c) %45
+    \clef bass a,4\pE a'2
+    g! g4
+    f2 d4
+    e e8 d c e
+    f4 f8 e d f %50
+    g4 g8 f e g
+    a2 a,4
+    h2 dis4
+    e h' h,
+    \clef "treble_8" h'\fE e8( d!) c( h) %55
+    c4 \appoggiatura d8 cis2\trill
+    d8 a d c h a
+    h4 \appoggiatura c8 h2\trill
+    c8 e dis e fis e
+    dis e-! dis( e) dis( e) %60
+    r e-\parenthesize-! \slurDashed dis( e) dis( e) \slurSolid
+    r cis \appoggiatura e dis4.\trill e8
+    e4 \clef bass e,\pE gis
+    a2 a,4
+    d2 f4 %65
+    g!2 g,4
+    c2 e4
+    f2 d4
+    e2 gis4
+    a e f %70
+    d e2
+    \clef "treble_8" e'4\fE d8( c) h( a)
+    f'8. e16 f4 r8 f~
+    f e e, d' c h
+    c4 a r %75
+    a d8( c) h( a)
+    h4 \appoggiatura c8 h2\trill
+    c8 g c h a gis
+    a4 c8( h) c( d)
+    h c-\parenthesize-! h( c) h( c) %80
+    r c-\parenthesize-! h( c) h( c)
+    r h \appoggiatura c h4.\trillE a8 \noBreak
+    a4 r r\fermata \bar "||"
+    \clef bass \key d \major \time 4/4 \tempoA-XXXIXCrucifixus
+      e2\fE dis4 d \noBreak
+    cis c h h %85
+    r e e d8 h
+    g'2 fis4 r
+    R1
+    r4 h ais a
+    gis g fis h8 e, %90
+    fis2 h,4 r
+    g' r fis fis, \noBreak
+    h2 r\fermata \bar "||"
+    \tempoA-XXXIXEtResurrexit \newSpacingSection
+      d4\fE r d r \noBreak
+    d fis8 a d d, r4 %95
+    d r d fis8 a
+    d d, fis fis16 g a4 a8 cis,
+    d cis16 d e4 a, r
+    a16 h cis d e e fis gis a8 a, fis' fis
+    g g16 fis e4 d h %100
+    fis' fis8 h, fis'4 fis8 h,
+    fis'4 fis, r2\fermata
+    \tempoA-XXXIXJudicare dis'2. dis4 \noBreak
+    e2 cis
+    d! g,4 g8 g %105
+    fis2 fis4 \tempoA-XXXIXCuius fis'8 d \noBreak
+    g4 g8 e a d, a4
+    \time 3/4 d4 fis\pE d
+    g e fis
+    h,2 cis4 %110
+    d2 h4
+    a2 cis4
+    d e e,
+    a a' a
+    fis d fis %115
+    g2 fis4
+    e2 g4
+    a2 g4
+    fis d fis
+    g fis e %120
+    fis2 fis,4
+    h h' cis
+    d d,2
+    h h'4
+    cis h a %125
+    h cis cis,
+    fis2 r4
+    fis gis2
+    a a,4
+    a cis2 %130
+    d cis4
+    d e e,
+    a a' e
+    fis d8 e fis g
+    a2. %135
+    \tempoA-XXXIXMortuorum a,4 r r
+    R2.*2 \bar "||"
+    \time 4/4 \tempoA-XXXIXEtVitam
+      R1*3
+    \clef "treble_8" a'4 a fis8 g16 a g8 e
+    fis g16 a g8 fis16 e \clef bass d4 d
+    cis8 d16 e d8 h cis d16 e d8 cis16 h
+    cis8[ a] \clef "treble_8" a' gis a \brkBeam \clef bass e fis16 e fis gis %145
+    a8 e fis16 e fis gis a8 cis, d16 cis d fis
+    e8 a, e'4 a, r
+    r2 \clef "treble_8" a'4 a
+    \clef bass r8 a, h16 a h cis d8 a h16 a h cis
+    d8 d e16 d e fis g4 fis %150
+    e8 e fis16 e fis g a4 g
+    fis8 fis g16 fis g a h4 a
+    g e fis2
+    fis1-\tasto
+    h,4 r r2 %155
+    r \clef "treble_8" a'4 a
+    \clef bass d, d cis8 e cis h16 a
+    d8 e16 fis g4 a g
+    fis8 fis g16 fis g a h8 g a4
+    d, r r2\fermata \bar "|." %160 finis
+  }
+}
+
+A-XXXIXCredoOrgano = {
+  \relative c {
+    \clef "treble_8"
+    \key d \major \time 4/4 \tempoA-XXXIXCredo
+    \mvTr a'4\fE-\tutti \clef bass d, h r8 e
+    cis h16 a d8 e fis4 g
+    e fis16 gis a8~ a8 gis a4
+    \clef treble << { r8 a' a a } \\ { cis, a h cis } >> \clef "treble_8" d d d d
+    \clef bass a a a a fis e16 d g8 e %5
+    a d, a4 d \clef treble << {
+      fis'8 a
+      h8. a16 g4 g8[ fis]
+    } \\ {
+      d8 d
+      h d e e16 d cis8[ d]
+    } >> \clef "treble_8" a4
+    \clef bass d, d8 d h d e d
+    cis h16 a e'4 a, \clef "treble_8" fis'8 gis
+    a d4 cis8 \clef bass d, fis g g16 fis %10
+    e8. e16 d8 h e d c4
+    h8 h e d c4 h
+    a a g e8 e'
+    fis h, fis4 h2
+    g'8. g16 fis8 d e fis g a %15
+    h4 a g8 fis e4
+    d \clef treble a''^\critnote \clef bass d,,8 d h c16 d
+    e8 d c d16 e f8 e d e16 f
+    g8 f e d16 c d4. d8
+    g,4 e' a,8. a16 h4 %20
+    c4. c8 h h h h
+    c4 h8 h a2
+    g4 r r8 g' g e
+    e c c a r a' a fis
+    fis d d h r h' h g %25
+    g e e c a2 \noBreak
+    h e\fermata \bar "||"
+    \key a \minor \time 3/4 \tempoA-XXXIXEtIncarnatus
+      \mvTr a,2\fE-\solo c4 \noBreak
+    d~ d8( c) h( a)
+    gis4 gis'2 %30
+    a4 a, c
+    d2 d4
+    e2 e4
+    a c, a
+    d2 d4 %35
+    g2 g,4
+    c2 c4
+    f d2
+    e4 r r
+    f r r %40
+    dis e e,
+    a2 c4\pE
+    h h' a
+    gis2 e4
+    a2 r4 %45
+    a, a'2
+    g! g4
+    f2 d4
+    e e8 d c e
+    f4 f8 e d f %50
+    g4 g8 f e g
+    a2 a,4
+    h2 dis4
+    e h' h,
+    e\fE g e %55
+    a2 a,4
+    d!2 d4
+    g2 g,4
+    c a2
+    h4 r r %60
+    c r r
+    ais h h
+    e2 gis4\pE
+    a2 a,4
+    d2 f4 %65
+    g!2 g,4
+    c2 e4
+    f2 d4
+    e2 gis4
+    a e f %70
+    d e e,
+    a2\fE c4
+    d d8( c) h( a)
+    gis2 gis'4
+    a c, a %75
+    d2 d,4
+    g!2 g4
+    c2 c4
+    f d2
+    e4 r r %80
+    f r r
+    dis e e, \noBreak
+    a2 r4\fermata \bar "||"
+    \key d \major \time 4/4 \tempoA-XXXIXCrucifixus
+      \mvTr e'2\fE-\tutti dis4 d \noBreak
+    cis! c h h %85
+    r e e d!8 h
+    g'2 fis4 \clef treble << {
+      r %87
+      r fis''~ fis8 eis \once \tieDashed e4~
+      e8[ dis]
+    } \\ {
+      h4 %87
+      ais a gis g
+      fis
+    } >> \clef bass h, ais a
+    gis g fis h8 e, %90
+    fis2 h,4 r
+    g' r fis fis, \noBreak
+    h2 r\fermata \bar "||"
+    \tempoA-XXXIXEtResurrexit \newSpacingSection
+      \mvTr d4\fE-\tutti r d r \noBreak
+    d fis8 a d d, r4 %95
+    d r d fis8 a
+    d d, fis fis16 g a4 a8 cis,
+    d cis16 d e4 a, r
+    a16 h cis d e e fis gis a8 a, fis' fis
+    g g16 fis e4 d h %100
+    fis' fis8 h, fis'4 fis8 h,
+    fis'4 fis, r2\fermata
+    \tempoA-XXXIXJudicare dis'2. dis4 \noBreak
+    e2 cis
+    d! g,4 g8 g %105
+    fis2 fis4 \tempoA-XXXIXCuius fis'8 d \noBreak
+    g4 g8 e a d, a4
+    \time 3/4 d4 \mvTr fis\pE-\solo d
+    g e fis
+    h,2 cis4 %110
+    d2 h4
+    a2 cis4
+    d e e,
+    a a' a
+    fis d fis %115
+    g2 fis4
+    e2 g4
+    a2 g4
+    fis d fis
+    g fis e %120
+    fis2 fis,4
+    h h' cis
+    d d,2
+    h h'4
+    cis h a %125
+    h cis cis,
+    fis2 r4
+    fis gis2
+    a a,4
+    a cis2 %130
+    d cis4
+    d e e,
+    a a' e
+    fis d8 e fis g
+    a2. %135
+    \tempoA-XXXIXMortuorum a,4 r r \noBreak
+    R2.*2 \bar "||"
+    \clef treble \time 4/4 \tempoA-XXXIXEtVitam
+      \mvTr a''4-!\fE-\tuttiE a-! fis8 g16 a g8 e \noBreak
+    fis g16 a g8 fis16 e << {
+      d'4 d %140
+      cis8 d16 e d8 h cis d16 e d8 h
+    } \\ {
+      fis8 d fis gis %140
+      a e fis16 e fis gis a8 e fis16 e fis gis
+    } >>
+    \clef "treble_8" a,4 a fis8 g16 a g8 e
+    fis g16 a g8 fis16 e \clef bass d4 d
+    cis8 d16 e d8 h cis d16 e d8 cis16 h
+    cis8[ a] \clef "treble_8" a' gis a \brkBeam \clef bass e fis16 e fis gis %145
+    a8 e fis16 e fis gis a8 cis, d16 cis d fis
+    e8 a, e'4 a, \clef treble << {
+      fis''16 e fis gis %147
+      a8 e fis16 e fis gis
+    } \\ {
+      d8 h %147
+      cis d16 e d8 h
+    } >> \clef "treble_8" a4 a
+    \clef bass r8 a, h16 a h cis d8 a h16 a h cis
+    d8 d e16 d e fis g4 fis %150
+    e8 e fis16 e fis g a4 g
+    fis8 fis g16 fis g a h4 a
+    g e fis2
+    fis1-\tasto
+    h,4 r \clef treble a''! a %155
+    << { d d } \\ { fis,8 a fis e16 d } >> \clef "treble_8" a4 a
+    \clef bass d, d cis8 e cis h16 a
+    d8 e16 fis g4 a g
+    fis8 fis g16 fis g a h8 g a4
+    d, r r2\fermata \bar "|." %160 finis
+  }
+}
+
+A-XXXIXCredoBassFigures = \figuremode {
+  r1
+  <6>2 q
+  r4 <[6]> <2>8 <[6 5]>4.
+  r1
+  r2 <6> %5
+  r1
+  r2. <5 4>8 <\t _+>
+  r2. \bo <[_+]>4
+  \bc <[6]> <5 4>8 <\t _+>4. <6>4
+  r <5 2>8 \bo <[6]> r4.. \bc q16 %10
+  <7>8. <6>16 r4. <[6]>8 <7> <6>
+  <_+>4. <[6]>8 <7> <6> <_+>4
+  <4\+ 2>2 <6>
+  <7 [_+]>8 <[_!]> <5 4> <\t _+> r2
+  r4 <6> <6!>4. <[7] _!>8 %15
+  r4 <_!>4. <6>8 <7> <6\\>
+  r1
+  r2 \bo <[5!]>4 \bc <[_!]>
+  r <6!> <5 4>4. <\t _+>8
+  r2 <_!>4 <_+> %20
+  <7>4. <6>8 <[5] _+> <6 _!>4.
+  r4 <6> <7 [_!]> <6>
+  r2. \bo <[6]>4
+  \bc <[6!]>4. <_!> \bo <[6 _]>4
+  <6>2. q4 %25
+  \bc <[6 _]>2 <6 5 [_!]>
+  <5 4>4 <\t _+>2.
+  r2 <6>4
+  r2 r8 q
+  <7> <6> r2 %30
+  r2.
+  \bo <[9]>4 \bc <[8]>2
+  <9 _+>4 <8 \t>2
+  r4 <6>8 <5[!]> <6> <5>
+  <_!>4 <_+>2 %35
+  r <6>8 <5>
+  r2.
+  r
+  <_+>
+  r %40
+  <7 5! [_+]>4 <_+>2
+  r <6>4
+  r2 <6>4
+  q2.
+  r %45
+  r
+  \bo <[6]>4 \bc <[5\+]> <6>
+  q2 q8 <5>
+  <_+>4 <_!>2
+  r r8 <6> %50
+  r2 r8 q
+  r2 <5>8 <6\\>
+  <[5\+] _+>2.
+  r4 <[5\+] _+>2
+  r4 <6>2 %55
+  <_!>4 <_+> <6\\ [_+]>8 <5>
+  <_+>2.
+  r
+  r
+  <[5\+] _+> %60
+  r
+  <7 5! [_+]>4 <[5\+] _+>2
+  r <6>8 <5[!]>
+  <_!>4 <_+>2
+  r <6>4 %65
+  r2.
+  r2 q4
+  r2.
+  <7 _+>
+  r4 <_+>2 %70
+  <6>4 <5 4> <\t _+>
+  r2 <6>4
+  r2 r8 q
+  <7>4 <6>2
+  r4 <6>8 <5> <6> <5> %75
+  <_!>4 <_+>2
+  r2.
+  r
+  r
+  <_+> %80
+  r
+  <7 5! [_+]>4 <_+>2
+  r2.
+  r2 <6>
+  q4 <6\\> <_+>2 %85
+  r4 <6\\> <4\+ 2> <6>
+  <7> <6> <_+>2
+  r1
+  r4 <_!> <6>2
+  <7>8 <6\\> <6!>4 <7 _+>8 <6\\ \t> <_!> <[6 5]> %90
+  <5 4>4 <\t _+>2.
+  r2 <[_+]>
+  r1
+  r
+  r4 <6>2. %95
+  r q4
+  r q r4. q8
+  r4 <4>8 <_+> r2
+  r4 <_+>2 <6>4
+  r8. <[6]>16 <7>8 <6> r2 %100
+  <_+> q
+  q1
+  <[6 5!]>
+  r2 <6>
+  r2.. <6>8 %105
+  <_+>2. <6 [_!]>4
+  r2 <[7]>4 <5 4>8 <\t _+>
+  r2.
+  r2 <[6]>4
+  <6>2. %110
+  r
+  r2 <6>4
+  q <_+>2
+  r2.
+  <6> %115
+  r
+  r2 <6>4
+  r2.
+  <6>
+  q %120
+  \bo <[6] 4>4 \bc <[5] _+>2
+  r <5!>4
+  r2.
+  r2 <6\\>8 <5>
+  <[5\+] _+>2 <6>4 %125
+  <6\\> \bo <[5\+] 4> \bc <[\t] _+>
+  r2.
+  <6>
+  r
+  r4 <6>2 %130
+  \bo <[3]>4 \bc <[4\+]> <6>
+  \bo <[6]> <_+>2
+  r2.
+  \bc <[6]>
+  r %135
+  r
+  r2.*2
+  r1
+  r %140
+  r
+  \bo <[5 3]>8 \bc <[6 4]> <5 4> <\t _+> <6>2
+  q2. <5>8 <6>
+  \bo <[6]>8 <\tllur>16 \bc <[_+]> r4 <6>8 \bo <[\tllur]>16 \bc <[_+]> r4
+  <6> <5 2>8 <6>4 <_+>8 <[6]>4 %145
+  r8 <_+> <6>4. q
+  <7 _+>4 <4>8 <_+> r2
+  r \bo <[5 3]>8 \bc <[6 4]> <5 4> <\t _+>
+  r4 <6>2 q4
+  r1 %150
+  r
+  r
+  r2 <[5] _+>4 <6 [4]>
+  <[5] _+>1
+  r %155
+  r1
+  r4 \bo <[5]>8 \bc <[6]> <6>4 q
+  r1
+  \bo <[6]>4 \bc q2 <4>8 <_+>
+  r1 %160 finis
+}

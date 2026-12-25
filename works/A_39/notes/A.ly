@@ -577,3 +577,201 @@ A-XXXIXCumSanctoAltoLyrics = \lyricmode {
 
   men. %398 finis
 }
+
+A-XXXIXCredoAlto = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XXXIXCredo
+    R1
+    \mvTr a'4\fE^\tutti fis r8 a d, e16([ fis)]
+    g4 fis8 r r e e e
+    cis([ a)] h cis d16([ e)] fis8 a g16([ fis)]
+    e4 e8 e fis fis16 fis h8 h %5
+    a g16([ fis)] e8. e16 fis4 d8 d
+    h d e e16 d cis8 d d([ cis)]
+    d4 fis8 fis16 fis fis8 fis e4~
+    e8 d16([ cis)] h8. h16 cis4 r
+    a'8 g!16([ fis)] g8 fis16 e fis8 e16 d g8 g16 a %10
+    g8. g16 fis8 fis g fis g([ e)]
+    fis fis g fis g8. e16 fis4
+    fis fis g g8 g
+    fis fis fis4 fis2
+    r r4 g8. g16 %15
+    fis8 d e e r2
+    a4 a fis8 g16 a h8 a
+    g fis e f16 g a8 g f g16 a
+    h8 a g g16 g g4. fis8
+    g4 g a8. a16 fis4 %20
+    e4. e8 fis g g g
+    g4 g8 g g4( fis)
+    g r8 h h([ g)] e e
+    c c c'4 c8([ a)] fis fis
+    d d d'4 d8([ h)] g g %25
+    e e e4 e e8 e \noBreak
+    e4( dis) e2\fermata \bar "||"
+    \key a \minor \time 3/4 \tempoA-XXXIXEtIncarnatus
+      R2.*55 \noBreak %82
+    R2.\fermata \bar "||"
+    \key d \major \time 4/4 \tempoA-XXXIXCrucifixus
+      \mvTr g4.\fE^\tutti g8 fis4 fis \noBreak
+    e8. e16 e8 e fis4 fis %85
+    r g fis8. fis16 fis8 fis
+    fis4( e) fis h(
+    ais) a gis g
+    fis fis fis a!
+    h h r fis8 g %90
+    fis4 fis fis r
+    R1 \noBreak
+    R\fermata \bar "||"
+    \tempoA-XXXIXEtResurrexit \newSpacingSection
+      R1 \noBreak
+    r8 \mvTr fis\fE^\tutti fis e fis fis r4 %95
+    r2 r8 fis fis e
+    fis fis fis fis16 fis e4 e8 e
+    fis fis16 fis e4 e r
+    e8 e e e16 e e8 e fis g!16 a
+    g8 a16 a g4 a fis %100
+    fis8. fis16 fis8 fis fis fis fis fis \noBreak
+    fis8. fis16 fis4 r2\fermata
+    \tempoA-XXXIXJudicare fis2. fis4 \noBreak
+    e e e e
+    d d d d8 e %105
+    fis8. fis16 fis4 r \tempoA-XXXIXCuius fis8 fis \noBreak
+    g4 g8 g g fis e4
+    \time 3/4 fis \mvTr a\pE^\solo g8([ fis)] \noBreak
+    h4. h8 a4
+    r g fis8([ e)] %110
+    fis4. e8 d4
+    r e a
+    fis8 h gis2
+    a4 r r
+    R2.*6 %120
+    fis4 fis fis
+    d h g'
+    fis4. fis8 fis4
+    fis h gis8([ fis)]
+    eis4. eis8 fis4 %125
+    gis \appoggiatura a8 gis4.\trill fis8
+    fis4 r r
+    R2.*8 %135
+    \tempoA-XXXIXMortuorum r4 e e \noBreak
+    fis2. \noBreak
+    fis\fermata \bar "||"
+    \time 4/4 \tempoA-XXXIXEtVitam
+      \mvTr a4\fE^\tutti a fis8 g16([ a)] g8 e \noBreak
+    fis g16 a g8 fis16([ e)] fis8 d fis([ gis)] %140
+    a e( fis16[ e fis gis] a8) e fis16([ e fis gis]
+    a8) g16([ fis)] e4 fis8 cis d e
+    a, h16 cis d8([ e)] a,4 a'8([ h])
+    cis gis( a16[ gis a h)] e,8 gis( a16[ gis a h]
+    e,8) cis h4 cis r %145
+    R1
+    e4 e cis8 d16([ e)] d8 h
+    cis d16 e d8 h cis d d([ cis)]
+    d r r4 r2
+    r r8 d( e16[ d e fis] %150
+    g4 fis) e8 e( fis16[ e fis g]
+    a4 g) fis8 fis( g16[ fis g a]
+    h4) g \once \tieDashed fis2~
+    fis1
+    fis4 r a! a %155
+    fis8 a fis e16([ d)] e8. e16 e4
+    a a8 h e,8. e16 e4
+    fis8 a g4 e8 e( fis16[ e fis g]
+    a4) g fis8 g e4
+    fis r r2\fermata \bar "|." %160 finis
+  }
+}
+
+A-XXXIXCredoAltoLyrics = \lyricmode {
+  Pa -- trem o -- mni -- po -- %2
+  ten -- tem, fa -- cto -- rem
+  coe -- li et ter -- rae, vi -- si --
+  bi -- li -- um o -- mni -- um et in -- %5
+  vi -- si -- bi -- li -- um, et in
+  u -- num Do -- mi -- num Je -- sum Chri --
+  stum, Fi -- li -- um De -- i u --
+  ni -- ge -- ni -- tum,
+  an -- te o -- mni -- a sae -- cu -- la, o -- mni -- a %10
+  sae -- cu -- la, De -- um de De --
+  o, lu -- men de lu -- mi -- ne,
+  De -- um ve -- rum de
+  De -- o ve -- ro,
+  ge -- ni -- %15
+  tum non fa -- ctum,
+  per quem o -- mni -- a fa -- cta,
+  per quem o -- mni -- a fa -- cta, o -- mni -- a
+  fa -- cta, o -- mni -- a fa -- cta
+  sunt, qui pro -- pter nos %20
+  ho -- mi -- nes et pro -- pter
+  no -- stram sa -- lu --
+  tem de -- scen -- dit, de --
+  scen -- dit, de -- scen -- dit, de --
+  scen -- dit, de -- scen -- dit, de -- %25
+  scen -- dit, de -- scen -- dit de
+  coe -- lis.
+
+  Cru -- ci -- fi -- xus %84
+  e -- ti -- am pro no -- bis, %85
+  sub Pon -- ti -- o Pi --
+  la -- to pas --
+  sus, pas -- sus,
+  pas -- sus et se --
+  pul -- tus, et se -- %90
+  pul -- tus est.
+
+  Et re -- sur -- re -- xit, %95
+  et re -- sur --
+  re -- xit ter -- ti -- a di -- e se --
+  cun -- dum Scri -- ptu -- ras,
+  et a -- scen -- dit in coe -- lum, se -- det ad
+  dex -- te -- ram Pa -- tris. Et %100
+  i -- te -- rum ven -- tu -- rus est cum
+  glo -- ri -- a
+  iu -- di --
+  ca -- re, iu -- di --
+  ca -- re vi -- vos et %105
+  mor -- tu -- os, cu -- ius
+  re -- gni non e -- rit fi --
+  nis. Et in
+  Spi -- ri -- tum
+  San -- ctum, %110
+  Do -- mi -- num
+  et vi --
+  vi -- fi -- can --
+  tem,
+
+  Et u -- nam %121
+  san -- ctam ca --
+  tho -- li -- cam
+  et a -- po --
+  sto -- li -- cam %125
+  Ec -- cle -- si --
+  am.
+
+  mor -- tu -- %136
+  o --
+  rum,
+  et vi -- tam ven -- tu -- ri
+  sae -- cu -- li, a -- men, a -- men, a -- %140
+  men, a -- men, a --
+  men, a -- men, ven -- tu -- ri
+  sae -- cu -- li, a -- men, a --
+  men, a -- men, a --
+  men, a -- men, %145
+
+  et vi -- tam ven -- tu -- ri
+  sae -- cu -- li, a -- men, a -- men, a --
+  men,
+  a -- %150
+  men, a --
+  men, a --
+  men, a --
+
+  men, et vi -- %155
+  tam ven -- tu -- ri sae -- cu -- li,
+  ven -- tu -- ri sae -- cu -- li,
+  a -- men, a -- men, a --
+  men, a -- men, a --
+  men. %160 finis
+}

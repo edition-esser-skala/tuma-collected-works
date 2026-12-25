@@ -176,73 +176,73 @@
   %     \midi { \tempo 2 = 120 }
   %   }
   % }
-  \bookpart {
-    \section "2" "Gloria"
-    \addTocEntry
-    \paper {
-      top-system-spacing.basic-distance = #10
-      top-system-spacing.minimum-distance = #10
-      top-markup-spacing.basic-distance = #0
-      top-markup-spacing.minimum-distance = #0
-      markup-system-spacing.basic-distance = #10
-      markup-system-spacing.minimum-distance = #10
-      system-system-spacing.basic-distance = #19.5
-      system-system-spacing.minimum-distance = #19.5
-      systems-per-page = #2
-    }
-    \score { %\articulate
-      <<
-        \new StaffGroup <<
-          \new GrandStaff <<
-            \set GrandStaff.instrumentName = "vl"
-            \new Staff {
-              \set Staff.instrumentName = "1"
-              \A-XXXIXGloriaViolinoI
-            }
-            \new Staff {
-              \set Staff.instrumentName = "2"
-              \A-XXXIXGloriaViolinoII
-            }
-          >>
-        >>
-        \new ChoirStaff <<
-          \new Staff {
-            \set Staff.instrumentName = "S"
-            \new Voice = "Soprano" { \dynamicUp \A-XXXIXGloriaSoprano }
-          }
-          \new Lyrics \lyricsto Soprano \A-XXXIXGloriaSopranoLyrics
+  % \bookpart {
+  %   \section "2" "Gloria"
+  %   \addTocEntry
+  %   \paper {
+  %     top-system-spacing.basic-distance = #10
+  %     top-system-spacing.minimum-distance = #10
+  %     top-markup-spacing.basic-distance = #0
+  %     top-markup-spacing.minimum-distance = #0
+  %     markup-system-spacing.basic-distance = #10
+  %     markup-system-spacing.minimum-distance = #10
+  %     system-system-spacing.basic-distance = #19.5
+  %     system-system-spacing.minimum-distance = #19.5
+  %     systems-per-page = #2
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup <<
+  %         \new GrandStaff <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XXXIXGloriaViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XXXIXGloriaViolinoII
+  %           }
+  %         >>
+  %       >>
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "S"
+  %           \new Voice = "Soprano" { \dynamicUp \A-XXXIXGloriaSoprano }
+  %         }
+  %         \new Lyrics \lyricsto Soprano \A-XXXIXGloriaSopranoLyrics
 
-          \new Staff {
-            \set Staff.instrumentName = \markup \center-column { "A" "trb 1" }
-            \new Voice = "Alto" { \dynamicUp \A-XXXIXGloriaAlto }
-          }
-          \new Lyrics \lyricsto Alto \A-XXXIXGloriaAltoLyrics
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "A" "trb 1" }
+  %           \new Voice = "Alto" { \dynamicUp \A-XXXIXGloriaAlto }
+  %         }
+  %         \new Lyrics \lyricsto Alto \A-XXXIXGloriaAltoLyrics
 
-          \new Staff {
-            \set Staff.instrumentName = \markup \center-column { "T" "trb 2" }
-            \new Voice = "Tenore" { \dynamicUp \A-XXXIXGloriaTenore }
-          }
-          \new Lyrics \lyricsto Tenore \A-XXXIXGloriaTenoreLyrics
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "T" "trb 2" }
+  %           \new Voice = "Tenore" { \dynamicUp \A-XXXIXGloriaTenore }
+  %         }
+  %         \new Lyrics \lyricsto Tenore \A-XXXIXGloriaTenoreLyrics
 
-          \new Staff {
-            \set Staff.instrumentName = "B"
-            \new Voice = "Basso" { \dynamicUp \A-XXXIXGloriaBasso }
-          }
-          \new Lyrics \lyricsto Basso \A-XXXIXGloriaBassoLyrics
-        >>
-        \new StaffGroup <<
-          \new Staff {
-            \set Staff.instrumentName = \markup \center-column { "org" "b" }
-            % \transpose c c,
-            \A-XXXIXGloriaOrgano
-          }
-        >>
-        \new FiguredBass { \A-XXXIXGloriaBassFigures }
-      >>
-      \layout { }
-      \midi { \tempo 4 = 130 } %60
-    }
-  }
+  %         \new Staff {
+  %           \set Staff.instrumentName = "B"
+  %           \new Voice = "Basso" { \dynamicUp \A-XXXIXGloriaBasso }
+  %         }
+  %         \new Lyrics \lyricsto Basso \A-XXXIXGloriaBassoLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "org" "b" }
+  %           % \transpose c c,
+  %           \A-XXXIXGloriaOrgano
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XXXIXGloriaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 130 } %60
+  %   }
+  % }
   % \bookpart {
   %   \subsection "Laudamus te"
   %   \addTocEntry
@@ -563,4 +563,77 @@
   %     \midi { \tempo 4 = 120 } %180
   %   }
   % }
+  \bookpart {
+    \section "3" "Credo"
+    \addTocEntry
+    \score { %\articulate
+      <<
+        \new StaffGroup <<
+          \new GrandStaff <<
+            \set GrandStaff.instrumentName = "trb"
+            \new Staff {
+              \set Staff.instrumentName = "1"
+              \A-XXXIXCredoTromboneI
+            }
+            \new Staff {
+              \set Staff.instrumentName = "2"
+              \A-XXXIXCredoTromboneII
+            }
+          >>
+        >>
+        \new StaffGroup <<
+          \new GrandStaff \with { \smallGroupDistance } <<
+            \set GrandStaff.instrumentName = "vl"
+            \new Staff {
+              \set Staff.instrumentName = "1"
+              \A-XXXIXCredoViolinoI
+            }
+            \new Staff {
+              \set Staff.instrumentName = "2"
+              \A-XXXIXCredoViolinoII
+            }
+          >>
+          \new Staff {
+            \set Staff.instrumentName = "vlc"
+            \A-XXXIXCredoCello
+          }
+        >>
+        \new ChoirStaff <<
+          \new Staff {
+            \set Staff.instrumentName = "S"
+            \new Voice = "Soprano" { \dynamicUp \A-XXXIXCredoSoprano }
+          }
+          \new Lyrics \lyricsto Soprano \A-XXXIXCredoSopranoLyrics
+
+          \new Staff {
+            \set Staff.instrumentName = "A"
+            \new Voice = "Alto" { \dynamicUp \A-XXXIXCredoAlto }
+          }
+          \new Lyrics \lyricsto Alto \A-XXXIXCredoAltoLyrics
+
+          \new Staff {
+            \set Staff.instrumentName = "T"
+            \new Voice = "Tenore" { \dynamicUp \A-XXXIXCredoTenore }
+          }
+          \new Lyrics \lyricsto Tenore \A-XXXIXCredoTenoreLyrics
+
+          \new Staff {
+            \set Staff.instrumentName = "B"
+            \new Voice = "Basso" { \dynamicUp \A-XXXIXCredoBasso }
+          }
+          \new Lyrics \lyricsto Basso \A-XXXIXCredoBassoLyrics
+        >>
+        \new StaffGroup <<
+          \new Staff {
+            \set Staff.instrumentName = \markup \center-column { "org" "fag" "vlne" }
+            % \transpose c c,
+            \A-XXXIXCredoOrgano
+          }
+        >>
+        \new FiguredBass { \A-XXXIXCredoBassFigures }
+      >>
+      \layout { }
+      \midi { \tempo 4 = 90 } %see definitions
+    }
+  }
 }

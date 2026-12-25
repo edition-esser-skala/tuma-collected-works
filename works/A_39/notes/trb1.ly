@@ -292,3 +292,131 @@ A-XXXIXCumSanctoTromboneI = {
     fis\fermata \bar "|." %398 finis
   }
 }
+
+A-XXXIXCredoTromboneI = {
+  \relative c' {
+    \clef alto
+    \key d \major \time 4/4 \tempoA-XXXIXCredo
+    R1
+    \mvTr a'4\fE-\tutti fis r8 a d, e16 fis
+    g4 fis8 r r e e e
+    cis a h cis d16 e fis8 a g16 fis
+    e4 e8 e fis fis16 fis h8 h %5
+    a g16 fis e8. e16 fis4 d8 d
+    h d e e16 d cis8 d d cis
+    d4 fis8 fis16 fis fis8 fis e4~
+    e8 d16 cis h8. h16 cis4 r
+    a'8 g!16 fis g8 fis16 e fis8 e16 d g8 g16 a %10
+    g8. g16 fis8 fis g fis g e
+    fis fis g fis g8. e16 fis4
+    fis fis g g8 g
+    fis fis fis4 fis2
+    r r4 g8. g16 %15
+    fis8 d e e r2
+    a4 a fis8 g16 a h8 a
+    g fis e f16 g a8 g f g16 a
+    h8 a g g16 g g4. fis8
+    g4 g a8. a16 fis4 %20
+    e4. e8 fis g g g
+    g4 g8 g g4 fis
+    g r8 h h g e e
+    c c c'4 c8 a fis fis
+    d d d'4 d8 h g g %25
+    e e e4 e e8 e \noBreak
+    e4 dis e2\fermata \bar "||"
+    \key a \minor \time 3/4 \tempoA-XXXIXEtIncarnatus
+      \mvTr e4\fE-\solo d8( c) h( a) \noBreak
+    f'8. e16 f4 r8 f~
+    f e h' d, c h %30
+    c4 a e'~
+    e d8( c) h( a)
+    gis4 gis' gis8.\trill fis32 gis
+    a8 e a( g) f( e)
+    f4 fis2\trill %35
+    g8 d g( f) e( d)
+    e4 e2\trill
+    f4 a8( gis) a( h)
+    gis a-! gis( a) gis( a)
+    r a-! gis( a) gis( a) %40
+    r a gis4.\trillE a8
+    a4 r r
+    R2.*2
+    r8 a gis( a) gis( a) %45
+    R2.*10 %55
+    e4 a8( g) fis( e)
+    fis4 fis2\trill
+    g8 d g( fis) e( dis)
+    e g fis g a g
+    fis g-! fis( g) fis( g) %60
+    r g-\parenthesize-! \slurDashed fis( g) fis( g) \slurSolid
+    r g fis4.\trillE e8
+    e4 r r
+    e\pE a8( g) f!( e)
+    f2 r4 %65
+    d g8( f) e( d)
+    e2 r4
+    R2.*7 %74
+    e4\fE a8( g) f( e) %75
+    f4 fis2\trill
+    g8 d g( f) e( d)
+    e4 e2\trill
+    f4 a8( gis) a( h)
+    gis a-\parenthesize-! \slurDashed gis( a) gis( a) \slurSolid %80
+    r a-\parenthesize-! gis( a) gis( a)
+    r a gis4.\trill a8
+    a4 r r\fermata \bar "||"
+    \key d \major \time 4/4 \tempoA-XXXIXCrucifixus
+      \mvTr g4.\fE-\tutti g8 fis4 fis \noBreak
+    e8. e16 e8 e fis4 fis %85
+    r g fis8. fis16 fis8 fis
+    fis4 e fis h
+    ais a gis g
+    fis fis fis a!
+    h h r fis8 g %90
+    fis4 fis fis8 h,-\soloE h h
+    r h h h r cis cis cis \noBreak
+    d2 r\fermata \bar "||"
+    \tempoA-XXXIXEtResurrexit \newSpacingSection
+      R1 \noBreak
+    r8 \mvTr fis\fE-\tutti fis e fis fis r4 %95
+    r2 r8 fis fis e
+    fis fis fis fis16 fis e4 e8 e
+    fis fis16 fis e4 e r
+    e8 e e e16 e e8 e fis g!16 a
+    g8 a16 a g4 a fis %100
+    fis8. fis16 fis8 fis fis fis fis fis \noBreak
+    fis8. fis16 fis4 r2\fermata
+    \tempoA-XXXIXJudicare h,8 h16 h h h h h h4 r \noBreak
+    h8 h16 h h h h h r2
+    a8 a16 a a a a a r2 %105
+    cis8 cis16 cis cis cis cis cis cis4 \tempoA-XXXIXCuius fis8 fis \noBreak
+    g4 g8 g g fis e4
+    \time 3/4 fis r r \noBreak
+    R2.*27 %135
+    \tempoA-XXXIXMortuorum R2.*2 \noBreak
+    R2.\fermata \bar "||"
+    \time 4/4 \tempoA-XXXIXEtVitam
+      \mvTr a4\fE-\tutti a fis8 g16 a g8 e \noBreak
+    fis g16 a g8 fis16 e fis8 d fis gis %140
+    a e fis16 e fis gis a8 e fis16 e fis gis
+    a8 g16 fis e4 fis8 cis d e
+    a, h16 cis d8 e a,4 a'8 h
+    cis gis a16 gis a h e,8 gis a16 gis a h
+    e,8 cis h4 cis r %145
+    R1
+    e4 e cis8 d16 e d8 h
+    cis d16 e d8 h cis d d cis
+    d r r4 r2
+    r r8 d e16 d e fis %150
+    g4 fis e8 e fis16 e fis g
+    a4 g fis8 fis g16 fis g a
+    h4 g \once \tieDashed fis2~
+    fis1
+    fis4 r a! a %155
+    fis8 a fis e16 d e8. e16 e4
+    a a8 h e,8. e16 e4
+    fis8 a g4 e8 e fis16 e fis g
+    a4 g fis8 g e4
+    fis r r2\fermata \bar "|." %160 finis
+  }
+}
