@@ -326,3 +326,68 @@ A-XXXIXCredoTromboneII = {
     a r r2\fermata \bar "|." %160 finis
   }
 }
+
+A-XXXIXSanctusTromboneII = {
+  \relative c' {
+    \clef tenor
+    \key d \major \time 3/2 \tempoA-XXXIXSanctus
+    d1\fE d2
+    d1 d2
+    d1.
+    d2 r r
+    R1. %5
+    d1 d2
+    d1 d2
+    d1.
+    \slurDashed cis4( d) cis( d) cis2
+    cis4( d) cis( d) cis2 \slurSolid %10
+    a2. a4 a2
+    a1 a2
+    h2. h4 h2
+    r h4. h8 h2
+    h1 h2 %15
+    a1 a2~
+    a a2. a4
+    a2 d d
+    d d d
+    d1. %20
+    h,2 d fis
+    h h ais
+    h h r
+    d d h
+    cis1. %25
+    fis,4( gis) ais( fis) gis( ais)
+    h2. h4 h2
+    e,4( fis) g!( e) fis( g)
+    a2. a4 a2
+    a h4( cis) d2 %30
+    d1 d2
+    d d( cis)
+    d1 d2
+    h d d
+    h h( cis) %35
+    d1.\fermata \bar "|." %36 finis
+  }
+}
+
+A-XXXIXBenedictusTromboneII = {
+  \relative c' {
+    \clef tenor
+    \twofourtime \key d \major \time 2/4 \tempoA-XXXIXBenedictus
+    R2*60 \noBreak %60
+    R2\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXOsanna \newSpacingSection
+    R2.*17   %78
+    r4 r a\fE
+    d4. cis8 d h %80
+    cis4 a a
+    h2 e4
+    d2 h4
+    a a a
+    a2. %85
+    a
+    a
+    h4 a2
+    a2.\fermata \bar "|." %89 finis
+  }
+}

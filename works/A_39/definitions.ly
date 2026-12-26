@@ -29,6 +29,11 @@ tempoA-XXXIXCredo = \tempoMarkup "[Allegro]"
   tempoA-XXXIXMortuorum = \tempoMarkup "Adagio" %80
   tempoA-XXXIXEtVitam = \tempoMarkup "Allegro" %105
 
+tempoA-XXXIXSanctus = \tempoMarkup "[Allegro]"
+
+tempoA-XXXIXBenedictus = \tempoMarkup "Andante"
+  tempoA-XXXIXOsanna = \tempoMarkup "[Allegro]"
+
 \include "notes/trb1.ly"
 \include "notes/trb2.ly"
 \include "notes/vl1.ly"

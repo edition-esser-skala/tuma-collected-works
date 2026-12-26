@@ -563,77 +563,213 @@
   %     \midi { \tempo 4 = 120 } %180
   %   }
   % }
+  % \bookpart {
+  %   \section "3" "Credo"
+  %   \addTocEntry
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup <<
+  %         \new GrandStaff <<
+  %           \set GrandStaff.instrumentName = "trb"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XXXIXCredoTromboneI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XXXIXCredoTromboneII
+  %           }
+  %         >>
+  %       >>
+  %       \new StaffGroup <<
+  %         \new GrandStaff \with { \smallGroupDistance } <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XXXIXCredoViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XXXIXCredoViolinoII
+  %           }
+  %         >>
+  %         \new Staff {
+  %           \set Staff.instrumentName = "vlc"
+  %           \A-XXXIXCredoCello
+  %         }
+  %       >>
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "S"
+  %           \new Voice = "Soprano" { \dynamicUp \A-XXXIXCredoSoprano }
+  %         }
+  %         \new Lyrics \lyricsto Soprano \A-XXXIXCredoSopranoLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "A"
+  %           \new Voice = "Alto" { \dynamicUp \A-XXXIXCredoAlto }
+  %         }
+  %         \new Lyrics \lyricsto Alto \A-XXXIXCredoAltoLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "T"
+  %           \new Voice = "Tenore" { \dynamicUp \A-XXXIXCredoTenore }
+  %         }
+  %         \new Lyrics \lyricsto Tenore \A-XXXIXCredoTenoreLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "B"
+  %           \new Voice = "Basso" { \dynamicUp \A-XXXIXCredoBasso }
+  %         }
+  %         \new Lyrics \lyricsto Basso \A-XXXIXCredoBassoLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "org" "fag" "vlne" }
+  %           % \transpose c c,
+  %           \A-XXXIXCredoOrgano
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XXXIXCredoBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 90 } %see definitions
+  %   }
+  % }
+  % \bookpart {
+  %   \section "4" "Sanctus"
+  %   \addTocEntry
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup <<
+  %         \new GrandStaff <<
+  %           \set GrandStaff.instrumentName = "trb"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XXXIXSanctusTromboneI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XXXIXSanctusTromboneII
+  %           }
+  %         >>
+  %       >>
+  %       \new StaffGroup <<
+  %         \new GrandStaff <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XXXIXSanctusViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XXXIXSanctusViolinoII
+  %           }
+  %         >>
+  %       >>
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "S"
+  %           \new Voice = "Soprano" { \dynamicUp \A-XXXIXSanctusSoprano }
+  %         }
+  %         \new Lyrics \lyricsto Soprano \A-XXXIXSanctusSopranoLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "A"
+  %           \new Voice = "Alto" { \dynamicUp \A-XXXIXSanctusAlto }
+  %         }
+  %         \new Lyrics \lyricsto Alto \A-XXXIXSanctusAltoLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "T"
+  %           \new Voice = "Tenore" { \dynamicUp \A-XXXIXSanctusTenore }
+  %         }
+  %         \new Lyrics \lyricsto Tenore \A-XXXIXSanctusTenoreLyrics
+
+  %         \new Staff {
+  %           \set Staff.instrumentName = "B"
+  %           \new Voice = "Basso" { \dynamicUp \A-XXXIXSanctusBasso }
+  %         }
+  %         \new Lyrics \lyricsto Basso \A-XXXIXSanctusBassoLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "org" "b" }
+  %           % \transpose c c,
+  %           \A-XXXIXSanctusOrgano
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XXXIXSanctusBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 200 }
+  %   }
+  % }
   \bookpart {
-    \section "3" "Credo"
+    \section "5" "Benedictus"
     \addTocEntry
+    \paper {
+      top-system-spacing.basic-distance = #10
+      top-system-spacing.minimum-distance = #10
+      top-markup-spacing.basic-distance = #0
+      top-markup-spacing.minimum-distance = #0
+      markup-system-spacing.basic-distance = #10
+      markup-system-spacing.minimum-distance = #10
+      system-system-spacing.basic-distance = #19.5
+      system-system-spacing.minimum-distance = #19.5
+      systems-per-page = #2
+    }
     \score { %\articulate
       <<
         \new StaffGroup <<
           \new GrandStaff <<
-            \set GrandStaff.instrumentName = "trb"
-            \new Staff {
-              \set Staff.instrumentName = "1"
-              \A-XXXIXCredoTromboneI
-            }
-            \new Staff {
-              \set Staff.instrumentName = "2"
-              \A-XXXIXCredoTromboneII
-            }
-          >>
-        >>
-        \new StaffGroup <<
-          \new GrandStaff \with { \smallGroupDistance } <<
             \set GrandStaff.instrumentName = "vl"
             \new Staff {
               \set Staff.instrumentName = "1"
-              \A-XXXIXCredoViolinoI
+              \A-XXXIXBenedictusViolinoI
             }
             \new Staff {
               \set Staff.instrumentName = "2"
-              \A-XXXIXCredoViolinoII
+              \A-XXXIXBenedictusViolinoII
             }
           >>
-          \new Staff {
-            \set Staff.instrumentName = "vlc"
-            \A-XXXIXCredoCello
-          }
         >>
         \new ChoirStaff <<
           \new Staff {
             \set Staff.instrumentName = "S"
-            \new Voice = "Soprano" { \dynamicUp \A-XXXIXCredoSoprano }
+            \new Voice = "Soprano" { \dynamicUp \A-XXXIXBenedictusSoprano }
           }
-          \new Lyrics \lyricsto Soprano \A-XXXIXCredoSopranoLyrics
+          \new Lyrics \lyricsto Soprano \A-XXXIXBenedictusSopranoLyrics
 
           \new Staff {
-            \set Staff.instrumentName = "A"
-            \new Voice = "Alto" { \dynamicUp \A-XXXIXCredoAlto }
+            \set Staff.instrumentName = \markup \center-column { "A" "trb 1" }
+            \new Voice = "Alto" { \dynamicUp \A-XXXIXBenedictusAlto }
           }
-          \new Lyrics \lyricsto Alto \A-XXXIXCredoAltoLyrics
+          \new Lyrics \lyricsto Alto \A-XXXIXBenedictusAltoLyrics
 
           \new Staff {
-            \set Staff.instrumentName = "T"
-            \new Voice = "Tenore" { \dynamicUp \A-XXXIXCredoTenore }
+            \set Staff.instrumentName = \markup \center-column { "T" "trb 2" }
+            \new Voice = "Tenore" { \dynamicUp \A-XXXIXBenedictusTenore }
           }
-          \new Lyrics \lyricsto Tenore \A-XXXIXCredoTenoreLyrics
+          \new Lyrics \lyricsto Tenore \A-XXXIXBenedictusTenoreLyrics
 
           \new Staff {
             \set Staff.instrumentName = "B"
-            \new Voice = "Basso" { \dynamicUp \A-XXXIXCredoBasso }
+            \new Voice = "Basso" { \dynamicUp \A-XXXIXBenedictusBasso }
           }
-          \new Lyrics \lyricsto Basso \A-XXXIXCredoBassoLyrics
+          \new Lyrics \lyricsto Basso \A-XXXIXBenedictusBassoLyrics
         >>
         \new StaffGroup <<
           \new Staff {
-            \set Staff.instrumentName = \markup \center-column { "org" "fag" "vlne" }
+            \set Staff.instrumentName = \markup \center-column { "org" "b" }
             % \transpose c c,
-            \A-XXXIXCredoOrgano
+            \A-XXXIXBenedictusOrgano
           }
         >>
-        \new FiguredBass { \A-XXXIXCredoBassFigures }
+        \new FiguredBass { \A-XXXIXBenedictusBassFigures }
       >>
       \layout { }
-      \midi { \tempo 4 = 90 } %see definitions
+      \midi { \tempo 4 = 66 } %150
     }
   }
 }

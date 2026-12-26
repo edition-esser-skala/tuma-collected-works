@@ -775,3 +775,146 @@ A-XXXIXCredoAltoLyrics = \lyricmode {
   men, a -- men, a --
   men. %160 finis
 }
+
+A-XXXIXSanctusAlto = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 3/2 \autoBeamOff \tempoA-XXXIXSanctus
+    \mvTr fis1\fE^\tutti fis2
+    fis1 fis2
+    g1.
+    fis2 r r
+    R1. %5
+    fis1 fis2
+    fis1 fis2
+    e1.
+    e2 r r
+    R1. %10
+    e2. e4 e2
+    fis1 a2
+    g2. g4 g2
+    r fis4. fis8 fis2
+    e1 e2 %15
+    e1 fis2~
+    fis e2. e4
+    fis2 r r
+    R1.*3 %21
+    fis2 fis fis
+    fis fis r
+    fis fis( e)
+    fis1. %25
+    R
+    d4 e fis d e fis
+    g2. g4 g2
+    cis,4 d e cis d e
+    fis2. g4 a2 %30
+    g1 a2
+    g e1
+    fis fis2
+    d fis fis
+    d d( e) %35
+    fis1.\fermata \bar "|." %36 finis
+  }
+}
+
+A-XXXIXSanctusAltoLyrics = \lyricmode {
+  San -- ctus,
+  san -- ctus,
+  san --
+  ctus,
+  %5
+  san -- ctus,
+  san -- ctus,
+  san --
+  ctus,
+  %10
+  Do -- mi -- nus
+  De -- us
+  Sa -- ba -- oth,
+  Do -- mi -- nus
+  De -- us, %15
+  De -- us __
+  Sa -- ba --
+  oth.
+
+  Ple -- ni sunt %22
+  coe -- li
+  et ter --
+  ra %25
+
+  glo -- _ _ _ _ _
+  _ ri -- a,
+  glo -- _ _ _ _ _
+  _ ri -- a, %30
+  glo -- ri --
+  a tu --
+  a. O --
+  san -- na in
+  ex -- cel -- %35
+  sis. %36 finis
+}
+
+A-XXXIXBenedictusAlto = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key d \major \time 2/4 \autoBeamOff \tempoA-XXXIXBenedictus
+    R2*60 \noBreak %60
+    R2\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXOsanna \newSpacingSection
+      r4 r \mvTr d\pE^\solo \noBreak
+    g4. fis8 g e
+    fis4 d fis
+    fis2( gis4) %65
+    a2 fis4
+    h4. a8 g! h
+    a4 d, e
+    fis2 g4
+    e2 e4 %70
+    fis2 fis4
+    e2.
+    fis4 e2
+    e r4
+    R2.*3 %77
+    r4 r \mvTr d\fE^\tutti
+    g4. fis8 g e
+    fis4 a h %80
+    e,2 fis4
+    g2 a4~
+    a a( gis)
+    a2 r4
+    r r fis %85
+    e4. d8 e cis
+    d4 a fis'
+    e e2
+    d2.\fermata \bar "|." %89 finis
+  }
+}
+
+A-XXXIXBenedictusAltoLyrics = \lyricmode {
+  O -- %62
+  san -- na in ex --
+  cel -- sis, o --
+  san -- %65
+  na, o --
+  san -- na in ex --
+  cel -- sis, o --
+  san -- na
+  in ex -- %70
+  cel -- sis,
+  in
+  ex -- cel --
+  sis.
+
+  O -- %78
+  san -- na in ex --
+  cel -- sis, o -- %80
+  san -- na
+  in ex --
+  cel --
+  sis,
+  o -- %85
+  san -- na in ex --
+  cel -- sis, in
+  ex -- cel --
+  sis. %89 finis
+}

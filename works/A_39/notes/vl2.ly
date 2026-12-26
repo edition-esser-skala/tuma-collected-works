@@ -461,3 +461,69 @@ A-XXXIXCredoViolinoII = {
     d r r2\fermata \bar "|." %160 finis
   }
 }
+
+A-XXXIXSanctusViolinoII = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 3/2 \tempoA-XXXIXSanctus
+    fis1\fE fis2
+    fis1 fis2
+    g1 r2
+    fis'4( g) fis( g) fis2
+    fis4( g) fis( g) fis2 %5
+    fis1\trill fis,2
+    fis1 fis2
+    e1.
+    e2 r r
+    R1. %10
+    e2.-\critnote e4 e2
+    fis'4( g) fis( g) fis( d)
+    d2. d4 d2
+    h1 h2
+    e,1 e2 %15
+    e1 fis2~
+    fis e1
+    fis4( g) fis( g) fis2
+    fis4( g) fis( g) fis2
+    fis1. %20
+    R1.*2
+    h2 d fis
+    h h, r
+    fis ais cis %25
+    ais4 h cis ais h cis
+    d2. d4 d2
+    g,4 a h g a h
+    cis2. cis4 cis2
+    a2. g4 fis2 %30
+    g1 a2
+    g e1
+    fis fis2
+    d fis fis
+    d d( e) %35
+    fis1.\fermata \bar "|." %36 finis
+  }
+}
+
+A-XXXIXBenedictusViolinoII = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key d \major \time 2/4 \tempoA-XXXIXBenedictus
+    R2*60 \noBreak %60
+    R2\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXOsanna \newSpacingSection
+      R2.*14 %75
+    r4 r d'\fE
+    g4. fis8 g e
+    fis4 d d
+    g, r r
+    R2.*2 %81
+    r4 r a
+    d4. cis8 d h
+    cis4 a r
+    r r fis %85
+    e4. d8 e cis
+    d4 a fis'
+    e e2
+    d2.\fermata \bar "|." %89 finis
+  }
+}

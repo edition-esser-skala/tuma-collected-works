@@ -420,3 +420,69 @@ A-XXXIXCredoTromboneI = {
     fis r r2\fermata \bar "|." %160 finis
   }
 }
+
+A-XXXIXSanctusTromboneI = {
+  \relative c' {
+    \clef alto
+    \key d \major \time 3/2 \tempoA-XXXIXSanctus
+    fis1\fE fis2
+    fis1 fis2
+    g1.
+    fis2 r r
+    R1. %5
+    fis1 fis2
+    fis1 fis2
+    e1.
+    e4( fis) e( fis) e( a)
+    e( fis) e( fis) e( a) %10
+    e2. e4 e2
+    fis1 a2
+    g2. g4 g2
+    r fis4. fis8 fis2
+    e1 e2 %15
+    e1 fis2~
+    fis e2. e4
+    fis2 fis fis
+    fis4 g fis g fis2
+    fis1. %20
+    R
+    fis2 fis fis
+    fis fis r
+    fis fis e
+    fis1. %25
+    R
+    d4 e fis d e fis
+    g2. g4 g2
+    cis,4 d e cis d e
+    fis2. g4 a2 %30
+    g1 a2
+    g e1
+    fis fis2
+    d fis fis
+    d d( e) %35
+    fis1.\fermata \bar "|." %36 finis
+  }
+}
+
+A-XXXIXBenedictusTromboneI = {
+  \relative c' {
+    \clef alto
+    \twofourtime \key d \major \time 2/4 \tempoA-XXXIXBenedictus
+    R2*60 \noBreak %60
+    R2\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXOsanna \newSpacingSection
+      R2.*16 %77
+    r4 r d\fE
+    g4. fis8 g e
+    fis4 a h %80
+    e,2 fis4
+    g2 a4~
+    a a gis
+    a2 r4
+    r r fis %85
+    e4. d8 e cis
+    d4 a fis'
+    e e2
+    d2.\fermata \bar "|." %89 finis
+  }
+}

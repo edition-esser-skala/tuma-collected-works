@@ -752,22 +752,199 @@ A-XXXIXCredoSopranoLyrics = \lyricmode {
   men. %160 finis
 }
 
+A-XXXIXSanctusSoprano = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 3/2 \autoBeamOff \tempoA-XXXIXSanctus
+    \mvTr a'1\fE^\tutti a2
+    h1 h2
+    h1.
+    a2 r r
+    R1. %5
+    a1 a2
+    h1 h2
+    h1.
+    a2 r r
+    R1. %10
+    cis2. cis4 cis2
+    d1 d2
+    d2. d4 d2
+    r d4. d8 d2
+    d1 d2 %15
+    cis1 d2~
+    d cis2. cis4
+    d2 r r
+    R1.*3 %21
+    d2 d cis
+    d d r
+    d h1
+    ais1. %25
+    ais4 h cis ais h cis
+    d2. d4 d2
+    g,4 a h g a h
+    cis2. cis4 cis2
+    a2. a4 a2 %30
+    h1 a2
+    h a1
+    a a2
+    h a a
+    h h1 %35
+    a1.\fermata \bar "|." %36 finis
+  }
+}
+
+A-XXXIXSanctusSopranoLyrics = \lyricmode {
+  San -- ctus,
+  san -- ctus,
+  san --
+  ctus,
+  %5
+  san -- ctus,
+  san -- ctus,
+  san --
+  ctus,
+  %10
+  Do -- mi -- nus
+  De -- us
+  Sa -- ba -- oth,
+  Do -- mi -- nus
+  De -- us, %15
+  De -- us __
+  Sa -- ba --
+  oth.
+
+  Ple -- ni sunt %22
+  coe -- li
+  et ter --
+  ra %25
+  glo -- _ _ _ _ _
+  _ ri -- a,
+  glo -- _ _ _ _ _
+  _ ri -- a,
+  glo -- ri -- a, %30
+  glo -- ri --
+  a tu --
+  a. O --
+  san -- na in
+  ex -- cel -- %35
+  sis. %36 finis
+}
+
+A-XXXIXBenedictusSoprano = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key d \major \time 2/4 \autoBeamOff \tempoA-XXXIXBenedictus
+    R2*14 %14
+    \mvTr h'16([\pE^\solo a) g( fis)] d'([ cis)] h([ ais)] %15
+    h8 fis r h
+    cis([ ais)] fis e'
+    d16([ cis)] h8 r d
+    cis16[ h cis8]~ cis16[ d] e fis
+    h,[ a h8]~ h16[ cis] d e %20
+    a,[ gis a8]~ a16[ h] cis([ d)]
+    gis,4 r8 fis'
+    fis d16 d h8 h
+    h4 e
+    e8 cis16 cis a8 a %25
+    a4 d
+    d8 h16 h gis8 gis
+    gis cis a16[ cis a fis]
+    fis'[ e d cis] d[ cis h a]
+    gis[ d'] cis h \appoggiatura a8 gis8. fis16 %30
+    fis4 r
+    R2
+    fis'8([ e16 d] cis[ h)] a([ gis)]
+    a8 fis r cis'
+    ais([ h)] cis d %35
+    cis16 fis, fis8 r cis'
+    ais([ h)] cis d
+    cis16 fis, fis8 fis' fis,
+    g!16([ a!)] h8 r e16([ e,)]
+    fis([ g)] a8 r d %40
+    cis d16 h ais8. h16
+    h4 h
+    g16[ e g h] e[ d cis h]
+    ais[ fis ais cis] fis[ e d cis]
+    d8. cis16 h8 d %45
+    c16([ ais)] h cis cis8. h16
+    h4 r
+    R2*13 \noBreak %60
+    R2\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXOsanna \newSpacingSection
+      R2.*6 %67
+    r4 r \mvTr a\pE^\solo
+    d4. cis8 d h
+    cis4 a e' %70
+    e d2
+    d( cis4)
+    h h2\trill
+    a r4
+    R2.*7 %81
+    r4 r \mvTr a\fE^\tutti
+    d4. cis8 d h
+    cis4 a e'
+    d4. cis8 d h %85
+    cis4 a e'
+    fis4. e8 d4
+    d d( cis)
+    d2.\fermata \bar "|." %89 finis
+  }
+}
+
+A-XXXIXBenedictusSopranoLyrics = \lyricmode {
+  Be -- _ ne -- %15
+  di -- ctus, qui
+  ve -- nit, qui
+  ve -- nit in
+  no -- mi -- ne,
+  no -- mi -- ne %20
+  Do -- mi --
+  ni, qui
+  ve -- nit in no -- mi --
+  ne, in
+  no -- mi -- ne Do -- mi -- %25
+  ni, qui
+  ve -- nit in no -- mi --
+  ne, in no --
+  _ _
+  _ mi -- ne Do -- mi -- %30
+  ni.
+
+  Be -- ne --
+  di -- ctus, qui
+  ve -- nit in %35
+  no -- mi -- ne, in
+  no -- mi -- ne
+  Do -- mi -- ni, be -- ne --
+  di -- ctus, qui
+  ve -- nit in %40
+  no -- mi -- ne Do -- mi --
+  ni, in
+  no -- _
+  _ _
+  _ mi -- ne, in %45
+  no -- mi -- ne Do -- mi --
+  ni.
+
+  O -- %68
+  san -- na in ex --
+  cel -- sis, o -- %70
+  san -- na
+  in __
+  ex -- cel --
+  sis.
+
+  O -- %82
+  san -- na in ex --
+  cel -- sis, o --
+  san -- na in ex -- %85
+  cel -- sis, o --
+  san -- na in
+  ex -- cel --
+  sis. %89 finis
+}
 
 
-
-
-% San -- ctus Do -- mi -- nus De -- us Sa -- ba -- oth.
-% Ple -- ni sunt coe -- li et ter -- ra glo -- ri -- a tu -- a.
-% O -- san -- na in ex -- cel -- sis.
-
-
-% ## Benedictus
-
-% Be -- ne -- di -- ctus, qui ve -- nit in no -- mi -- ne Do -- mi -- ni.
-% O -- san -- na in ex -- cel -- sis.
-
-
-% ## Agnus Dei
 
 % A -- gnus De -- i, qui tol -- lis pec -- ca -- ta mun -- di:
 % Mi -- se -- re -- re no -- bis.

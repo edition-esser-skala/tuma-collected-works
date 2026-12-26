@@ -30,5 +30,6 @@ toe: |
     & 20  & vl, trb 2, T & rhythm of 3rd \quarterNote\ in \B1: 8–8 \\
     & 42  & T     & 3rd \quarterNote\ in \B1: c′8–b8 \\
     & 99  & vl 1  & 12th \sixteenthNote\ in \B1: b′16 \\
+  4 & 11  & vl 2  & bar in \B1: e′1–\halfNoteRest \\
 tocstyle: default
 parts:

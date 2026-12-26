@@ -1755,3 +1755,274 @@ A-XXXIXCredoBassFigures = \figuremode {
   \bo <[6]>4 \bc q2 <4>8 <_+>
   r1 %160 finis
 }
+
+A-XXXIXSanctusOrgano = {
+  \relative c {
+    \clef bass
+    \key d \major \time 3/2 \tempoA-XXXIXSanctus
+    \mvTr d1\fE-\tutti d2
+    h1 h2
+    g1.
+    d2 r r
+    d' r r %5
+    d1 d2
+    h1 h2
+    gis1.
+    a2 r r
+    a' r r %10
+    a1 g!2
+    fis1 fis2
+    g1 g2
+    r h a
+    gis1 gis2 %15
+    a1 d,2~
+    d a1
+    d2 r r
+    d r r
+    d1. %20
+    h2 r r
+    h d fis
+    h h, r
+    h g1
+    fis1. %25
+    \clef "treble_8" fis'4 gis ais fis gis ais
+    \clef bass h, cis d h cis d
+    e2. e4 e2
+    a,4 h cis a h cis
+    d2. e4 fis2 %30
+    g1 fis2
+    g a1
+    d, fis2
+    g fis d
+    g g,1 %35
+    d'1.\fermata \bar "|." %36 finis
+  }
+}
+
+A-XXXIXSanctusBassFigures = \figuremode {
+  r1.
+  r
+  r
+  r
+  r %5
+  r
+  r
+  <6 5>
+  r
+  r %10
+  r
+  <6>
+  r
+  r1 <6 [4 2]>2
+  <6 5>1. %15
+  r
+  r
+  r
+  r
+  r %20
+  <5>
+  r1 <_+>2
+  r1.
+  r2 <7> <6>
+  <_+>1. %25
+  q
+  r
+  r
+  r
+  r2. \bo <[6]>4 \bc q2 %30
+  r1 <6>2
+  r <4> <_+>
+  r1 <6>2
+  r \bo <[6 _]>1
+  r2 <5 3> \bc <[6 4]> %35
+  r1. %36 finis
+}
+
+A-XXXIXBenedictusOrgano = {
+  \relative c {
+    \clef bass
+    \twofourtime \key d \major \time 2/4 \tempoA-XXXIXBenedictus
+    \mvTr h4\fE-\solo h'8 cis
+    d4 r8 g,
+    fis4 ais
+    h8 h,16 cis d8 h
+    e4 r8 g %5
+    a!4 r8 cis,
+    d4 r8 fis
+    g4 fis8 h
+    e, e, e'4
+    fis8 fis16 e d8 h %10
+    e g a a,
+    d fis g d
+    e d e d
+    e d16 e fis8 fis,
+    h4 h'8\pE cis %15
+    d d16 cis d8 h
+    ais4 r8 fis
+    h, h'16 cis d8 h~
+    h ais16 gis ais8 a~
+    a gis16 fis gis4~ %20
+    gis8 fis16 eis fis8 fis,
+    cis' h a fis
+    h4 r8 d
+    e!4 r8 gis
+    a4 r8 cis, %25
+    d4 r8 fis
+    h,4 r8 h'
+    cis cis, fis4
+    a8 fis h gis
+    cis a16 h cis8 cis, %30
+    fis,4\fE fis'8 gis
+    a4 eis8 cis
+    fis4 eis\pE
+    fis r8 eis
+    fis4 r8 h, %35
+    fis' gis ais4
+    fis r8 h,
+    fis' fis16 e! d8 h
+    e g a a,
+    d fis g d %40
+    e4 fis8 fis,
+    h cis dis h
+    e fis g e
+    fis gis ais fis
+    h cis d d, %45
+    e d16 e fis8 fis,
+    h4\fE h'8 cis
+    d4 r8 g,
+    fis4 ais
+    h8 h,16 cis d8 h %50
+    e4 r8 g
+    a!4 r8 cis,
+    d4 r8 fis
+    g4 fis8 h
+    e, e, e'4 %55
+    fis8 fis16 e d8 h
+    e g a a,
+    d fis g d
+    e d e d
+    e d16 e fis8 fis, %60
+    h4 r\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXOsanna \newSpacingSection
+      \mvTr d4\pE-\solo e fis \noBreak
+    e a g
+    fis e d8 cis
+    h4 d e %65
+    cis2 fis4
+    g4. fis8 g e
+    fis4 d a'8 g
+    fis4 d g
+    a2 cis,4 %70
+    d h d
+    e gis a
+    d, e e,
+    a2 a'4\fE
+    fis2 gis4 %75
+    a g fis
+    e2 a4
+    d,2 fis4-\tutti
+    e2 a4
+    fis2 gis4 %80
+    a g fis
+    e2 cis4
+    h2 e4
+    \tieDashed a,2.~
+    a~ \tieSolid %85
+    a
+    d
+    g,4 a2
+    d2.\fermata \bar "|." %89 finis
+  }
+}
+
+A-XXXIXBenedictusBassFigures = \figuremode {
+  r4. <6\\>8
+  <[6]>2
+  <_+>
+  r4 <6>
+  r4. q8 %5
+  r2
+  r
+  r4 <6\\>8 <_+>
+  r4 <6>8 <5>
+  <_+>4 <6> %10
+  <7>8 <6 5>4.
+  <7>8 <6 5>4 <6>8
+  r q4 \bo <[6]>8
+  r <6>16 \bc <[6]> <4>8 <_+>
+  r4. <6\\>8 %15
+  <6>2
+  <[6]>4. <7 [_+]>8
+  r2
+  <2>4 <6>
+  <2> <[6]> %20
+  <2> <[6]>
+  \bo <[5\+] _+>4 \bc <[6]>
+  r4. <6>8
+  <_+>4. <6>8
+  r4. q8 %25
+  r2
+  <6\\>
+  <[5\+] _+>
+  r
+  <[5\+ _+]>8 <6> \bo <[5\+] 4> \bc <[\t] _+> %30
+  r4. <6\\>8
+  <6>4 \bo <[6 _+]>
+  r \bc q
+  r4. <6 [_+]>8
+  <[_+]>2 %35
+  <_+>
+  q
+  q4 <[6]>
+  <7>8 <6 5>4.
+  <7>8 <6 5>4. %40
+  <6>4 <_+>
+  r2
+  r
+  <_+>
+  r %45
+  <6!>8 <[6]> <4> <_+>
+  r4. <6\\>8
+  <[6]>2
+  <_+>
+  r %50
+  r
+  r
+  r
+  r4 <6\\>8 <_+>
+  r2 %55
+  <_+>4 <6>
+  <7>8 <6 5>4.
+  <7>8 <6 5>4 <6>8
+  r \bo <[6]>4 <6>8
+  r q16 \bc <[6]> <4>8 <_+> %60
+  r2
+  r2.
+  r4 <7>8 <6> q4
+  <[6]>2.
+  r2 <7 _+>4 %65
+  <6>2 q4
+  r4. \bo <[6]>8 <6>4
+  q2.
+  q4 q2
+  r2. %70
+  <9>4 \bc <[5]>2
+  <7 _+>2.
+  <6 5>4 <4> <_+>
+  r2.
+  <6> %75
+  r2 <6>4
+  r2 \bo <[7]>4
+  r2.
+  r2 <7>4
+  <6>2 q4 %80
+  r2 \bc <[6]>4
+  r2 <6>4
+  <7>2 <[7] _+>4
+  r2.
+  r %85
+  r
+  r
+  <6 5>4 <4> <_+>
+  r2. %89 finis
+}

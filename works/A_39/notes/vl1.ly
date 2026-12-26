@@ -560,3 +560,120 @@ A-XXXIXCredoViolinoI = {
     d4 r r2\fermata \bar "|." %160 finis
   }
 }
+
+A-XXXIXSanctusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 3/2 \tempoA-XXXIXSanctus
+    a'1\fE a2
+    h1 h2
+    h1 r2
+    a'4( h) a( h) a( d)
+    a( h) a( h) a( d) %5
+    a1\trill a,2
+    h1 h2
+    h1.
+    a2 r r
+    R1. %10
+    cis2. cis4 cis2
+    a'4( h) a( h) \once \slurDashed a( d)
+    h2. h4 h2
+    d,1 d2
+    d1 d2 %15
+    cis1 d2~
+    d cis r
+    a4( h) a( h) \once \slurDashed a( d)
+    a( h) a( h) \once \slurDashed a( d)
+    \grace h8 a1. %20
+    R1.*2
+    h2 d fis
+    h h, r
+    fis ais cis %25
+    fis fis, r
+    d'4 e fis d e fis
+    g2. g4 g2
+    cis,4 d e cis d e
+    fis2. a,4 a2 %30
+    h1 a2
+    h a1
+    a a2
+    h a a
+    h h1 %35
+    a1.\fermata \bar "|." %36 finis
+  }
+}
+
+A-XXXIXBenedictusViolinoI = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key d \major \time 2/4 \tempoA-XXXIXBenedictus
+    \mvTr h''16(\fE-\solo a) g( fis) d'( cis) h ais
+    \appoggiatura ais8 h8. g16 \appoggiatura g8 fis8. h,16
+    \appoggiatura h8 ais8. cis16 fis,16. e'32 d16 cis
+    d8 h r16 fis' fis8\trill
+    g16 e( dis e) g h32( a g fis e d) %5
+    cis16 a( gis a) cis e32( d cis h a g)
+    fis'16 d( cis d) fis a32( g fis e d c)
+    \appoggiatura c8 h8. cis16 \appoggiatura e8 dis8.\trill e16
+    e8. \tuplet 3/2 { g32( fis e) } cis'8 h
+    ais fis, r16 d'' d d %10
+    d32 e,( fis e) d'[ e,( fis e)] cis'16 cis cis cis
+    cis32 d,( e d) cis'[ d,( e d)] h'16 h h32( a g fis)
+    g16 ais,( h) fis' g ais,( h) fis'
+    g ais, h cis cis8.\trill h16
+    h4 r %15
+    R2*6 %21
+    r16 eis\pE fis gis a h cis8
+    d16 h( ais h) d fis32( e d cis h a)
+    gis16 e( dis e) gis h32( a gis fis e d)
+    cis'16 a( gis a) cis e32( d cis h a g) %25
+    fis16 d( cis d) fis a32( g fis e d cis)
+    h'16 gis( fis gis) h d32( cis h a gis! fis)
+    eis4 r
+    R2*2 %30
+    fis16(\fE e!) d( cis) a'( gis) fis( eis)
+    fis8 cis16 d cis h a gis
+    a8 fis r4
+    fis'8\pE e!16 d cis h a gis
+    fis8 gis ais h %35
+    ais fis'16 e fis8 fis,
+    fis gis ais h
+    ais4 r16 d' d d
+    d32 e,( fis e) d'[ e,( fis e)] cis'16 cis cis cis
+    cis32 d,( e d) cis'[ d,( e d)] h'16 h h h %40
+    g4 r
+    R2*5 %46
+    h16(\fE a) g( fis) d'( cis) h ais
+    \appoggiatura ais8 h8. g16 \appoggiatura g8 fis8. h,16
+    \appoggiatura h8 ais8. cis16 fis,16 e' d cis
+    d8 h r16 fis' fis8\trill %50
+    g16 e( dis e) g h32( a g fis e d)
+    cis16 a( gis a) cis e32( d cis h a g)
+    fis'16 d( cis d) fis a32( g fis e d c)
+    \appoggiatura c8 h8. cis16 \appoggiatura e8 dis8. e16
+    e8. \tuplet 3/2 { g32( fis e) } cis'8 h %55
+    ais fis, r16 d'' d d
+    d32 e,( fis e) d'[ e,( fis e)] cis'16 cis cis cis
+    cis32 d,( e d) cis'[ d,( e d)] h'16 h h32( a g fis)
+    g16 ais,( h) fis' g ais,( h) fis'
+    g ais, h cis cis8.\trill h16 \noBreak %60
+    h4 r\fermata \bar "||"
+    \time 3/4 \tempoA-XXXIXOsanna \newSpacingSection
+      R2.*12 %73
+    r4 r a'\fE
+    d4. cis8 d h %75
+    cis4 a a
+    h2 cis4
+    d8 cis h a g fis
+    h4 r r
+    R2.*2 %81
+    r4 r a,
+    d4. cis8 d h
+    cis4 a e'
+    d4. cis8 d h %85
+    cis4 a e'
+    fis4. e8 d4
+    d d cis
+    d2.\fermata \bar "|." %89 finis
+  }
+}
