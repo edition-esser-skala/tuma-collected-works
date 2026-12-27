@@ -832,3 +832,116 @@ A-XXXIXBenedictusBassoLyrics = \lyricmode {
   ex -- cel --
   sis. %89 finis
 }
+
+A-XXXIXAgnusBasso = {
+  \relative c {
+    \clef bass
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XXXIXAgnus
+    \mvTr d4\fE^\tutti d g,2
+    fis r4 fis'
+    dis dis8 dis e4 d
+    cis2 h
+    r4 h8 h his4 his %5
+    cis2 fis,
+    R1*8 %14
+    r4 \mvTr a8\fE^\tuttiE a e'4 e %15
+    r cis d d8 d
+    d4 cis h2
+    a r4 a'
+    gis gis r g
+    fis g a2 \noBreak %20
+    d,4 r r2\fermata \bar "||"
+    \tempoA-XXXIXDona d2 fis \noBreak
+    e g
+    fis4 d r2
+    r8 a \once \tieDashed a'4~ a8[ gis16 fis] gis[ fis gis a] %25
+    h8[ h,] h'4~ h8[ a16 gis] a4~
+    a g fis d
+    a' g8([ fis)] e4 cis
+    d2 a
+    R1 %30
+    a2 cis
+    h d
+    cis4 a r r8 d
+    g g, \once \tieDashed g'4~ g8[ fis16 e] fis[ e fis g]
+    a8 a, a'4~ a8[ g16 fis] g[ fis g a] %35
+    h8 h, h'4~ h8[ a16 g] a[ g a h]
+    cis4 d8 d, \tieDashed e2~
+    e1~
+    e~ \tieSolid
+    e2 a,4 r %40
+    R1*2
+    d2 fis
+    e g
+    fis4 d r8 fis e16[ fis g a] %45
+    fis8[ e] d16[ e fis g] e8[ d] cis16[ d e fis]
+    d4 h \once \tieDashed fis'2~
+    fis1
+    h,2 r
+    R1 %50
+    r2 d4 fis
+    e g fis e8([ fis)]
+    g4 fis8([ g)] a4 a,
+    a( gis) a r8 fis'
+    fis([ e16 d] e[ d e fis] g8) g, g'4 %55
+    g8([ fis16 e] fis[ e fis g] a8) a, a'4
+    a8([ g16 fis] g4 a2)
+    d, g,~
+    g d'8 d a'4
+    d, r r2\fermata \bar "|." %60 finis
+  }
+}
+
+A-XXXIXAgnusBassoLyrics = \lyricmode {
+  A -- gnus De --
+  i, qui
+  tol -- lis pec -- ca -- ta
+  mun -- di:
+  Mi -- se -- re -- re %5
+  no -- bis.
+
+  A -- gnus De -- i, %15
+  qui tol -- lis pec --
+  ca -- ta mun --
+  di, qui
+  tol -- lis pec --
+  ca -- ta mun -- %20
+  di:
+  Do -- na
+  no -- bis
+  pa -- cem,
+  da pa -- _ %25
+  _ _ _
+  cem, pa -- cem,
+  do -- na no -- bis
+  pa -- cem,
+  %30
+  do -- na
+  no -- bis
+  pa -- cem, da
+  pa -- cem, pa -- _
+  _ cem, pa -- _ %35
+  _ cem, pa -- _
+  _ cem, da pa --
+
+  cem, %40
+
+  do -- na %43
+  no -- bis
+  pa -- cem, pa -- _ %45
+  _ _ _ _
+  _ cem, pa --
+
+  cem,
+  %50
+  do -- na
+  no -- bis, do -- na
+  no -- bis pa -- cem,
+  pa -- cem, da
+  pa -- cem, da %55
+  pa -- cem, da
+  pa --
+  cem, pa --
+  cem, da pa --
+  cem. %60 finis
+}

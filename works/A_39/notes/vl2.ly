@@ -527,3 +527,63 @@ A-XXXIXBenedictusViolinoII = {
     d2.\fermata \bar "|." %89 finis
   }
 }
+
+A-XXXIXAgnusViolinoII = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \tempoA-XXXIXAgnus
+    fis4\fE fis fis( e)
+    fis8 fis ais cis fis4 fis,
+    fis fis e fis
+    e2 fis8 h d fis
+    h4 fis,8 fis fis4 fis %5
+    fis eis fis8 fis a cis
+    fis,4 r r2
+    R1*7 %14
+    r4 a8\fE a gis e gis h %15
+    e4 a, fis fis8 fis
+    gis4 a a gis
+    a8 a cis e a4 e,8 e
+    gis4 gis r a8 a
+    fis4 h a2 \noBreak %20
+    a8 d, fis a d d, r4\fermata \bar "||"
+    \tempoA-XXXIXDona r2 r8 a' d4~ \noBreak
+    d8 cis16 h cis h cis d e8 e, e'4~
+    e8 d16 cis d4 cis8 a a'4
+    R1*2 %26
+    d,,2 fis
+    e g
+    fis4 fis r8 a, \once \tieDashed a'4~
+    a8 gis16 fis gis fis gis a h8 h, h'4~ %30
+    h8 a16 gis a8 e e cis16 d e8 e
+    fis4 d8 e fis4 fis
+    e2 r8 a, \once \tieDashed d4~
+    d8 cis16 h cis h cis d e2~
+    e8 d16 cis d cis d e \once \tieDashed fis2~ %35
+    fis8 e16 d e d e fis \once \tieDashed g2~
+    g4 fis e2
+    \once \tieDashed e1~
+    e
+    gis8 a4 gis8 a4 r %40
+    r8 a, \once \tieDashed a'4~ a8 gis16 fis gis fis gis a
+    h8 h, \once \tieDashed h'4~ h8 a16 gis a8 g
+    fis d fis4 fis d8 fis
+    g4 e r g
+    a fis r8 a g4 %45
+    a8 g fis16 g a h g8 fis e cis
+    d4 fis \once \tieDashed fis2~
+    fis1
+    fis2 r
+    r8 d d'4~ d8 cis16 h cis h cis d %50
+    e8 e,e' d16 cis d8 a r4
+    R1
+    d,4 fis e g
+    fis e8 e e d16 cis d cis d e
+    \once \tieDashed fis2~ fis8 e16 d e d e fis %55
+    \once \tieDashed g2~ g8 fis16 e fis e fis g
+    a4 h e,2
+    fis4 a a8 g16 fis g fis g a
+    h4 g fis8 fis e4
+    fis r r2\fermata \bar "|." %60 finis
+  }
+}

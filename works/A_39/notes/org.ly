@@ -2026,3 +2026,144 @@ A-XXXIXBenedictusBassFigures = \figuremode {
   <6 5>4 <4> <_+>
   r2. %89 finis
 }
+
+A-XXXIXAgnusOrgano = {
+  \relative c {
+    \clef bass
+    \key d \major \time 4/4 \tempoA-XXXIXAgnus
+    \mvTr d2\fE-\tutti g,
+    fis r4 fis'
+    dis2 e4 d
+    cis2 h
+    r4 h his2 %5
+    cis fis,
+    \mvTr fis4\pE-\solo fis'2 eis4
+    fis r8 a, h4 cis8 eis
+    fis4 fis~ fis8 eis16 dis eis4
+    fis cis d8 a'4 gis8 %10
+    a4 r8 a, d4 e8 e,
+    a4 a' gis fis
+    e2 fis4 gis
+    cis, r8 e fis4 gis
+    cis, \mvTr a\fE-\tutti e'2 %15
+    r4 cis d d~
+    d cis h2
+    a r4 a'
+    gis2 r4 g
+    fis g a2 \noBreak %20
+    d,4 r d r\fermata \bar "||"
+    \tempoA-XXXIXDona d2-! fis-! \noBreak
+    e-! g-!
+    fis4 d \clef "treble_8" a'2
+    \clef bass r8 a, a'4~ a8 gis16 fis gis fis gis a %25
+    h8 h, h'4~ h8 a16 gis a4~
+    a g fis d
+    a' g8 fis e4 cis
+    d2 a
+    \clef "treble_8" e''4 d8 cis h4 gis %30
+    \clef bass a,2 cis
+    h d
+    cis4 a r r8 d
+    g g, g'4~ g8 fis16 e fis e fis g
+    a8 a, a'4~ a8 g16 fis g fis g a %35
+    h8 h, h'4~ h8 a16 g a g a h
+    cis4 d8 d, e2
+    \tieDashed e1~-\tasto
+    e~ \tieSolid
+    e2 a,4 \clef treble a'' %40
+    << {
+      cis2 h
+      d cis4. h16 cis
+    } \\ {
+      r8 a, a'4~ a8 gis16 fis gis fis gis a %41
+      h8 h, h'4~ h8 a16 gis a8 g
+    } >>
+    \clef bass d,2 fis
+    e a
+    fis4 d r8 fis e16 fis g a %45
+    fis8 e d16 e fis g e8 d cis16 d e fis
+    d4 h \once \tieDashed fis'2~-\tastoE
+    fis1
+    h,2 \clef treble << {
+      d''
+      fis e %50
+      g
+    } \\ {
+      r2
+      r8 d, d'4~ d8 cis16 h cis h cis d %50
+      e8 e, e'4
+    } >> \clef bass d,,4 fis
+    e g fis e8 fis
+    g4 fis8 g a4 a,~
+    a gis a r8 \once \tieDashed fis'~
+    fis e16 d e d e fis g8 g, g'4~ %55
+    g8 fis16 e fis e fis g a8 a, a'4~
+    a8 g16 fis g4 a2
+    d, \once \tieDashed g,~
+    g d'8 d a'4
+    d, r r2\fermata \bar "|." %60 finis
+  }
+}
+
+A-XXXIXAgnusBassFigures = \figuremode {
+  r2 <7>4 <6>
+  <_+>2. <_!>4
+  <6 5>2. <6>4
+  <7> <6\\> <[_!]>2
+  r <7! 5 _+>2 %5
+  \bo <[5\+] 4>4 \bc <[\t] _+>2.
+  r2 <4 2\+>4 <6 [_+]>
+  r2. <[5\+ _+]>4
+  r2 <4 2\+>4 <[6 _+]>
+  r <6 [_!]>2 <4 2>4 %10
+  r2. <_+>4
+  r <6> <[5\+] _+>2
+  <6 _+>2. \bo <[5\+] _+>4
+  \bc <[5\+]>4. <6 _+> \bo <[5\+] _+>4
+  \bc <[5\+]>2 <_+> %15
+  r4 <[6]> <9> <8>
+  <4\+ 2> <6> <7> <6\\>
+  r1
+  <6>2. <4 2>4
+  <6>2 <4>4 <_+> %20
+  r1
+  r
+  r
+  r
+  r2 <2> %25
+  r <2>
+  <[4] 2>2 <6>
+  <5 4>8 <[\t 3]>2..
+  <9>4 <8>2.
+  <5 4>8 <\t _+>2.. %30
+  <9>4 <8> <6>2
+  \bo <[7]>8 \bc <[6\\]>4. <6>2
+  <7>8 <6>2..
+  <7>8 <6>4. <6>2
+  <7>8 <6>4. <6>2 %35
+  <7>8 <6>4. <6>2
+  <6 5> <_+>
+  r1
+  r
+  <5 _+>8 <6 4> <5 \t> <\t _+> r2 %40
+  r1
+  r
+  r2 <6>
+  <7>8 <6>4. q2
+  <7>8 <6> r2 q4 %45
+  <6 5> <6> <6 5> <6\\>
+  <6>2 <_+>
+  r2 \bo <[4]>4 \bc <[_+]>
+  r1
+  r %50
+  r2. <6>4
+  r2. \bo <[6]>4
+  r \bc q2.
+  <4 2>4 <6 [5]> r4. <6>8
+  r2 <7>8 <6>4. %55
+  q2 <7>8 <6>4.
+  q2 <4>4 <_+>
+  r2 <9>4 <8>
+  r2. <4>8 <_+>
+  r1 %60 finis
+}

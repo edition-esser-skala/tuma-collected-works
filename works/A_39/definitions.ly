@@ -34,6 +34,9 @@ tempoA-XXXIXSanctus = \tempoMarkup "[Allegro]"
 tempoA-XXXIXBenedictus = \tempoMarkup "Andante"
   tempoA-XXXIXOsanna = \tempoMarkup "[Allegro]"
 
+tempoA-XXXIXAgnus = \tempoMarkup "Adagio"
+  tempoA-XXXIXDona = \tempoMarkup "Allegro"
+
 \include "notes/trb1.ly"
 \include "notes/trb2.ly"
 \include "notes/vl1.ly"

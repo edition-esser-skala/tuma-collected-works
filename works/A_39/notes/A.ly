@@ -918,3 +918,121 @@ A-XXXIXBenedictusAltoLyrics = \lyricmode {
   ex -- cel --
   sis. %89 finis
 }
+
+A-XXXIXAgnusAlto = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XXXIXAgnus
+    \mvTr fis4\fE^\tutti fis fis ( e)
+    fis2 r4 fis
+    fis fis8 fis e4 fis
+    e2 fis
+    r4 fis8 fis fis4 fis %5
+    fis( eis) fis2
+    \mvTr fis4\pE^\solo a gis a8 h
+    a fis r4 r2
+    fis4 a gis a8 h
+    a fis a4 fis8 e d4\trill %10
+    cis r r2
+    r4 fis8 dis his4 his
+    r gis'8 e a fis dis4\trill
+    cis r r2
+    r4 \mvTr a'8\fE^\tutti a gis4 gis %15
+    r a fis fis8 fis
+    gis4 a a( gis)
+    a2 r4 e
+    gis gis r a
+    fis h a2 \noBreak %20
+    a4 r r2\fermata \bar "||"
+    \tempoA-XXXIXDona R1*5 %26
+    d,2 fis
+    e g
+    fis4 fis r8 a, a'4~
+    a8[ gis16 fis] gis[ fis gis a] h8[ h,] h'4~ %30
+    h8[ a16 gis] a8 e e([ cis16 d)] e8 e
+    fis4( d8[ e)] fis4 fis
+    e e r8 a, d4~
+    d8[ cis16 h] cis[ h cis d] e2~
+    e8[ d16 cis] d[ cis d e] \once \tieDashed fis2~ %35
+    fis8[ e16 d] e[ d e fis] g2~
+    g4 fis e e
+    \once \tieDashed e1~
+    e
+    gis8 a a([ gis)] a4 r %40
+    r8 a, a'4~ a8[ gis16 fis] gis[ fis gis a]
+    h8[ h,] \once \tieDashed h'4~ h8[ a16 gis] a8 g
+    fis d fis4 fis d8 fis
+    g4 e r g
+    a fis r8 a g4 %45
+    a8 g fis16([ g a h] g8[ fis e cis)]
+    d4 fis \once \tieDashed fis2~
+    fis1
+    fis2 r
+    R1*3 %52
+    d4 fis e g
+    fis e8 e e[ d16 cis] d[ cis d e]
+    \once \tieDashed fis2~ fis8[ e16 d] e[ d e fis] %55
+    \once \tieDashed g2~ g8[ fis16 e] fis[ e fis g]
+    a4 h8 h e,2
+    fis4 a a8[ g16 fis] g[ fis g a]
+    h4 g fis8 fis e4
+    fis r r2\fermata \bar "|." %60 finis
+  }
+}
+
+A-XXXIXAgnusAltoLyrics = \lyricmode {
+  A -- gnus De --
+  i, qui
+  tol -- lis pec -- ca -- ta
+  mun -- di:
+  Mi -- se -- re -- re %5
+  no -- bis.
+  A -- gnus De -- i, qui
+  tol -- lis,
+  A -- gnus De -- i, qui
+  tol -- lis pec -- ca -- ta mun -- %10
+  di:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re no --
+  bis.
+  A -- gnus De -- i, %15
+  qui tol -- lis pec --
+  ca -- ta mun --
+  di, qui
+  tol -- lis pec --
+  ca -- ta mun -- %20
+  di:
+
+  Do -- na %27
+  no -- bis
+  pa -- cem, da pa --
+  _ _ _ %30
+  cem, da pa -- cem, da
+  pa -- cem, da
+  pa -- cem, da pa --
+  _ _
+  _ _ %35
+  _ _
+  _ cem, da
+  pa --
+
+  cem, da pa -- cem, %40
+  da pa -- _
+  _ _ cem, da
+  pa -- cem, da pa -- cem, da
+  pa -- cem, da
+  pa -- cem, da pa -- %45
+  cem, da pa --
+  cem, da pa --
+
+  cem,
+
+  do -- na no -- bis %53
+  pa -- cem, da pa -- _
+  _ _ %55
+  _ _
+  _ cem, da pa --
+  cem, da pa -- _
+  _ _ cem, da pa --
+  cem. %60 finis
+}

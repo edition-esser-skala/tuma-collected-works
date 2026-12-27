@@ -10,6 +10,9 @@ sources:
     shelfmark: E 1/20
     license: public domain
     principal: true
+tocstyle: default
+parts:
+  b: Bassi\\Violoncello solo\\Fagotto solo
 toe: |
   1 & 4   & S     & last \eighthNote\ in \B1: e″8 \\
     & 4   & T     & last \eighthNote\ in \B1: \sharp a8 \\
@@ -31,5 +34,4 @@ toe: |
     & 42  & T     & 3rd \quarterNote\ in \B1: c′8–b8 \\
     & 99  & vl 1  & 12th \sixteenthNote\ in \B1: b′16 \\
   4 & 11  & vl 2  & bar in \B1: e′1–\halfNoteRest \\
-tocstyle: default
-parts:
+  6 & 59  & vl 1, S & 6th \eighthNote\ in \B1: b′8 \\

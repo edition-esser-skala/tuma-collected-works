@@ -391,3 +391,67 @@ A-XXXIXBenedictusTromboneII = {
     a2.\fermata \bar "|." %89 finis
   }
 }
+
+A-XXXIXAgnusTromboneII = {
+  \relative c' {
+    \clef tenor
+    \key d \major \time 4/4 \tempoA-XXXIXAgnus
+    \mvTr d4\fE-\tutti d d h
+    cis2 r4 cis
+    h h8 h h cis d4
+    e cis d2
+    r4 d8 d dis4 dis %5
+    cis2 cis
+    R1
+    r4 r8 cis-\solo d4 gis,8 cis
+    cis4 r r2
+    R1 %10
+    r4 r8 e fis d16 cis h4\trill
+    cis r r r8 his\pE
+    cis4 r r2
+    r8 gis\fE cis2 his4
+    cis e8-\tutti e e4 e %15
+    r e a, a8 d
+    d4 e fis d
+    e2 r4 a,
+    h h r cis
+    d h e,2 \noBreak %20
+    fis4 r r2\fermata \bar "||"
+    \tempoA-XXXIXDona R1*2
+    r2 a
+    cis h %25
+    d cis4. a8
+    h4 h r8 d, d'4~
+    d8 cis16 h cis h cis d e8 e, e'4~
+    e d e r8 a,
+    e'4 d8 cis h4 gis %30
+    e r cis'2
+    d d
+    e4 cis r r8 a
+    h2~ h8 a16 g a g a h
+    \once \tieDashed cis2~ cis8 h16 a h a h cis %35
+    \once \tieDashed d2~ d8 cis16 h cis h cis d
+    e4 d h gis
+    \once \tieDashed cis2~ cis8 h16 a h h cis d
+    \once \tieDashed e2~ e8 d16 cis d d e fis
+    h,8 cis h4 cis r %40
+    R1*2
+    r2 r8 d, d'4~
+    d8 cis16 h cis h cis d e8 e, e'4~
+    e8 d16 cis d4 r e %45
+    d2 cis
+    h4 r e cis16 d e fis
+    d4 h16 cis d e cis2
+    h r
+    R1*2 %51
+    r2 a4 cis
+    h d cis a
+    d h cis8 h16 a h a h cis
+    \once \tieDashed d2~ d8 cis16 h cis h cis d %55
+    \once \tieDashed e2~ e8 d16 cis d cis d e
+    fis4 h,8 h a2
+    a r4 d
+    d8 h16 cis d cis d e a,8 d d cis
+    d4 r r2\fermata \bar "|." %60 finis
+  }
+}

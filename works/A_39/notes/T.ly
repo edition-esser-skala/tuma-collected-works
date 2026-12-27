@@ -925,3 +925,113 @@ A-XXXIXBenedictusTenoreLyrics = \lyricmode {
   ex -- cel --
   sis. %89 finis
 }
+
+A-XXXIXAgnusTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XXXIXAgnus
+    \mvTr d4\fE^\tutti d d( h)
+    cis2 r4 cis
+    h h8 h h([ cis]) d4
+    e( cis) d2
+    r4 d8 d dis4 dis %5
+    cis2 cis
+    R1*8 %14
+    r4 \mvTr e8\fE^\tuttiE e e4 e %15
+    r e a, a8 d
+    d4 e fis( d)
+    e2 r4 a,
+    h h r cis
+    d h e,2 \noBreak %20
+    fis4 r r2\fermata \bar "||"
+    \tempoA-XXXIXDona R1*2
+    r2 a
+    cis h %25
+    d cis4. a8
+    h4 h r8 d, d'4~
+    d8[ cis16 h] cis[ h cis d] e8[ e,] e'4~
+    e d e r8 a,
+    e'4( d8[ cis] h4 gis) %30
+    e r cis'2
+    d d
+    e4 cis r r8 a
+    h2~ h8[ a16 g] a[ g a h]
+    \once \tieDashed cis2~ cis8[ h16 a] h[ a h cis] %35
+    \once \tieDashed d2~ d8[ cis16 h] cis[ h cis d]
+    e4 d h gis
+    cis2~ cis8[ h16 a] h[ h cis d]
+    e2~ e8[ d16 cis] d[ d e fis]
+    h,8 cis h4 cis r %40
+    R1*2
+    r2 r8 d, d'4~
+    d8[ cis16 h] cis[ h cis d] e8 e, e'4~
+    e8[ d16 cis] d4 r e %45
+    d2( cis)
+    h4 r e cis16[ d e fis]
+    d4 h16[ cis d e] cis2
+    h r
+    R1*2 %51
+    r2 a4 cis
+    h d cis a
+    d h cis8[ h16 a] h[ a h cis]
+    \once \tieDashed d2~ d8[ cis16 h] cis[ h cis d] %55
+    \once \tieDashed e2~ e8[ d16 cis] d[ cis d e]
+    fis4 h,8 h a2
+    a r4 d
+    d8([ h16 cis] d[ cis d e]) a,8 d d([ cis)]
+    d4 r r2\fermata \bar "|." %60 finis
+  }
+}
+
+A-XXXIXAgnusTenoreLyrics = \lyricmode {
+  A -- gnus De --
+  i, qui
+  tol -- lis pec -- ca -- ta
+  mun -- di:
+  Mi -- se -- re -- re %5
+  no -- bis.
+
+  A -- gnus De -- i, %15
+  qui tol -- lis pec --
+  ca -- ta mun --
+  di, qui
+  tol -- lis pec --
+  ca -- ta mun -- %20
+  di:
+
+  Do -- %24
+  na no -- %25
+  bis pa -- cem,
+  pa -- cem, da pa --
+  _ _ _
+  _ cem, da
+  pa -- %30
+  cem, da
+  pa -- cem,
+  pa -- cem, da
+  pa -- _
+  _ _ %35
+  _ _
+  _ _ cem, da
+  pa -- _
+  _ _
+  cem, da pa -- cem, %40
+
+  da pa -- %43
+  _ _ cem, pa --
+  cem, da %45
+  pa --
+  cem, da pa --
+  _ _ _
+  cem,
+
+  do -- na %52
+  no -- bis pa -- cem,
+  do -- na pa -- _
+  _ _ %55
+  _ _
+  _ cem, da pa --
+  cem, da
+  pa -- cem, da pa --
+  cem. %60 finis
+}
