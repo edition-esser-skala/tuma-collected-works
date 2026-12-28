@@ -1,0 +1,21 @@
+title: Alleluia confitemini Domino
+id: TumW C.1.1
+genre: gradual
+scoring: S, A, T, B (coro), 2 vl, b, org
+ark: 68748/e1fitc11
+license: cc-by-sa-4.0
+sources:
+  B1:
+    siglum: A-KN
+    shelfmark: 464/4
+    url: https://db.klostermusiksammlungen.at/scores/991
+    license: public domain
+    principal: true
+toe: |
+  – & vl & \B1 comprises two parts for each vl 1 and 2.
+           One part is reproduced in this edition, while in the other part,
+           both vl 1 and 2 play unison with S. \\
+lyrics:
+  Confitemini Domino quoniam bonus:\\
+  quoniam in saeculum misericordia eius.\\[1ex]
+  (\bibleverse{Ps}(106/105:1))
